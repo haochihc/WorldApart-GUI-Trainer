@@ -1,7 +1,7 @@
 {
-  "version": "2.4.2",
-  "date": "2026-11-28",
-  "note": "V2.4.2：指纹识别加固（3 次重试取最高分、低匹配度也加载最接近的表不再直接拒绝）",
-  "download": "https://github.com/haochihc/WorldApart-GUI-Trainer/releases/latest",
-  "download_mirror": "https://gh-proxy.com/https://github.com/haochihc/WorldApart-GUI-Trainer/releases/download/v2.4.2/BWF-Trainer-V2.4.2.exe"
+  "version": "2.6.0",
+  "date": "2026-11-29",
+  "note": "新增：属性强化（战斗中实时生效，只作用于玩家）、物品数量一键全改、修为修改、检查更新按钮",
+  "download": "https://pan.quark.cn/s/96b6f8257d73",
+  "download_mirror": "https://github.com/haochihc/WorldApart-GUI-Trainer/releases/latest"
 }
