@@ -1,3 +1,14 @@
+<<<<<<< HEAD
 release/*.exe
 *.pyc
 __pycache__/
+=======
+build/
+src/dist/
+src/build/
+src/res.zip
+__pycache__/
+*.pyc
+*.orig
+*.bak
+>>>>>>> 6090c06d2d5d61f555e47f1c1f80493f2ddb78fa

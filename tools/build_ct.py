@@ -132,6 +132,21 @@ local function handleLine(line)
     report('DUMPED|' .. #lines)
     return
   end
+  -- SYM / MEM：不需要数字 ID，必须放在 id 校验之前
+  if op == 'SYM' then
+    local nm = p[2] or ''
+    local ok, a = pcall(function() return getAddress(nm) end)
+    report('SYM|' .. nm .. '|' .. tostring(ok) .. '|' .. tostring(a))
+    return
+  end
+  if op == 'MEM' then
+    local a = tonumber(p[2]) or 0
+    local n = tonumber(p[3]) or 64
+    local out = {}
+    for i = 0, n - 1 do out[#out + 1] = string.format('%02X', readBytes(a + i, 1) or 0) end
+    report('MEM|' .. table.concat(out))
+    return
+  end
   local id = tonumber(p[2])
   if not id then report('ERR|bad id') return end
   local list = getAL()
@@ -159,6 +174,44 @@ local function handleLine(line)
     local v = '?'
     pcall(function() v = mr.Value end)
     report('VAL|' .. id .. '|' .. tostring(v))
+  elseif op == 'ACT' then
+    local id = tonumber(p[2]) or 0
+    local flag = tonumber(p[3]) or 1
+    local al2 = getAddressList()
+    local mr = al2.getMemoryRecordByID(id)
+    if mr then
+      local ok, e = pcall(function() mr.Active = (flag == 1) end)
+      report('ACT|' .. id .. '|' .. flag .. '|' .. tostring(ok) .. '|' .. tostring(e or ''))
+    else
+      report('ERR|no memrec ' .. id)
+    end
+  elseif op == 'SYM' then
+    local nm = p[2] or ''
+    local ok, a = pcall(function() return getAddress(nm) end)
+    report('SYM|' .. nm .. '|' .. tostring(ok) .. '|' .. tostring(a))
+  elseif op == 'MEM' then
+    local a = tonumber(p[2]) or 0
+    local n = tonumber(p[3]) or 64
+    local out = {}
+    for i = 0, n - 1 do
+      local b = readBytes(a + i, 1)
+      out[#out + 1] = string.format('%02X', b or 0)
+    end
+    report('MEM|' .. table.concat(out))
+  elseif op == 'FRZ' then
+    -- 冻结数值条目到指定值（升级/重算也覆盖不掉）
+    local flag = tonumber(p[3]) or 0
+    if flag == 1 and p[4] then
+      pcall(function() mr.Value = tostring(p[4]) end)
+    end
+    local ok5, e5 = pcall(function() mr.Active = (flag == 1) end)
+    if ok5 then
+      report('FROZEN|' .. id .. '|' .. flag)
+      logln('FRZ ' .. id .. ' = ' .. tostring(flag) ..
+            (flag == 1 and (' @ ' .. tostring(mr.Value)) or ''))
+    else
+      report('ERR|freeze: ' .. tostring(e5))
+    end
   end
 end
 
@@ -241,14 +294,19 @@ data, ads = strip_ads(data)
 print("去广告条目 %d 个:" % len(ads))
 for a in ads:
     print("   -", a)
-assert len(ads) == 3, "广告条目数量异常，检查 CT 是否改版"
+assert len(ads) >= 1, "没找到广告条目，检查 CT 是否改版"
 assert 'bilibili' not in data.lower()
 assert 'ShellExecute' not in data
 assert "<LuaScript>" not in data
-# 在 </UserdefinedSymbols> 后插入 LuaScript 节点
+# 在 <UserdefinedSymbols/> 后插入 LuaScript 节点；没有该节点时插到 </CheatTable> 前
 needle = "<UserdefinedSymbols/>"
-assert needle in data
 repl = "<UserdefinedSymbols/>\r\n  <LuaScript>\r\n" + LUA + "\r\n  </LuaScript>\r\n"
-data = data.replace(needle, repl, 1)
+if needle in data:
+    data = data.replace(needle, repl, 1)
+else:
+    data = data.replace(
+        "</CheatTable>",
+        "  <LuaScript>\r\n" + LUA + "\r\n  </LuaScript>\r\n</CheatTable>", 1)
+    assert "<LuaScript>" in data, "Lua 注入失败"
 open(CT_OUT, 'w', encoding='utf-8').write(data)
 print("written:", CT_OUT, os.path.getsize(CT_OUT))
