@@ -1,0 +1,3 @@
+release/*.exe
+*.pyc
+__pycache__/
