@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0",
-  "date": "2026-12-01",
-  "note": "新增四个功能页：新版功能(11项)、物品添加(1106条)、人物属性(47项编辑)；扩展模块自动就绪；说明面板可查触发条件",
+  "version": "3.1.0",
+  "date": "2026-12-02",
+  "note": "新增进阶功能页（29项）、物品添加页（1053条）、人物属性页（42项）；启动自动连接并显示角色名",
   "download": "https://pan.quark.cn/s/96b6f8257d73",
-  "download_mirror": "https://github.com/haochihc/WorldApart-GUI-Trainer/releases/download/v3.0.0/BWF-Trainer-V3.0.0.exe"
+  "download_mirror": "https://github.com/haochihc/WorldApart-GUI-Trainer/releases/download/v3.1.0/BWF-Trainer-V3.1.0.exe"
 }

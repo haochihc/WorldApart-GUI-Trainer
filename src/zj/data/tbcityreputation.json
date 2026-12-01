@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1002,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 2,
+    "reputationDesc": {
+      "zh-Hans": "在临州积累的城镇声望。",
+      "zh-Hant": "在臨州積累的城鎮聲望。",
+      "en-US": "City Reputation earned in Linzhou."
+    }
+  },
+  {
+    "id": 1003,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 3,
+    "reputationDesc": {
+      "zh-Hans": "在白獠部积累的声望。",
+      "zh-Hant": "在白獠部積累的聲望。",
+      "en-US": "Reputation earned in the White-Tusk Tribe."
+    }
+  },
+  {
+    "id": 1004,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 4,
+    "reputationDesc": {
+      "zh-Hans": "在归鹤镇积累的城镇声望。",
+      "zh-Hant": "在歸鶴鎮積累的城鎮聲望。",
+      "en-US": "City Reputation earned in Guihe Town."
+    }
+  },
+  {
+    "id": 1006,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 6,
+    "reputationDesc": {
+      "zh-Hans": "在砚州积累的城镇声望。",
+      "zh-Hant": "在硯州積累的城鎮聲望。",
+      "en-US": "Town reputation earned in Yanzhou."
+    }
+  },
+  {
+    "id": 1007,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 7,
+    "reputationDesc": {
+      "zh-Hans": "在天雍积累的城镇声望。",
+      "zh-Hant": "在天雍積累的城鎮聲望。",
+      "en-US": "City Reputation earned in Tianyong."
+    }
+  },
+  {
+    "id": 1008,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 8,
+    "reputationDesc": {
+      "zh-Hans": "在冥泉积累的城镇声望。",
+      "zh-Hant": "在冥泉積累的城鎮聲望。",
+      "en-US": "City Reputation earned in Mingquan."
+    }
+  },
+  {
+    "id": 1009,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 9,
+    "reputationDesc": {
+      "zh-Hans": "在青麦村积累的城镇声望。",
+      "zh-Hant": "在青麥村積累的城鎮聲望。",
+      "en-US": "Town reputation earned in Qingmai Village."
+    }
+  },
+  {
+    "id": 1010,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 10,
+    "reputationDesc": {
+      "zh-Hans": "在青岚洲积累的城镇声望。",
+      "zh-Hant": "在青嵐洲積累的城鎮聲望。",
+      "en-US": "Town reputation earned in Qinglan Isle."
+    }
+  },
+  {
+    "id": 1011,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 11,
+    "reputationDesc": {
+      "zh-Hans": "在雨塘村积累的城镇声望。",
+      "zh-Hant": "在雨塘村積累的城鎮聲望。",
+      "en-US": "Town reputation earned in Yutang Village."
+    }
+  },
+  {
+    "id": 1012,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 12,
+    "reputationDesc": {
+      "zh-Hans": "在烈砂关积累的城镇声望。",
+      "zh-Hant": "在烈砂關積累的城鎮聲望。",
+      "en-US": "Town reputation earned in Blazing Sand Pass."
+    }
+  },
+  {
+    "id": 1013,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 13,
+    "reputationDesc": {
+      "zh-Hans": "在杏花集积累的城镇声望。",
+      "zh-Hant": "在杏花集積累的城鎮聲望。",
+      "en-US": "Town reputation accumulated in Xinghua Bazaar."
+    }
+  },
+  {
+    "id": 1014,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 14,
+    "reputationDesc": {
+      "zh-Hans": "在尽欢坞积累的城镇声望。",
+      "zh-Hant": "在盡歡塢積累的城鎮聲望。",
+      "en-US": "Town reputation accumulated in Jinhuan Hollow."
+    }
+  },
+  {
+    "id": 1015,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 15,
+    "reputationDesc": {
+      "zh-Hans": "在古渡镇积累的城镇声望。",
+      "zh-Hant": "在古渡鎮積累的城鎮聲望。",
+      "en-US": "Town reputation accumulated in Gudu Town."
+    }
+  },
+  {
+    "id": 1016,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 16,
+    "reputationDesc": {
+      "zh-Hans": "在朽牙镇积累的城镇声望。",
+      "zh-Hant": "在朽牙鎮積累的城鎮聲望。",
+      "en-US": "Town reputation accumulated in Xiuya Town."
+    }
+  },
+  {
+    "id": 1017,
+    "initialReputation": 0,
+    "minReputation": 0,
+    "maxReputation": 999999,
+    "attackNpcReduceReputation": 5,
+    "killNpcReduceReputation": 30,
+    "displayOrder": 17,
+    "reputationDesc": {
+      "zh-Hans": "在森罗鬼市积累的城镇声望。",
+      "zh-Hant": "在森羅鬼市積累的城鎮聲望。",
+      "en-US": "Town reputation accumulated in Senluo Ghost Market."
+    }
+  }
+]

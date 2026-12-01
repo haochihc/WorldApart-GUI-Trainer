@@ -1,0 +1,1668 @@
+{
+  "pid": 10664,
+  "created_utc": "2026-12-01T17:12:19.779254+00:00",
+  "metadata_sha256": "b816365475bb69cb7d34c8d97f47968163fa32bc3b45d08b42629b3b25481644",
+  "probe_version": 2,
+  "mode": "temporary_thread_metadata_inspection",
+  "gameplay_methods_invoked": 0,
+  "gameplay_verified": false,
+  "runtime_metadata_verified": true,
+  "classes": [
+    {
+      "name": "Game.AlchemyArtifactSettlementService",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x33e966d0",
+      "methods": [
+        {
+          "name": "TryBuildAffixes",
+          "expected_parameter_count": 4,
+          "found": true,
+          "method_info": "0x36406f60",
+          "native_entrypoint": "0x7ffd34c61d50",
+          "parameters": [
+            {
+              "name": "artifactItem",
+              "code": 18,
+              "kind": "class"
+            },
+            {
+              "name": "effects",
+              "code": 21,
+              "kind": "generic_instance"
+            },
+            {
+              "name": "preserveExisting",
+              "code": 2,
+              "kind": "bool"
+            },
+            {
+              "name": "affixes",
+              "code": 21,
+              "kind": "generic_instance"
+            }
+          ],
+          "return_type": {
+            "code": 2,
+            "kind": "bool"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "WriteAttributes",
+          "expected_parameter_count": 2,
+          "found": true,
+          "method_info": "0x36406fb8",
+          "native_entrypoint": "0x7ffd34c62230",
+          "parameters": [
+            {
+              "name": "artifactItem",
+              "code": 18,
+              "kind": "class"
+            },
+            {
+              "name": "attributes",
+              "code": 21,
+              "kind": "generic_instance"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.AlchemyGameLogic",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x30b6e7e0",
+      "methods": [
+        {
+          "name": "set_Score",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x31788a20",
+          "native_entrypoint": "0x7ffd3360e7b0",
+          "parameters": [
+            {
+              "name": "value",
+              "code": 8,
+              "kind": "int32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.GameTimeManager",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x33e5eaf0",
+      "methods": [
+        {
+          "name": "UpdateCurGameTimeDay",
+          "expected_parameter_count": 2,
+          "found": true,
+          "method_info": "0x3642ed10",
+          "native_entrypoint": "0x7ffd34d212e0",
+          "parameters": [
+            {
+              "name": "dayAddon",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "dispatchEventUnitChange",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "UpdateCurGameTimeUnit",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x3642ecb8",
+          "native_entrypoint": "0x7ffd34d21300",
+          "parameters": [
+            {
+              "name": "unitAddon",
+              "code": 8,
+              "kind": "int32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.GameTimeScaleController",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x33cd7da0",
+      "methods": [
+        {
+          "name": "SetBaseScale",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x362c37e0",
+          "native_entrypoint": "0x7ffd34a2fcd0",
+          "parameters": [
+            {
+              "name": "scale",
+              "code": 12,
+              "kind": "float32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.Model.Components.BagModel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x33cf4990",
+      "methods": [
+        {
+          "name": "AddItem",
+          "expected_parameter_count": 5,
+          "found": true,
+          "method_info": "0x36bd0730",
+          "native_entrypoint": "0x7ffd34052220",
+          "parameters": [
+            {
+              "name": "itemId",
+              "code": 17,
+              "kind": "value_type"
+            },
+            {
+              "name": "addCount",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "sourceType",
+              "code": 17,
+              "kind": "value_type"
+            },
+            {
+              "name": "context",
+              "code": 21,
+              "kind": "generic_instance"
+            },
+            {
+              "name": "onCommitted",
+              "code": 18,
+              "kind": "class"
+            }
+          ],
+          "return_type": {
+            "code": 18,
+            "kind": "class"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "CompleteLearnGongfaUseByUid",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36bd1cd8",
+          "native_entrypoint": "0x7ffd34054660",
+          "parameters": [
+            {
+              "name": "uid",
+              "code": 10,
+              "kind": "int64"
+            }
+          ],
+          "return_type": {
+            "code": 2,
+            "kind": "bool"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "CreateNewBagItem",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36bd0940",
+          "native_entrypoint": "0x7ffd34055520",
+          "parameters": [
+            {
+              "name": "itemId",
+              "code": 17,
+              "kind": "value_type"
+            }
+          ],
+          "return_type": {
+            "code": 18,
+            "kind": "class"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "GetByUid",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36bd1ac8",
+          "native_entrypoint": "0x7ffd340560a0",
+          "parameters": [
+            {
+              "name": "uid",
+              "code": 10,
+              "kind": "int64"
+            }
+          ],
+          "return_type": {
+            "code": 18,
+            "kind": "class"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "GetItemCount",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36bd05d0",
+          "native_entrypoint": "0x7ffd340562d0",
+          "parameters": [
+            {
+              "name": "itemId",
+              "code": 17,
+              "kind": "value_type"
+            }
+          ],
+          "return_type": {
+            "code": 10,
+            "kind": "int64"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.Model.NpcModel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x30c25870",
+      "methods": [
+        {
+          "name": "AddIntimacy",
+          "expected_parameter_count": 3,
+          "found": true,
+          "method_info": "0x31adb720",
+          "native_entrypoint": "0x7ffd33eae370",
+          "parameters": [
+            {
+              "name": "addValue",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "commissionAffinityActionType",
+              "code": 17,
+              "kind": "value_type"
+            },
+            {
+              "name": "additionalGainPercent",
+              "code": 10,
+              "kind": "int64"
+            }
+          ],
+          "return_type": {
+            "code": 17,
+            "kind": "value_type"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "LearnGuidedArcaneSkill",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x31addbe8",
+          "native_entrypoint": "0x7ffd33ec7f20",
+          "parameters": [
+            {
+              "name": "skillId",
+              "code": 17,
+              "kind": "value_type"
+            }
+          ],
+          "return_type": {
+            "code": 2,
+            "kind": "bool"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "PreviewIntimacyChange",
+          "expected_parameter_count": 3,
+          "found": true,
+          "method_info": "0x31adb6c8",
+          "native_entrypoint": "0x7ffd33eca340",
+          "parameters": [
+            {
+              "name": "addValue",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "currentIntimacy",
+              "code": 21,
+              "kind": "generic_instance"
+            },
+            {
+              "name": "additionalGainPercent",
+              "code": 10,
+              "kind": "int64"
+            }
+          ],
+          "return_type": {
+            "code": 17,
+            "kind": "value_type"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "set_MaxIntimacy",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x31adb098",
+          "native_entrypoint": "0x7ffd33486f30",
+          "parameters": [
+            {
+              "name": "value",
+              "code": 8,
+              "kind": "int32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.Model.Player.Components.AlchemyModel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x34339bc0",
+      "methods": [
+        {
+          "name": "ApplySettlement",
+          "expected_parameter_count": 5,
+          "found": true,
+          "method_info": "0x36b77e78",
+          "native_entrypoint": "0x7ffd3400c470",
+          "parameters": [
+            {
+              "name": "finalLevel",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "finalExp",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "bestScore",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "newUnlockedTalentIds",
+              "code": 21,
+              "kind": "generic_instance"
+            },
+            {
+              "name": "talentPointsEarned",
+              "code": 8,
+              "kind": "int32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "set_TalentPoints",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36b775e0",
+          "native_entrypoint": "0x7ffd3322b300",
+          "parameters": [
+            {
+              "name": "value",
+              "code": 8,
+              "kind": "int32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.Model.Player.Components.CombatModel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x33b972b0",
+      "methods": [
+        {
+          "name": "AddCultivateExp",
+          "expected_parameter_count": 3,
+          "found": true,
+          "method_info": "0x36b90ec8",
+          "native_entrypoint": "0x7ffd33fee1e0",
+          "parameters": [
+            {
+              "name": "exp",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "suppressFeedback",
+              "code": 2,
+              "kind": "bool"
+            },
+            {
+              "name": "baseExp",
+              "code": 8,
+              "kind": "int32"
+            }
+          ],
+          "return_type": {
+            "code": 2,
+            "kind": "bool"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "LearnSkill",
+          "expected_parameter_count": 3,
+          "found": true,
+          "method_info": "0x36b8f5b0",
+          "native_entrypoint": "0x7ffd34001390",
+          "parameters": [
+            {
+              "name": "skillId",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "level",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "notifyWorld",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 2,
+            "kind": "bool"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "RemoveSkill",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36b8df58",
+          "native_entrypoint": "0x7ffd340035d0",
+          "parameters": [
+            {
+              "name": "skillId",
+              "code": 17,
+              "kind": "value_type"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "RestoreAllCurrentAttributesToMax",
+          "expected_parameter_count": 0,
+          "found": true,
+          "method_info": "0x36b8e060",
+          "native_entrypoint": "0x7ffd34003fe0",
+          "parameters": [],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "RestoreHealthToMax",
+          "expected_parameter_count": 0,
+          "found": true,
+          "method_info": "0x36b8e218",
+          "native_entrypoint": "0x7ffd34004480",
+          "parameters": [],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "RestoreManaToMax",
+          "expected_parameter_count": 0,
+          "found": true,
+          "method_info": "0x36b8e270",
+          "native_entrypoint": "0x7ffd34004490",
+          "parameters": [],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "RestoreStaminaToMax",
+          "expected_parameter_count": 0,
+          "found": true,
+          "method_info": "0x36b8e1c0",
+          "native_entrypoint": "0x7ffd340044a0",
+          "parameters": [],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "SetRoleAttribute",
+          "expected_parameter_count": 2,
+          "found": true,
+          "method_info": "0x36b8e8f8",
+          "native_entrypoint": "0x7ffd340051d0",
+          "parameters": [
+            {
+              "name": "attrId",
+              "code": 17,
+              "kind": "value_type"
+            },
+            {
+              "name": "value",
+              "code": 12,
+              "kind": "float32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "ValidateRoleAttribute",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36b8eb60",
+          "native_entrypoint": "0x7ffd3400a0f0",
+          "parameters": [
+            {
+              "name": "attrId",
+              "code": 17,
+              "kind": "value_type"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.Model.Player.Components.RefiningPillsModel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x344b2510",
+      "methods": [
+        {
+          "name": "TryApplyExpGain",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36bb2748",
+          "native_entrypoint": "0x7ffd3403fdb0",
+          "parameters": [
+            {
+              "name": "change",
+              "code": 17,
+              "kind": "value_type"
+            }
+          ],
+          "return_type": {
+            "code": 2,
+            "kind": "bool"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.Model.Player.Components.TalentPathModel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x3407ea10",
+      "methods": [
+        {
+          "name": "AddPathPoints",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36bbb8c8",
+          "native_entrypoint": "0x7ffd340484f0",
+          "parameters": [
+            {
+              "name": "amount",
+              "code": 8,
+              "kind": "int32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "AddPathPoints",
+          "expected_parameter_count": 2,
+          "found": true,
+          "method_info": "0x36bbb978",
+          "native_entrypoint": "0x7ffd34048590",
+          "parameters": [
+            {
+              "name": "amount",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "markUnread",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "AddSpiritPoints",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36bbb9d0",
+          "native_entrypoint": "0x7ffd34048640",
+          "parameters": [
+            {
+              "name": "amount",
+              "code": 8,
+              "kind": "int32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "AddSpiritPoints",
+          "expected_parameter_count": 2,
+          "found": true,
+          "method_info": "0x36bbba80",
+          "native_entrypoint": "0x7ffd340486e0",
+          "parameters": [
+            {
+              "name": "amount",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "markUnread",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.Model.PlayerModel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x31ae6670",
+      "methods": [
+        {
+          "name": "IncreaseInteractAttributeValueCore",
+          "expected_parameter_count": 3,
+          "found": true,
+          "method_info": "0x31aed378",
+          "native_entrypoint": "0x7ffd33fc7860",
+          "parameters": [
+            {
+              "name": "attrId",
+              "code": 17,
+              "kind": "value_type"
+            },
+            {
+              "name": "increaseValue",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "applyTalentBonus",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 17,
+            "kind": "value_type"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "ModifyMaxLifespan",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x31aedb08",
+          "native_entrypoint": "0x7ffd33fc87c0",
+          "parameters": [
+            {
+              "name": "delta",
+              "code": 12,
+              "kind": "float32"
+            }
+          ],
+          "return_type": {
+            "code": 12,
+            "kind": "float32"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.ReputationManager",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x33f274f0",
+      "methods": [
+        {
+          "name": "ChangeCityReputation",
+          "expected_parameter_count": 4,
+          "found": true,
+          "method_info": "0x3633cb38",
+          "native_entrypoint": "0x7ffd34aef5e0",
+          "parameters": [
+            {
+              "name": "townId",
+              "code": 17,
+              "kind": "value_type"
+            },
+            {
+              "name": "delta",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "source",
+              "code": 14,
+              "kind": "string"
+            },
+            {
+              "name": "showTip",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 8,
+            "kind": "int32"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "ChangePlayerAlignment",
+          "expected_parameter_count": 5,
+          "found": true,
+          "method_info": "0x3633ca88",
+          "native_entrypoint": "0x7ffd34aefaa0",
+          "parameters": [
+            {
+              "name": "delta",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "source",
+              "code": 14,
+              "kind": "string"
+            },
+            {
+              "name": "showTip",
+              "code": 2,
+              "kind": "bool"
+            },
+            {
+              "name": "applyGainModifier",
+              "code": 2,
+              "kind": "bool"
+            },
+            {
+              "name": "displayBaseDelta",
+              "code": 21,
+              "kind": "generic_instance"
+            }
+          ],
+          "return_type": {
+            "code": 2,
+            "kind": "bool"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "ChangeSectReputation",
+          "expected_parameter_count": 4,
+          "found": true,
+          "method_info": "0x3633cbe8",
+          "native_entrypoint": "0x7ffd34aefdc0",
+          "parameters": [
+            {
+              "name": "sectId",
+              "code": 17,
+              "kind": "value_type"
+            },
+            {
+              "name": "delta",
+              "code": 8,
+              "kind": "int32"
+            },
+            {
+              "name": "source",
+              "code": 14,
+              "kind": "string"
+            },
+            {
+              "name": "showTip",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 8,
+            "kind": "int32"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "GetCityReputation",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x3633cae0",
+          "native_entrypoint": "0x7ffd34af11e0",
+          "parameters": [
+            {
+              "name": "townId",
+              "code": 17,
+              "kind": "value_type"
+            }
+          ],
+          "return_type": {
+            "code": 8,
+            "kind": "int32"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "GetPlayerAlignmentValue",
+          "expected_parameter_count": 0,
+          "found": true,
+          "method_info": "0x3633c8d0",
+          "native_entrypoint": "0x7ffd34af1d00",
+          "parameters": [],
+          "return_type": {
+            "code": 8,
+            "kind": "int32"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "GetSectReputation",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x3633cb90",
+          "native_entrypoint": "0x7ffd34af20d0",
+          "parameters": [
+            {
+              "name": "sectId",
+              "code": 17,
+              "kind": "value_type"
+            }
+          ],
+          "return_type": {
+            "code": 8,
+            "kind": "int32"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.SpaceHandlers.BaseSpaceHandler",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x33b44b90",
+      "methods": [
+        {
+          "name": "ClearHarvestCooldown",
+          "expected_parameter_count": 2,
+          "found": true,
+          "method_info": "0x35c52090",
+          "native_entrypoint": "0x7ffd33de7f80",
+          "parameters": [
+            {
+              "name": "subId",
+              "code": 17,
+              "kind": "value_type"
+            },
+            {
+              "name": "dispatchEvent",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        },
+        {
+          "name": "SetHarvestCooldownUnits",
+          "expected_parameter_count": 3,
+          "found": true,
+          "method_info": "0x35c52038",
+          "native_entrypoint": "0x7ffd33deb080",
+          "parameters": [
+            {
+              "name": "subId",
+              "code": 17,
+              "kind": "value_type"
+            },
+            {
+              "name": "nextRecoverUnits",
+              "code": 10,
+              "kind": "int64"
+            },
+            {
+              "name": "dispatchEvent",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.SpaceInteractAreaElementModel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x33ee6600",
+      "methods": [
+        {
+          "name": "OpenTargetSceneHarvestImpl",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x3650b7d0",
+          "native_entrypoint": "0x7ffd35003a40",
+          "parameters": [
+            {
+              "name": "harvestId",
+              "code": 17,
+              "kind": "value_type"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.StealManager",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x343f3160",
+      "methods": [
+        {
+          "name": "SetDebugSuccessRateOverride",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x36379d00",
+          "native_entrypoint": "0x7ffd34b358e0",
+          "parameters": [
+            {
+              "name": "rate",
+              "code": 21,
+              "kind": "generic_instance"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.UI.UPFLogic.DualCultivate.DualCultivatePanel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x340b5b90",
+      "methods": [
+        {
+          "name": "GM_ForceSettlement",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x340a1c08",
+          "native_entrypoint": "0x7ffd33a65bd0",
+          "parameters": [
+            {
+              "name": "isWin",
+              "code": 2,
+              "kind": "bool"
+            }
+          ],
+          "return_type": {
+            "code": 2,
+            "kind": "bool"
+          },
+          "signature_verified": true
+        }
+      ]
+    },
+    {
+      "name": "Game.UI.UPFLogic.RefiningPills.UPFRefiningPillsQtePanel",
+      "image": "Game.dll",
+      "found": true,
+      "address": "0x33eb4dd0",
+      "methods": [
+        {
+          "name": "EmitQteResult",
+          "expected_parameter_count": 1,
+          "found": true,
+          "method_info": "0x33cc31d8",
+          "native_entrypoint": "0x7ffd3384b5b0",
+          "parameters": [
+            {
+              "name": "quality",
+              "code": 8,
+              "kind": "int32"
+            }
+          ],
+          "return_type": {
+            "code": 1,
+            "kind": "void"
+          },
+          "signature_verified": true
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "Game.dll",
+      "address": "0x3024f170"
+    },
+    {
+      "name": "Unity.RenderPipelines.HighDefinition.Runtime.dll",
+      "address": "0x3024f1b8"
+    },
+    {
+      "name": "mscorlib.dll",
+      "address": "0x3024f200"
+    },
+    {
+      "name": "UnityEngine.UIElementsModule.dll",
+      "address": "0x3024f248"
+    },
+    {
+      "name": "Unity.InputSystem.dll",
+      "address": "0x3024f290"
+    },
+    {
+      "name": "System.Xml.dll",
+      "address": "0x3024f2d8"
+    },
+    {
+      "name": "System.dll",
+      "address": "0x3024f320"
+    },
+    {
+      "name": "Unity.Mathematics.dll",
+      "address": "0x3024f368"
+    },
+    {
+      "name": "Newtonsoft.Json.dll",
+      "address": "0x3024f3b0"
+    },
+    {
+      "name": "UnityEngine.CoreModule.dll",
+      "address": "0x3024f3f8"
+    },
+    {
+      "name": "System.Data.dll",
+      "address": "0x3024f440"
+    },
+    {
+      "name": "Loxodon.Framework.dll",
+      "address": "0x3024f488"
+    },
+    {
+      "name": "UniTask.dll",
+      "address": "0x3024f4d0"
+    },
+    {
+      "name": "Unity.RenderPipelines.Core.Runtime.dll",
+      "address": "0x3024f518"
+    },
+    {
+      "name": "A1.UPF.Runtime.dll",
+      "address": "0x3024f560"
+    },
+    {
+      "name": "Unity.Cinemachine.dll",
+      "address": "0x3024f5a8"
+    },
+    {
+      "name": "System.Core.dll",
+      "address": "0x3024f5f0"
+    },
+    {
+      "name": "com.rlabrecque.steamworks.net.dll",
+      "address": "0x3024f638"
+    },
+    {
+      "name": "AK.Wwise.Unity.API.dll",
+      "address": "0x3024f680"
+    },
+    {
+      "name": "Unity.Collections.dll",
+      "address": "0x3024f6c8"
+    },
+    {
+      "name": "Unity.TextMeshPro.dll",
+      "address": "0x3024f710"
+    },
+    {
+      "name": "MessagePack.dll",
+      "address": "0x3024f758"
+    },
+    {
+      "name": "JNGame.SoundSystem.dll",
+      "address": "0x3024f7a0"
+    },
+    {
+      "name": "GMSDK.Runtime.dll",
+      "address": "0x3024f7e8"
+    },
+    {
+      "name": "UnityBehaviorDesigner.dll",
+      "address": "0x3024f830"
+    },
+    {
+      "name": "Unity.Burst.dll",
+      "address": "0x3024f878"
+    },
+    {
+      "name": "UnityEngine.UI.dll",
+      "address": "0x3024f8c0"
+    },
+    {
+      "name": "YooAsset.dll",
+      "address": "0x3024f908"
+    },
+    {
+      "name": "UnityEngine.TextCoreTextEngineModule.dll",
+      "address": "0x3024f950"
+    },
+    {
+      "name": "Antlr4.Runtime.Standard.dll",
+      "address": "0x3024f998"
+    },
+    {
+      "name": "A1.Flow.Runtime.dll",
+      "address": "0x3024f9e0"
+    },
+    {
+      "name": "AVProVideo.Runtime.dll",
+      "address": "0x3024fa28"
+    },
+    {
+      "name": "Luban.Expr.Runtime.dll",
+      "address": "0x3024fa70"
+    },
+    {
+      "name": "LitMotion.dll",
+      "address": "0x3024fab8"
+    },
+    {
+      "name": "Sirenix.Utilities.dll",
+      "address": "0x3024fb00"
+    },
+    {
+      "name": "Unity.Splines.dll",
+      "address": "0x3024fb48"
+    },
+    {
+      "name": "Luban.Expr.Parser.dll",
+      "address": "0x3024fb90"
+    },
+    {
+      "name": "UnityEngine.IMGUIModule.dll",
+      "address": "0x3024fbd8"
+    },
+    {
+      "name": "Unity.Timeline.dll",
+      "address": "0x3024fc20"
+    },
+    {
+      "name": "A1GUI.dll",
+      "address": "0x3024fc68"
+    },
+    {
+      "name": "Mono.Security.dll",
+      "address": "0x3024fcb0"
+    },
+    {
+      "name": "BehaviorDesigner.Runtime.dll",
+      "address": "0x3024fcf8"
+    },
+    {
+      "name": "JNGame.Utils.Runtime.dll",
+      "address": "0x3024fd40"
+    },
+    {
+      "name": "CompositePlayer.Runtime.dll",
+      "address": "0x3024fd88"
+    },
+    {
+      "name": "DA_Assets.Shared.dll",
+      "address": "0x3024fdd0"
+    },
+    {
+      "name": "LitMotion.Extensions.dll",
+      "address": "0x3024fe18"
+    },
+    {
+      "name": "System.Collections.Immutable.dll",
+      "address": "0x3024fe60"
+    },
+    {
+      "name": "Sirenix.OdinInspector.Attributes.dll",
+      "address": "0x3024fea8"
+    },
+    {
+      "name": "Unity.VisualEffectGraph.Runtime.dll",
+      "address": "0x3024fef0"
+    },
+    {
+      "name": "GameMedia.Runtime.dll",
+      "address": "0x3024ff38"
+    },
+    {
+      "name": "AssetKits.ParticleImage.Runtime.dll",
+      "address": "0x3024ff80"
+    },
+    {
+      "name": "SimpleTestFramework.Common.dll",
+      "address": "0x3024ffc8"
+    },
+    {
+      "name": "System.Net.Http.dll",
+      "address": "0x30250010"
+    },
+    {
+      "name": "System.IO.Compression.dll",
+      "address": "0x30250058"
+    },
+    {
+      "name": "Imagine.Runtime.dll",
+      "address": "0x302500a0"
+    },
+    {
+      "name": "A1SoundSystem.dll",
+      "address": "0x302500e8"
+    },
+    {
+      "name": "UnityEngine.dll",
+      "address": "0x30250130"
+    },
+    {
+      "name": "SimpleSave.Runtime.dll",
+      "address": "0x30250178"
+    },
+    {
+      "name": "A1Ainpc.Runtime.dll",
+      "address": "0x302501c0"
+    },
+    {
+      "name": "Luban.Runtime.dll",
+      "address": "0x30250208"
+    },
+    {
+      "name": "System.Drawing.dll",
+      "address": "0x30250250"
+    },
+    {
+      "name": "IneffabilisArcanum.InTerra.Scripts.dll",
+      "address": "0x30250298"
+    },
+    {
+      "name": "UnityEngine.PropertiesModule.dll",
+      "address": "0x302502e0"
+    },
+    {
+      "name": "UnityEngine.AndroidJNIModule.dll",
+      "address": "0x30250328"
+    },
+    {
+      "name": "System.Numerics.dll",
+      "address": "0x30250370"
+    },
+    {
+      "name": "UnityEngine.AnimationModule.dll",
+      "address": "0x302503b8"
+    },
+    {
+      "name": "System.Xml.Linq.dll",
+      "address": "0x30250400"
+    },
+    {
+      "name": "LitMotion.Animation.dll",
+      "address": "0x30250448"
+    },
+    {
+      "name": "FancyScrollView.dll",
+      "address": "0x30250490"
+    },
+    {
+      "name": "Assembly-CSharp.dll",
+      "address": "0x302504d8"
+    },
+    {
+      "name": "UnityEngine.PhysicsModule.dll",
+      "address": "0x30250520"
+    },
+    {
+      "name": "UnityEngine.UnityWebRequestModule.dll",
+      "address": "0x30250568"
+    },
+    {
+      "name": "UnityEngine.ParticleSystemModule.dll",
+      "address": "0x302505b0"
+    },
+    {
+      "name": "UnityEngine.TextCoreFontEngineModule.dll",
+      "address": "0x302505f8"
+    },
+    {
+      "name": "EmeiClient.Runtime.dll",
+      "address": "0x30250640"
+    },
+    {
+      "name": "UnityEngine.XRModule.dll",
+      "address": "0x30250688"
+    },
+    {
+      "name": "UnityEngine.AudioModule.dll",
+      "address": "0x302506d0"
+    },
+    {
+      "name": "UnityEngine.Physics2DModule.dll",
+      "address": "0x30250718"
+    },
+    {
+      "name": "UnityEngine.VFXModule.dll",
+      "address": "0x30250760"
+    },
+    {
+      "name": "UnityEngine.NVIDIAModule.dll",
+      "address": "0x302507a8"
+    },
+    {
+      "name": "UnityEngine.UIModule.dll",
+      "address": "0x302507f0"
+    },
+    {
+      "name": "A1.UPF.BuiltinComponents.dll",
+      "address": "0x30250838"
+    },
+    {
+      "name": "StandaloneFileBrowser.dll",
+      "address": "0x30250880"
+    },
+    {
+      "name": "UnityEngine.TerrainModule.dll",
+      "address": "0x302508c8"
+    },
+    {
+      "name": "UnityEngine.TextRenderingModule.dll",
+      "address": "0x30250910"
+    },
+    {
+      "name": "A1Framework.dll",
+      "address": "0x30250958"
+    },
+    {
+      "name": "UnityEngine.InputLegacyModule.dll",
+      "address": "0x302509a0"
+    },
+    {
+      "name": "UnityEngine.TilemapModule.dll",
+      "address": "0x302509e8"
+    },
+    {
+      "name": "MessagePack.Annotations.dll",
+      "address": "0x30250a30"
+    },
+    {
+      "name": "UnityEngine.VideoModule.dll",
+      "address": "0x30250a78"
+    },
+    {
+      "name": "AVProVideo.Extensions.UnityUI.dll",
+      "address": "0x30250ac0"
+    },
+    {
+      "name": "Sirenix.Serialization.Config.dll",
+      "address": "0x30250b08"
+    },
+    {
+      "name": "UnityEngine.SharedInternalsModule.dll",
+      "address": "0x30250b50"
+    },
+    {
+      "name": "UnityEngine.AssetBundleModule.dll",
+      "address": "0x30250b98"
+    },
+    {
+      "name": "UnityEngine.SubsystemsModule.dll",
+      "address": "0x30250be0"
+    },
+    {
+      "name": "Microsoft.NET.StringTools.dll",
+      "address": "0x30250c28"
+    },
+    {
+      "name": "UnityEngine.AIModule.dll",
+      "address": "0x30250c70"
+    },
+    {
+      "name": "UnityEngine.DirectorModule.dll",
+      "address": "0x30250cb8"
+    },
+    {
+      "name": "UnityEngine.InputModule.dll",
+      "address": "0x30250d00"
+    },
+    {
+      "name": "UnityEngine.UnityAnalyticsModule.dll",
+      "address": "0x30250d48"
+    },
+    {
+      "name": "UnityEngine.VRModule.dll",
+      "address": "0x30250d90"
+    },
+    {
+      "name": "UnityEngine.JSONSerializeModule.dll",
+      "address": "0x30250dd8"
+    },
+    {
+      "name": "UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "address": "0x30250e20"
+    },
+    {
+      "name": "UnityEngine.UnityWebRequestAudioModule.dll",
+      "address": "0x30250e68"
+    },
+    {
+      "name": "A1ResourceSystem.dll",
+      "address": "0x30250eb0"
+    },
+    {
+      "name": "UnityEngine.ImageConversionModule.dll",
+      "address": "0x30250ef8"
+    },
+    {
+      "name": "UnityEngine.UnityWebRequestTextureModule.dll",
+      "address": "0x30250f40"
+    },
+    {
+      "name": "UnityEngine.GridModule.dll",
+      "address": "0x30250f88"
+    },
+    {
+      "name": "UnityEngine.ScreenCaptureModule.dll",
+      "address": "0x30250fd0"
+    },
+    {
+      "name": "UnityEngine.SpriteShapeModule.dll",
+      "address": "0x30251018"
+    },
+    {
+      "name": "AK.Wwise.Unity.Utilities.dll",
+      "address": "0x30251060"
+    },
+    {
+      "name": "Loxodon.Log.dll",
+      "address": "0x302510a8"
+    },
+    {
+      "name": "A1Timeline.dll",
+      "address": "0x302510f0"
+    },
+    {
+      "name": "Unity.MemoryProfiler.dll",
+      "address": "0x30251138"
+    },
+    {
+      "name": "Unity.RenderPipelines.HighDefinition.Config.Runtime.dll",
+      "address": "0x30251180"
+    },
+    {
+      "name": "System.Runtime.CompilerServices.Unsafe.dll",
+      "address": "0x302511c8"
+    },
+    {
+      "name": "System.Runtime.Serialization.dll",
+      "address": "0x30251210"
+    },
+    {
+      "name": "SimpleTestFramework.Runtime.dll",
+      "address": "0x30251258"
+    },
+    {
+      "name": "Unity.Burst.Unsafe.dll",
+      "address": "0x302512a0"
+    },
+    {
+      "name": "System.Configuration.dll",
+      "address": "0x302512e8"
+    },
+    {
+      "name": "Unity.InputSystem.ForUI.dll",
+      "address": "0x30251330"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.ILSupport.dll",
+      "address": "0x30251378"
+    },
+    {
+      "name": "__Generated",
+      "address": "0x302513c0"
+    }
+  ],
+  "process_identity": {
+    "pid": 10664,
+    "created_filetime": 134406178339456003,
+    "gameassembly_base": "0x7ffd32af0000"
+  },
+  "interface_contract_sha256": "620de70aef25262e732e96e7a4590710f4227ab79d7df3c8f19ff6d76b117ed3"
+}

@@ -1,0 +1,8462 @@
+[
+  {
+    "id": 920111,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920112,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920113,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920114,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920121,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          204,
+          205
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920122,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          204,
+          205
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          110,
+          111
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920123,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          204,
+          205
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          110,
+          111
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920124,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          204,
+          205
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          110,
+          111
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920131,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920132,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920133,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920134,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920141,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203,
+          206
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920142,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203,
+          206
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          207
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920143,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203,
+          206
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          207
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920144,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203,
+          206
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          207
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920211,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920212,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          812
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920213,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          812
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920214,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          812
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920221,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920222,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          802,
+          812,
+          803
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920223,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          802,
+          812,
+          803
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920224,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          802,
+          812,
+          803
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920231,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920232,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920233,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920234,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920241,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305,
+          306
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920242,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305,
+          306
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804,
+          805
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920243,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305,
+          306
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804,
+          805
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920244,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305,
+          306
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804,
+          805
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920311,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920312,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          808
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920313,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          808
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920314,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          808
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920321,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          404,
+          403
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920322,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          404,
+          403
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          807,
+          808,
+          809
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920323,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          404,
+          403
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          807,
+          808,
+          809
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920324,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          404,
+          403
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          807,
+          808,
+          809
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920331,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920332,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920333,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920334,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920341,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405,
+          406
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920342,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405,
+          406
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810,
+          811
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920343,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405,
+          406
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810,
+          811
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920344,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405,
+          406
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810,
+          811
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920411,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920412,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          603
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920413,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          603
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920414,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          603
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920421,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          104,
+          106
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920422,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          104,
+          106
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          602,
+          603,
+          604
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920423,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          104,
+          106
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          602,
+          603,
+          604
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920424,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          104,
+          106
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          602,
+          603,
+          604
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920431,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920432,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920433,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920434,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920441,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102,
+          105
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920442,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102,
+          105
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920443,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102,
+          105
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920444,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102,
+          105
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 920511,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920512,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920513,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920514,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920521,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          503,
+          504
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920522,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          503,
+          504
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          704,
+          703
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920523,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          503,
+          504
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          704,
+          703
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920524,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          503,
+          504
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          704,
+          703
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920531,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920532,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920533,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920534,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920541,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920542,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705,
+          706
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920543,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705,
+          706
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920544,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705,
+          706
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920611,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          204
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920612,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          204
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          110
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920613,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          204
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          110
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920614,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          204
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          110
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920621,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          205
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920622,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          205
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          111
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920623,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          205
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          111
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920624,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          205
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          111
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920631,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920632,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920633,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920634,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920641,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203,
+          206
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920642,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203,
+          206
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          207
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920643,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203,
+          206
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          207
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920644,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          204,
+          205,
+          203,
+          206
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          207
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 920711,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          302,
+          304
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920712,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          302,
+          304
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          802,
+          812
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920713,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          302,
+          304
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          802,
+          812
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920714,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          302,
+          304
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          802,
+          812
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920721,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920722,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          812,
+          803
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920723,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          812,
+          803
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920724,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          812,
+          803
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920731,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920732,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920733,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920734,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920741,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305,
+          306
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920742,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305,
+          306
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804,
+          805
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920743,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305,
+          306
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804,
+          805
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920744,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          304,
+          303,
+          305,
+          306
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          812,
+          803,
+          804,
+          805
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 920811,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          502,
+          503
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920812,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          502,
+          503
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          702,
+          704
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920813,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          502,
+          503
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          702,
+          704
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920814,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          502,
+          503
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          702,
+          704
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920821,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          504
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920822,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          504
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920823,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          504
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920824,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          504
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920831,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920832,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920833,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920834,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920841,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920842,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705,
+          706
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920843,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705,
+          706
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920844,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          704,
+          703,
+          705,
+          706
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 920911,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          404
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920912,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          404
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          807,
+          808
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920913,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          404
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          807,
+          808
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920914,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          404
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          807,
+          808
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920921,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920922,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          808,
+          809
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920923,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          808,
+          809
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920924,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          808,
+          809
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920931,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920932,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920933,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920934,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920941,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405,
+          406
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920942,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405,
+          406
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810,
+          811
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920943,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405,
+          406
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810,
+          811
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 920944,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          404,
+          403,
+          405,
+          406
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810,
+          811
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 921011,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          104
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921012,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          104
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          602,
+          603
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921013,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          104
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          602,
+          603
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921014,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          104
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          602,
+          603
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921021,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          106
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921022,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          106
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          603,
+          604
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921023,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          106
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          603,
+          604
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921024,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          106
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          603,
+          604
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921031,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921032,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921033,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921034,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921041,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102,
+          105
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921042,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102,
+          105
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921043,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102,
+          105
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 921044,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          103,
+          104,
+          106,
+          102,
+          105
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925111,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925112,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925113,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925114,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925121,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925122,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925123,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925124,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925131,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925132,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703,
+          704,
+          705
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925133,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703,
+          704,
+          705
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925134,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703,
+          704,
+          705
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925141,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925142,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703,
+          704,
+          705,
+          706
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925143,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703,
+          704,
+          705,
+          706
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925144,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          105
+        ],
+        "arcaneList": [
+          501,
+          502,
+          503,
+          504,
+          505,
+          506
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          113
+        ],
+        "arcaneList": [
+          701,
+          702,
+          703,
+          704,
+          705,
+          706
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      4
+    ]
+  },
+  {
+    "id": 925211,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925212,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925213,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925214,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925221,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925222,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925223,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925224,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925231,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925232,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925233,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925234,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925241,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925242,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925243,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925244,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          101
+        ],
+        "arcaneList": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          106
+        ],
+        "arcaneList": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      1
+    ]
+  },
+  {
+    "id": 925311,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925312,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925313,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925314,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925321,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925322,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925323,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925324,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925331,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925332,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925333,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925334,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925341,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203,
+          204,
+          205,
+          206
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925342,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203,
+          204,
+          205,
+          206
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          207
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925343,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203,
+          204,
+          205,
+          206
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          207
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925344,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          102
+        ],
+        "arcaneList": [
+          201,
+          202,
+          203,
+          204,
+          205,
+          206
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          107
+        ],
+        "arcaneList": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          207
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      5
+    ]
+  },
+  {
+    "id": 925411,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925412,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925413,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925414,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925421,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925422,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          803
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925423,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          803
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925424,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          803
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925431,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303,
+          304,
+          305
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925432,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303,
+          304,
+          305
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          803,
+          804,
+          805
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925433,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303,
+          304,
+          305
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          803,
+          804,
+          805
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925434,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303,
+          304,
+          305
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          803,
+          804,
+          805
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925441,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303,
+          304,
+          305,
+          306
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925442,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303,
+          304,
+          305,
+          306
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          803,
+          804,
+          805,
+          812
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925443,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303,
+          304,
+          305,
+          306
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          803,
+          804,
+          805,
+          812
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925444,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          103
+        ],
+        "arcaneList": [
+          301,
+          302,
+          303,
+          304,
+          305,
+          306
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          114
+        ],
+        "arcaneList": [
+          801,
+          802,
+          803,
+          804,
+          805,
+          812
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      3
+    ]
+  },
+  {
+    "id": 925511,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925512,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925513,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925514,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925521,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925522,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925523,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925524,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925531,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403,
+          404,
+          405
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925532,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403,
+          404,
+          405
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925533,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403,
+          404,
+          405
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925534,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403,
+          404,
+          405
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925541,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403,
+          404,
+          405,
+          406
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925542,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403,
+          404,
+          405,
+          406
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810,
+          811
+        ],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925543,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403,
+          404,
+          405,
+          406
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810,
+          811
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  },
+  {
+    "id": 925544,
+    "intervalList": [
+      {
+        "npcLayerId": 1,
+        "skillList": [
+          104
+        ],
+        "arcaneList": [
+          401,
+          402,
+          403,
+          404,
+          405,
+          406
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 21,
+        "skillList": [
+          1005
+        ],
+        "arcaneList": [
+          806,
+          807,
+          808,
+          809,
+          810,
+          811
+        ],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 31,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      },
+      {
+        "npcLayerId": 41,
+        "skillList": [],
+        "arcaneList": [],
+        "artifactList": []
+      }
+    ],
+    "weakElementList": [
+      2
+    ]
+  }
+]

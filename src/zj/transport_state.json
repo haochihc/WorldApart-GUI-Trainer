@@ -1,0 +1,1 @@
+{"pid": 10664, "completed": true, "thread_id": 36592, "thread_matches": true, "attached_thread": true, "exception": "0x0", "returned_object": "0x467467920", "persistent_transport": true, "hook_persistent": true, "hook_removed": false, "retained_buffer_bytes": 8192, "channel_calls": 10, "channel_buffer": "0x1e15a0000"}

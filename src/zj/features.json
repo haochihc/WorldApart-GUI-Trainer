@@ -1,0 +1,2155 @@
+[
+  {
+    "id": "basic.infinite_stamina",
+    "name": "无限精力",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "RestoreStaminaToMax",
+        "parameters": 0,
+        "token": "0x601ac41",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "周期恢复到当前有效精力上限；消耗后回满已由玩家确认。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "initial_restore": true,
+        "repeated_consumption_restore": true,
+        "user_confirmation": "成功，精力锁定为174满值",
+        "poll_interval_seconds": 0.35,
+        "effective_max_from_game": true,
+        "all_activity_types_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.infinite_health",
+    "name": "无限生命",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "RestoreHealthToMax",
+        "parameters": 0,
+        "token": "0x601ac42",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "周期调用游戏原生恢复接口至装备与增益后的实际上限；无限生命不等于无敌，不能阻止瞬间致死伤害。持续消耗后的恢复仍需实测。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "runtime_readback_verified",
+      "scope": {
+        "gameplay_confirmation_pending": true,
+        "automatic_readback": true,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.infinite_mana",
+    "name": "无限灵力",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "RestoreManaToMax",
+        "parameters": 0,
+        "token": "0x601ac43",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "周期调用游戏原生恢复接口至装备与增益后的实际上限；无限生命不等于无敌，不能阻止瞬间致死伤害。持续消耗后的恢复仍需实测。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "runtime_readback_verified",
+      "scope": {
+        "gameplay_confirmation_pending": true,
+        "automatic_readback": true,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.invincible",
+    "name": "无敌",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [],
+    "blockers": [],
+    "notes": "玩家承受的已定位战斗伤害通道归零，并拦截经过免疫入口的敌方效果。原生分支测试、补丁安装及关闭恢复已通过；完整战斗和环境伤害待验证。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.invincible",
+          "scope": "installation/control/restore",
+          "install": {
+            "feature": "basic.invincible",
+            "enabled": true,
+            "verified": true,
+            "scope": "hook installation/flag readback; combat outcome verification pending"
+          },
+          "passed": true,
+          "restore": {
+            "feature": "basic.invincible",
+            "enabled": false,
+            "verified": true,
+            "scope": "hook installation/flag readback; combat outcome verification pending"
+          }
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100",
+      "native_patches_revalidated": true,
+      "native_patches_gameplay_verification_pending": true
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.one_hit_kill",
+    "name": "秒杀",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [],
+    "blockers": [],
+    "notes": "玩家对敌方的已定位伤害通道设为9999999；护盾及后续结算可能影响最终扣血。原生分支测试、补丁安装及关闭恢复已通过；完整战斗待验证。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.one_hit_kill",
+          "scope": "installation/control/restore",
+          "install": {
+            "feature": "basic.one_hit_kill",
+            "enabled": true,
+            "verified": true,
+            "scope": "hook installation/flag readback; combat outcome verification pending"
+          },
+          "passed": true,
+          "restore": {
+            "feature": "basic.one_hit_kill",
+            "enabled": false,
+            "verified": true,
+            "scope": "hook installation/flag readback; combat outcome verification pending"
+          }
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100",
+      "native_patches_revalidated": true,
+      "native_patches_gameplay_verification_pending": true
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.interaction_uses",
+    "name": "NPC互动次数不减",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [],
+    "blockers": [],
+    "notes": "周期清除已有NPC互动使用记录和玩家切磋计数；不改心情、任务状态及互动前置条件。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.speed",
+    "name": "全局加速",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "number",
+        "min": 0.05,
+        "max": 100
+      }
+    },
+    "persistent": false,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.GameTimeScaleController",
+        "name": "SetBaseScale",
+        "parameters": 1,
+        "token": "0x600a02c",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.speed",
+          "read": 1.0,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "live_model_readback_verified": true,
+        "restoration_verified": true,
+        "save_reload_verified": false,
+        "tested_scales": [
+          1,
+          2
+        ],
+        "effective_scale_verified": true
+      }
+    }
+  },
+  {
+    "id": "basic.freeze_world_time",
+    "name": "锁定世界时间",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": false,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.GameTimeManager",
+        "name": "UpdateCurGameTimeUnit",
+        "parameters": 1,
+        "token": "0x600c3bb",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.GameTimeManager",
+        "name": "UpdateCurGameTimeDay",
+        "parameters": 2,
+        "token": "0x600c3bc",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "阻止逻辑时间推进；不冻结画面或用回拨日期代替",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.steal_success",
+    "name": "偷窃必定成功",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": false,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.StealManager",
+        "name": "SetDebugSuccessRateOverride",
+        "parameters": 1,
+        "token": "0x600ad8e",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "成功率与境界/物品准入限制分别验证",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "runtime_readback_verified",
+      "scope": {
+        "gameplay_confirmation_pending": true,
+        "automatic_readback": true,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.harvest_multiplier",
+    "name": "采集倍率",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "number",
+        "min": 0.01,
+        "max": 10000
+      }
+    },
+    "persistent": false,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.SpaceInteractAreaElementModel",
+        "name": "OpenTargetSceneHarvestImpl",
+        "parameters": 1,
+        "token": "0x600e788",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "最终采集结算数量乘倍率，向下取整；设为1恢复，关闭修改器恢复。不放大购买、拾取或修改器添加物品。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.harvest_multiplier",
+          "scope": "installation/control/restore",
+          "install": {
+            "feature": "basic.harvest_multiplier",
+            "before": {
+              "value": 1.0,
+              "enabled": false,
+              "hits": 0,
+              "last_before": null,
+              "last_after": null
+            },
+            "after": {
+              "value": 3.0,
+              "enabled": true,
+              "hits": 0,
+              "last_before": 0,
+              "last_after": 0
+            },
+            "verified": true,
+            "scope": "采集最终奖励数量",
+            "reset_value": 1
+          },
+          "passed": true,
+          "restore": {
+            "feature": "basic.harvest_multiplier",
+            "before": {
+              "value": 3.0,
+              "enabled": true,
+              "hits": 0,
+              "last_before": 0,
+              "last_after": 0
+            },
+            "after": {
+              "value": 1.0,
+              "enabled": false,
+              "hits": 0,
+              "last_before": null,
+              "last_after": null
+            },
+            "verified": true,
+            "restored": true
+          }
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100",
+      "adapted_in_build": "26559738",
+      "strategy": "native_patch"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "native_scalar_tests_passed": true,
+        "full_gameplay_confirmation_pending": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false,
+        "live_install_control_restore_verified": true
+      }
+    }
+  },
+  {
+    "id": "basic.harvest_reset",
+    "name": "清除当前场景采集冷却",
+    "category": 1,
+    "parameters": {},
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.SpaceHandlers.BaseSpaceHandler",
+        "name": "ClearHarvestCooldown",
+        "parameters": 2,
+        "token": "0x60188fe",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.harvest_no_cooldown",
+    "name": "采集冷却始终为零",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.SpaceHandlers.BaseSpaceHandler",
+        "name": "SetHarvestCooldownUnits",
+        "parameters": 3,
+        "token": "0x60188fd",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.path_points",
+    "name": "自定义道途点",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.TalentPathModel",
+        "name": "AddPathPoints",
+        "parameters": 1,
+        "token": "0x601b264",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.Model.Player.Components.TalentPathModel",
+        "name": "AddPathPoints",
+        "parameters": 2,
+        "token": "0x601b266",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "目标值设置需计算差值，经验变更须同步等级/奖励",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.path_points",
+          "read": 701,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "save_reload_verified": false,
+        "source": "core_verification.json"
+      }
+    }
+  },
+  {
+    "id": "basic.spirit_points",
+    "name": "自定义灵根点",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.TalentPathModel",
+        "name": "AddSpiritPoints",
+        "parameters": 1,
+        "token": "0x601b267",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.Model.Player.Components.TalentPathModel",
+        "name": "AddSpiritPoints",
+        "parameters": 2,
+        "token": "0x601b269",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "目标值设置需计算差值，经验变更须同步等级/奖励",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.spirit_points",
+          "read": 9403,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "save_reload_verified": false,
+        "source": "core_verification.json"
+      }
+    }
+  },
+  {
+    "id": "basic.alchemy_exp",
+    "name": "自定义炼器经验",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.AlchemyModel",
+        "name": "ApplySettlement",
+        "parameters": 5,
+        "token": "0x601ab41",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "直接设置当前等级内经验，保持炼器等级和天赋点不变",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.alchemy_exp",
+          "read": 93822,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "live_model_readback_verified": true,
+        "restoration_verified": true,
+        "save_reload_verified": false,
+        "tested_level": 9,
+        "cross_level_transition_verified": false,
+        "level_rewards_granted": false
+      }
+    }
+  },
+  {
+    "id": "basic.alchemy_talent_points",
+    "name": "自定义炼器天赋点",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.AlchemyModel",
+        "name": "set_TalentPoints",
+        "parameters": 1,
+        "token": "0x601ab28",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "目标值设置需计算差值，经验变更须同步等级/奖励",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.alchemy_talent_points",
+          "read": 9929,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "save_reload_verified": false,
+        "source": "core_verification.json"
+      }
+    }
+  },
+  {
+    "id": "basic.pill_exp",
+    "name": "自定义炼丹经验",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.RefiningPillsModel",
+        "name": "TryApplyExpGain",
+        "parameters": 1,
+        "token": "0x601b16a",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "设置累计经验并使用游戏函数计算炼丹等级；不补发升级奖励，修为限制和跨等级效果待验证",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.pill_exp",
+          "read": 1000333,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "live_model_readback_verified": true,
+        "restoration_verified": true,
+        "save_reload_verified": false,
+        "tested_level": 25,
+        "cross_level_transition_verified": false,
+        "level_rewards_granted": false
+      }
+    }
+  },
+  {
+    "id": "basic.lifespan",
+    "name": "自定义寿元",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.PlayerModel",
+        "name": "ModifyMaxLifespan",
+        "parameters": 1,
+        "token": "0x601a678",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "目标值设置需计算差值，经验变更须同步等级/奖励",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.lifespan",
+          "read": 300,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "save_reload_verified": false,
+        "source": "core_verification.json"
+      }
+    }
+  },
+  {
+    "id": "basic.cultivate_exp",
+    "name": "自定义修为",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "AddCultivateExp",
+        "parameters": 3,
+        "token": "0x601acc4",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "目标值设置需计算差值，经验变更须同步等级/奖励",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.cultivate_exp",
+          "read": 0,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "runtime_readback_verified",
+      "scope": {
+        "gameplay_confirmation_pending": true,
+        "automatic_readback": true,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.experience_multiplier",
+    "name": "经验倍率（修为）",
+    "category": 1,
+    "parameters": {
+      "value": {
+        "type": "number",
+        "min": 0,
+        "max": 10000
+      }
+    },
+    "persistent": false,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "AddCultivateExp",
+        "parameters": 3,
+        "token": "0x601acc4",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "仅主控角色正向修为经验，保留境界上限等原生限制；不放大NPC和生活技能经验。设为1恢复，关闭修改器恢复。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.experience_multiplier",
+          "scope": "installation/control/restore",
+          "install": {
+            "feature": "basic.experience_multiplier",
+            "before": {
+              "value": 1.0,
+              "enabled": false,
+              "hits": 0,
+              "last_before": null,
+              "last_after": null
+            },
+            "after": {
+              "value": 3.0,
+              "enabled": true,
+              "hits": 0,
+              "last_before": 0,
+              "last_after": 0
+            },
+            "verified": true,
+            "scope": "主控角色正向修为经验；不含生活技能经验",
+            "reset_value": 1
+          },
+          "passed": true,
+          "restore": {
+            "feature": "basic.experience_multiplier",
+            "before": {
+              "value": 3.0,
+              "enabled": true,
+              "hits": 0,
+              "last_before": 0,
+              "last_after": 0
+            },
+            "after": {
+              "value": 1.0,
+              "enabled": false,
+              "hits": 0,
+              "last_before": null,
+              "last_after": null
+            },
+            "verified": true,
+            "restored": true
+          }
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100",
+      "adapted_in_build": "26559738",
+      "strategy": "native_patch"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "native_scalar_tests_passed": true,
+        "full_gameplay_confirmation_pending": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false,
+        "live_install_control_restore_verified": true
+      }
+    }
+  },
+  {
+    "id": "basic.complete_dual",
+    "name": "自动双修成功结算",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.UI.UPFLogic.DualCultivate.DualCultivatePanel",
+        "name": "GM_ForceSettlement",
+        "parameters": 1,
+        "token": "0x60154ad",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "开启后监测就绪的双修小游戏，每个会话只提交一次；实际奖励与保存重载待验证。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.complete_pill",
+    "name": "自动炼丹成功结算",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.UI.UPFLogic.RefiningPills.UPFRefiningPillsQtePanel",
+        "name": "EmitQteResult",
+        "parameters": 1,
+        "token": "0x6012f59",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "开启后监测就绪的炼丹小游戏，每个会话只提交一次；实际奖励与保存重载待验证。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.complete_artifact",
+    "name": "炼器得分变动后设为999",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.AlchemyGameLogic",
+        "name": "set_Score",
+        "parameters": 1,
+        "token": "0x600bb48",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "监测当前炼器分数变化，设为999并刷新分数和完成按钮；由玩家手动点击完成炼制",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "score_999_observed": true,
+        "completion_button_enabled": true,
+        "crafted_item_in_bag_and_equippable": true,
+        "reward_validation_source": "user_confirmation",
+        "all_recipes_verified": false,
+        "automatic_settlement": false
+      }
+    }
+  },
+  {
+    "id": "character.attribute",
+    "name": "修改角色属性",
+    "category": 2,
+    "parameters": {
+      "attribute_id": {
+        "type": "int",
+        "min": 1,
+        "max": 2147483647
+      },
+      "value": {
+        "type": "number"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "SetRoleAttribute",
+        "parameters": 2,
+        "token": "0x601ac56",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "ValidateRoleAttribute",
+        "parameters": 1,
+        "token": "0x601ac5d",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "Target is the base attribute. Effective value includes equipment and other bonuses. Only existing attributes of the loaded character are editable.",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "save_reload_verified": false,
+        "source": "core_verification.json",
+        "sampled_attribute_ids": [
+          2
+        ],
+        "value_scope": "base_attribute",
+        "all_attribute_ids_verified": false
+      }
+    }
+  },
+  {
+    "id": "character.vitals",
+    "name": "恢复角色生命/灵力/精力",
+    "category": 2,
+    "parameters": {},
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "RestoreAllCurrentAttributesToMax",
+        "parameters": 0,
+        "token": "0x601ac3d",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "save_reload_verified": false,
+        "source": "core_verification.json",
+        "mode": "one_shot_restore_not_continuous_lock"
+      }
+    }
+  },
+  {
+    "id": "character.spirit_stones",
+    "name": "自定义灵石数量",
+    "category": 2,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Components.BagModel",
+        "name": "GetItemCount",
+        "parameters": 1,
+        "token": "0x601b4bb",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.Model.Components.BagModel",
+        "name": "AddItem",
+        "parameters": 5,
+        "token": "0x601b4bf",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "character.spirit_stones",
+          "read": 9845764,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "runtime_readback_verified",
+      "scope": {
+        "gameplay_confirmation_pending": true,
+        "automatic_readback": true,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "character.alignment",
+    "name": "设置善恶值",
+    "category": 2,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": -2147483648,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.ReputationManager",
+        "name": "GetPlayerAlignmentValue",
+        "parameters": 0,
+        "token": "0x600a936",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.ReputationManager",
+        "name": "ChangePlayerAlignment",
+        "parameters": 5,
+        "token": "0x600a93b",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "通过游戏善恶接口修改主控角色，核对playerGood+playerEvil；变更及恢复检查通过，保存重载未验证。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "character.alignment",
+          "read": 985067,
+          "passed": true
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "runtime_readback_verified",
+      "scope": {
+        "runtime_change_and_restore_verified": true,
+        "save_reload_verified": false,
+        "verification_report": "alignment_revision_verification.json"
+      }
+    }
+  },
+  {
+    "id": "items.add",
+    "name": "添加指定物品",
+    "category": 3,
+    "parameters": {
+      "item_id": {
+        "type": "int",
+        "min": 1,
+        "max": 2147483647
+      },
+      "count": {
+        "type": "int",
+        "min": 1,
+        "max": 100000
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Components.BagModel",
+        "name": "AddItem",
+        "parameters": 5,
+        "token": "0x601b4bf",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.Model.Components.BagModel",
+        "name": "CreateNewBagItem",
+        "parameters": 1,
+        "token": "0x601b4c5",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "按游戏创建规则生成；隐藏虚拟物品可能立即执行使用效果",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "all_configured_items_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "sampled_item_ids": [
+          50000,
+          210029,
+          180001,
+          33030,
+          92039
+        ],
+        "method": "game main thread AddItem with query and inventory readback",
+        "all_configured_items_verified": false,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "artifact.attribute",
+    "name": "修改法宝实例属性",
+    "category": 4,
+    "parameters": {
+      "uid": {
+        "type": "int",
+        "min": 1,
+        "max": 9223372036854775807
+      },
+      "attribute_id": {
+        "type": "int",
+        "min": 1,
+        "max": 2147483647
+      },
+      "value": {
+        "type": "number"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Components.BagModel",
+        "name": "GetByUid",
+        "parameters": 1,
+        "token": "0x601b4f8",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.AlchemyArtifactSettlementService",
+        "name": "WriteAttributes",
+        "parameters": 2,
+        "token": "0x600bc65",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "只修改选定UID；装备后必须重新计算角色属性",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "artifact.affix",
+    "name": "修改法宝词条",
+    "category": 4,
+    "parameters": {
+      "uid": {
+        "type": "int",
+        "min": 1,
+        "max": 9223372036854775807
+      },
+      "slot": {
+        "type": "int",
+        "min": 0,
+        "max": 100
+      },
+      "affix_id": {
+        "type": "int",
+        "min": 1,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.AlchemyArtifactSettlementService",
+        "name": "TryBuildAffixes",
+        "parameters": 4,
+        "token": "0x600bc64",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "词条与法宝种类、词条槽位合法性待验证",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "artifact.quality",
+    "name": "修改法宝品质",
+    "category": 4,
+    "parameters": {
+      "uid": {
+        "type": "int",
+        "min": 1,
+        "max": 9223372036854775807
+      },
+      "quality_id": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [],
+    "blockers": [],
+    "notes": "",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "npc.attribute",
+    "name": "修改NPC属性",
+    "category": 5,
+    "parameters": {
+      "attribute_id": {
+        "type": "int",
+        "min": 1,
+        "max": 2147483647
+      },
+      "value": {
+        "type": "number"
+      },
+      "npc_eid": {
+        "type": "string"
+      }
+    },
+    "persistent": false,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "SetRoleAttribute",
+        "parameters": 2,
+        "token": "0x601ac56",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "仅选定NPC的运行期间属性覆盖；关闭修改器恢复游戏计算值，不写入存档。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100",
+      "adapted_in_build": "26559738",
+      "strategy": "native_patch"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "npc.intimacy",
+    "name": "设置NPC好感度",
+    "category": 5,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "max": 2147483647,
+        "min": 0
+      },
+      "npc_eid": {
+        "type": "string"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.NpcModel",
+        "name": "AddIntimacy",
+        "parameters": 3,
+        "token": "0x60196dd",
+        "previous_parameters": 2,
+        "build_compatibility": "signature_changed_in_26559738"
+      },
+      {
+        "type": "Game.Model.NpcModel",
+        "name": "PreviewIntimacyChange",
+        "parameters": 3,
+        "token": "0x60196dc",
+        "previous_parameters": 2,
+        "build_compatibility": "signature_changed_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "使用当前存档中NPC实例的唯一UUID定位；配置ID仅用于名称和分类，不作为修改对象标识",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100",
+      "native_hook_signature_changed": true,
+      "native_hook_requires_reverse_engineering": true,
+      "metadata_signature_changed": true,
+      "execution_path_unaffected": "uses get_Intimacy / set_Intimacy, not the AddIntimacy patch"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "runtime_readback_verified",
+      "scope": {
+        "gameplay_confirmation_pending": true,
+        "automatic_readback": true,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "npc.max_intimacy",
+    "name": "设置NPC好感度上限",
+    "category": 5,
+    "parameters": {
+      "value": {
+        "type": "int",
+        "min": 0,
+        "max": 2147483647
+      },
+      "npc_eid": {
+        "type": "string"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.NpcModel",
+        "name": "set_MaxIntimacy",
+        "parameters": 1,
+        "token": "0x60196ca",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "使用当前存档中NPC实例的唯一UUID定位；配置ID仅用于名称和分类，不作为修改对象标识",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "runtime_readback_verified",
+      "scope": {
+        "gameplay_confirmation_pending": true,
+        "automatic_readback": true,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "npc.add_skill",
+    "name": "添加NPC功法",
+    "category": 5,
+    "parameters": {
+      "skill_id": {
+        "type": "int",
+        "min": 1,
+        "max": 2147483647
+      },
+      "npc_eid": {
+        "type": "string"
+      },
+      "kind": {
+        "type": "string",
+        "choices": [
+          "心法",
+          "功法"
+        ]
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.NpcModel",
+        "name": "LearnGuidedArcaneSkill",
+        "parameters": 1,
+        "token": "0x6019748",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "LearnSkill",
+        "parameters": 3,
+        "token": "0x601ac7b",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "使用当前存档中NPC实例的唯一UUID定位；配置ID仅用于名称和分类，不作为修改对象标识",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "npc.remove_skill",
+    "name": "移除NPC功法",
+    "category": 5,
+    "parameters": {
+      "skill_id": {
+        "type": "int",
+        "min": 1,
+        "max": 2147483647
+      },
+      "npc_eid": {
+        "type": "string"
+      },
+      "kind": {
+        "type": "string",
+        "choices": [
+          "心法",
+          "功法"
+        ]
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Player.Components.CombatModel",
+        "name": "RemoveSkill",
+        "parameters": 1,
+        "token": "0x601ac3a",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "使用当前存档中NPC实例的唯一UUID定位；配置ID仅用于名称和分类，不作为修改对象标识",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.learn_inventory",
+    "name": "自动学习背包可学功法",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.Components.BagModel",
+        "name": "CompleteLearnGongfaUseByUid",
+        "parameters": 1,
+        "token": "0x601b4fe",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "开启后处理背包可学书籍，保留前置条件和书籍消耗。批量学习已由玩家确认，新增持续监测待实际游玩验证。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "gameplay_verified",
+      "scope": {
+        "tested_item_ids": [
+          31000,
+          32000
+        ],
+        "direct_learning_verified": true,
+        "auto_granted_skills": [
+          501,
+          504
+        ],
+        "all_configured_books_verified": false,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.gift_max_intimacy",
+    "name": "送礼满好感",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": false,
+    "required": true,
+    "verification": "implemented",
+    "evidence": [
+      {
+        "type": "Game.Model.NpcModel",
+        "name": "AddIntimacy",
+        "parameters": 3,
+        "previous_parameters": 2,
+        "token": "0x60196dd",
+        "build_compatibility": "signature_changed_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "仅正向GIFT送礼动作增量设为999；保留游戏原有上限和事件处理。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "current_build_checks": [
+        {
+          "feature": "basic.gift_max_intimacy",
+          "scope": "installation/control/restore",
+          "install": {
+            "feature": "basic.gift_max_intimacy",
+            "enabled": true,
+            "verified": true,
+            "scope": "only positive GIFT action delta=999; native caps/events retained"
+          },
+          "passed": true,
+          "restore": {
+            "feature": "basic.gift_max_intimacy",
+            "enabled": false,
+            "verified": true,
+            "scope": "only positive GIFT action delta=999; native caps/events retained"
+          }
+        }
+      ],
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100",
+      "adapted_in_build": "26559738",
+      "strategy": "native_patch"
+    },
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "implemented",
+      "scope": {
+        "implementation_available": true,
+        "gameplay_confirmation_pending": true,
+        "automatic_gameplay_readback_verified": false
+      }
+    }
+  },
+  {
+    "id": "character.reputation",
+    "name": "自定义宗门 / 城镇声望",
+    "category": 2,
+    "parameters": {
+      "kind": {
+        "type": "string",
+        "choices": [
+          "宗门",
+          "城镇"
+        ]
+      },
+      "target_id": {
+        "type": "int",
+        "min": 1,
+        "max": 2147483647
+      },
+      "value": {
+        "type": "int",
+        "min": -999999,
+        "max": 999999
+      }
+    },
+    "verification": "implemented",
+    "blockers": [],
+    "persistent": false,
+    "notes": "修改主控角色序列化声望组件；通过游戏原生声望事务修改，正常保存游戏后保留。",
+    "verification_scope": {
+      "implementation_available": true,
+      "current_steam_build_id": "26559738",
+      "gameplay_confirmation_pending": true,
+      "save_reload_verified": false,
+      "automatic_gameplay_readback_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100"
+    },
+    "evidence": [
+      {
+        "type": "Game.ReputationManager",
+        "name": "GetCityReputation",
+        "parameters": 1,
+        "token": "0x600a93c",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.ReputationManager",
+        "name": "GetSectReputation",
+        "parameters": 1,
+        "token": "0x600a93e",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.ReputationManager",
+        "name": "ChangeCityReputation",
+        "parameters": 4,
+        "token": "0x600a93d",
+        "build_compatibility": "located_in_26559738"
+      },
+      {
+        "type": "Game.ReputationManager",
+        "name": "ChangeSectReputation",
+        "parameters": 4,
+        "token": "0x600a93f",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "previous_build_verification": {
+      "metadata_sha256": "bbeca25f98cfc56bfe48a5bd6dc90b9aadfeb1a6bb8f0dc03ca8da2ef26dbdbc",
+      "status": "runtime_readback_verified",
+      "scope": {
+        "native_transaction_readback": true,
+        "serialized_component_readback": true,
+        "reversible_test_restored": true,
+        "save_reload_verified": false
+      }
+    }
+  },
+  {
+    "id": "basic.infinite_exploration_exp",
+    "name": "无限探索属性经验",
+    "category": 1,
+    "parameters": {
+      "enabled": {
+        "type": "bool"
+      }
+    },
+    "persistent": true,
+    "required": false,
+    "verification": "runtime_readback_verified",
+    "evidence": [
+      {
+        "type": "Game.Model.PlayerModel",
+        "name": "IncreaseInteractAttributeValueCore",
+        "parameters": 3,
+        "token": "0x601a662",
+        "build_compatibility": "located_in_26559738"
+      }
+    ],
+    "blockers": [],
+    "notes": "监测灵机、体魄、神识、辩道、医术的正向经验变化；仅把获得经验的属性补满到游戏当前境界允许的原生上限。开启本身不授予经验，不突破境界限制；关闭保留已获得经验。本版改用游戏公开属性接口轮询，不安装原生补丁。",
+    "verification_scope": {
+      "native_stub_tests": true,
+      "save_reload_verified": false,
+      "gameplay_confirmation_pending": true,
+      "current_build_checks": [
+        {
+          "feature": "basic.infinite_exploration_exp",
+          "scope": "installation/control/restore",
+          "install": {
+            "feature": "basic.infinite_exploration_exp",
+            "enabled": true,
+            "hits": 0,
+            "last_attribute_id": 0,
+            "last_original_gain": 0,
+            "last_applied_gain": 0,
+            "verified": true,
+            "scope": "正向获得对应探索属性经验时补满至当前境界原生上限；不修改其他探索属性"
+          },
+          "passed": true,
+          "restore": {
+            "feature": "basic.infinite_exploration_exp",
+            "enabled": false,
+            "verified": true,
+            "restored": true
+          }
+        }
+      ],
+      "current_steam_build_id": "26559738",
+      "positive_gain_verified": true,
+      "other_four_attributes_unchanged": true,
+      "original_values_restored": true,
+      "example": {
+        "attribute": "灵机",
+        "before": 600,
+        "normal_gain": 1,
+        "after": 1500
+      },
+      "all_five_natural_gameplay_sources_verified": false,
+      "current_build_native_patches_revalidated": false,
+      "previous_steam_build_id": "25913100",
+      "adapted_in_build": "26559738",
+      "strategy": "public_api_polling"
+    }
+  }
+]

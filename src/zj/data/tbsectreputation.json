@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1001,
+    "sectId": 1,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 1,
+    "reputationDesc": {
+      "zh-Hans": "在玄一门积累的宗门声望。",
+      "zh-Hant": "在玄一門積累的宗門聲望。",
+      "en-US": "Sect reputation earned in the Xuan Yi Sect."
+    }
+  },
+  {
+    "id": 1002,
+    "sectId": 2,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 2,
+    "reputationDesc": {
+      "zh-Hans": "在焚天宗积累的宗门声望。",
+      "zh-Hant": "在焚天宗積累的宗門聲望。",
+      "en-US": "Sect reputation earned in the Blazing Heaven Sect."
+    }
+  },
+  {
+    "id": 1003,
+    "sectId": 3,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 3,
+    "reputationDesc": {
+      "zh-Hans": "在镇岳宗积累的宗门声望。",
+      "zh-Hant": "在鎮嶽宗積累的宗門聲望。",
+      "en-US": "Sect reputation earned in the Zhenyue Sect."
+    }
+  },
+  {
+    "id": 1004,
+    "sectId": 4,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 4,
+    "reputationDesc": {
+      "zh-Hans": "在云芝山积累的宗门声望。",
+      "zh-Hant": "在雲芝山積累的宗門聲望。",
+      "en-US": "Sect Reputation earned at Yunzhi Mountain."
+    }
+  },
+  {
+    "id": 1005,
+    "sectId": 5,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 5,
+    "reputationDesc": {
+      "zh-Hans": "在砺剑盟积累的宗门声望。",
+      "zh-Hant": "在礪劍盟積累的宗門聲望。",
+      "en-US": "Sect reputation earned in the Sword-Tempering Alliance."
+    }
+  },
+  {
+    "id": 1006,
+    "sectId": 6,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 6,
+    "reputationDesc": {
+      "zh-Hans": "在凌霜宗积累的宗门声望。",
+      "zh-Hant": "在凌霜宗積累的宗門聲望。",
+      "en-US": "Sect Reputation earned in Lingshuang Sect."
+    }
+  },
+  {
+    "id": 1007,
+    "sectId": 7,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 7,
+    "reputationDesc": {
+      "zh-Hans": "在曜日阁积累的宗门声望。",
+      "zh-Hant": "在曜日閣積累的宗門聲望。",
+      "en-US": "Sect Reputation earned in the Radiant Sun Pavilion."
+    }
+  },
+  {
+    "id": 1008,
+    "sectId": 8,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 8,
+    "reputationDesc": {
+      "zh-Hans": "在九劫雷狱积累的宗门声望。",
+      "zh-Hant": "在九劫雷獄積累的宗門聲望。",
+      "en-US": "Sect Reputation earned in Nine-Tribulation Thunder Prison."
+    }
+  },
+  {
+    "id": 1009,
+    "sectId": 9,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 9,
+    "reputationDesc": {
+      "zh-Hans": "在骸谷积累的宗门声望。",
+      "zh-Hant": "在骸谷積累的宗門聲望。",
+      "en-US": "Sect reputation earned in Bone Valley."
+    }
+  },
+  {
+    "id": 1010,
+    "sectId": 10,
+    "initialReputation": 0,
+    "minReputation": -999999,
+    "maxReputation": 999999,
+    "displayOrder": 10,
+    "reputationDesc": {
+      "zh-Hans": "在世乐合欢积累的宗门声望。",
+      "zh-Hant": "在世樂合歡積累的宗門聲望。",
+      "en-US": "Sect Reputation earned in Shile Hehuan."
+    }
+  }
+]

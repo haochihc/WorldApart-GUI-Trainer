@@ -1,0 +1,333 @@
+[
+  {
+    "id": 1,
+    "realm": 1,
+    "phase_name": {
+      "zh-Hans": "炼气初期",
+      "zh-Hant": "煉氣初期",
+      "en-US": "Early Qi Refinement"
+    },
+    "layers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "breakthrough_material": [
+      {
+        "type": 20092,
+        "value": 1
+      }
+    ],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910001,
+      "clipId": 1
+    },
+    "path_point_gain": 0
+  },
+  {
+    "id": 2,
+    "realm": 1,
+    "phase_name": {
+      "zh-Hans": "炼气中期",
+      "zh-Hant": "煉氣中期",
+      "en-US": "Mid Qi Refinement"
+    },
+    "layers": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "breakthrough_material": [
+      {
+        "type": 190000,
+        "value": 1
+      },
+      {
+        "type": 180000,
+        "value": 1
+      },
+      {
+        "type": 180001,
+        "value": 1
+      },
+      {
+        "type": 180002,
+        "value": 1
+      },
+      {
+        "type": 180003,
+        "value": 1
+      }
+    ],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910001,
+      "clipId": 1
+    },
+    "path_point_gain": 10
+  },
+  {
+    "id": 3,
+    "realm": 1,
+    "phase_name": {
+      "zh-Hans": "炼气后期",
+      "zh-Hant": "煉氣後期",
+      "en-US": "Late Qi Refinement"
+    },
+    "layers": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "breakthrough_material": [],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910002,
+      "clipId": 1
+    },
+    "path_point_gain": 10
+  },
+  {
+    "id": 21,
+    "realm": 2,
+    "phase_name": {
+      "zh-Hans": "筑基初期",
+      "zh-Hant": "築基初期",
+      "en-US": "Early Foundation Establishment"
+    },
+    "layers": [
+      21,
+      22,
+      23
+    ],
+    "breakthrough_material": [
+      {
+        "type": 20094,
+        "value": 1
+      }
+    ],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910003,
+      "clipId": 1
+    },
+    "path_point_gain": 0
+  },
+  {
+    "id": 22,
+    "realm": 2,
+    "phase_name": {
+      "zh-Hans": "筑基中期",
+      "zh-Hant": "築基中期",
+      "en-US": "Mid Foundation Establishment"
+    },
+    "layers": [
+      24,
+      25,
+      26
+    ],
+    "breakthrough_material": [
+      {
+        "type": 20095,
+        "value": 1
+      }
+    ],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910004,
+      "clipId": 1
+    },
+    "path_point_gain": 10
+  },
+  {
+    "id": 23,
+    "realm": 2,
+    "phase_name": {
+      "zh-Hans": "筑基后期",
+      "zh-Hant": "築基後期",
+      "en-US": "Late Foundation Establishment"
+    },
+    "layers": [
+      27,
+      28,
+      29
+    ],
+    "breakthrough_material": [],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910005,
+      "clipId": 1
+    },
+    "path_point_gain": 10
+  },
+  {
+    "id": 31,
+    "realm": 3,
+    "phase_name": {
+      "zh-Hans": "结丹初期",
+      "zh-Hant": "結丹初期",
+      "en-US": "Early Golden Core"
+    },
+    "layers": [
+      31,
+      32,
+      33
+    ],
+    "breakthrough_material": [
+      {
+        "type": 20096,
+        "value": 1
+      }
+    ],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910006,
+      "clipId": 1
+    },
+    "path_point_gain": 0
+  },
+  {
+    "id": 32,
+    "realm": 3,
+    "phase_name": {
+      "zh-Hans": "结丹中期",
+      "zh-Hant": "結丹中期",
+      "en-US": "Mid Golden Core"
+    },
+    "layers": [
+      34,
+      35,
+      36
+    ],
+    "breakthrough_material": [
+      {
+        "type": 20097,
+        "value": 1
+      }
+    ],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910003,
+      "clipId": 1
+    },
+    "path_point_gain": 10
+  },
+  {
+    "id": 33,
+    "realm": 3,
+    "phase_name": {
+      "zh-Hans": "结丹后期",
+      "zh-Hant": "結丹後期",
+      "en-US": "Late Golden Core"
+    },
+    "layers": [
+      37,
+      38,
+      39
+    ],
+    "breakthrough_material": [],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910003,
+      "clipId": 1
+    },
+    "path_point_gain": 10
+  },
+  {
+    "id": 41,
+    "realm": 4,
+    "phase_name": {
+      "zh-Hans": "元婴初期",
+      "zh-Hant": "元嬰初期",
+      "en-US": "Early Nascent Soul"
+    },
+    "layers": [
+      41,
+      42,
+      43
+    ],
+    "breakthrough_material": [
+      {
+        "type": 20098,
+        "value": 1
+      }
+    ],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910003,
+      "clipId": 1
+    },
+    "path_point_gain": 0
+  },
+  {
+    "id": 42,
+    "realm": 4,
+    "phase_name": {
+      "zh-Hans": "元婴中期",
+      "zh-Hant": "元嬰中期",
+      "en-US": "Mid Nascent Soul"
+    },
+    "layers": [
+      44,
+      45,
+      46
+    ],
+    "breakthrough_material": [
+      {
+        "type": 20099,
+        "value": 1
+      }
+    ],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910003,
+      "clipId": 1
+    },
+    "path_point_gain": 10
+  },
+  {
+    "id": 43,
+    "realm": 4,
+    "phase_name": {
+      "zh-Hans": "元婴后期",
+      "zh-Hant": "元嬰後期",
+      "en-US": "Late Nascent Soul"
+    },
+    "layers": [
+      47,
+      48,
+      49
+    ],
+    "breakthrough_material": [],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910003,
+      "clipId": 1
+    },
+    "path_point_gain": 10
+  },
+  {
+    "id": 51,
+    "realm": 5,
+    "phase_name": {
+      "zh-Hans": "化神期",
+      "zh-Hant": "化神期",
+      "en-US": "Spirit Severing"
+    },
+    "layers": [
+      51
+    ],
+    "breakthrough_material": [],
+    "cost_days": 0,
+    "breakthrough_video": {
+      "groupId": 9910003,
+      "clipId": 1
+    },
+    "path_point_gain": 0
+  }
+]

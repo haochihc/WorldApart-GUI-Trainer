@@ -20,8 +20,8 @@ from ctypes import wintypes
 from tkinter import ttk, messagebox
 
 APP_NAME = "不问凡尘修改器"
-VERSION = "3.0.0"
-RT_VER = "89"          # runtime 资源版本：与旧目录不一致时强制重新解压覆盖
+VERSION = "3.1.0"
+RT_VER = "90"          # runtime 资源版本：与旧目录不一致时强制重新解压覆盖
 
 TMP = os.environ.get('TEMP') or os.environ.get('TMP') or r'C:\Windows\Temp'
 LOCAL = os.environ.get('LOCALAPPDATA') or TMP
@@ -1073,6 +1073,21 @@ class App:
         self._entity_data = None
         self._ent_vars = {}
         self._ent_page = 0
+        self.zj_group = '状态'
+        self.zj_state = {}
+        self.zj_inputs = {}
+        self.zj_connected = False
+        self.zj_conn_msg = '未连接'
+        self.zj_failed = set()
+        self.zj_npc_eid = ''
+        self.zj_npc_list = None
+        self.zj_npc_kw = ''
+        self.zj_art_uid = None
+        self.zj_art_list = None
+        self.zj_art_detail = None
+        self.zj_page = 0
+        self._zj_connecting = False
+        self._zj_last_try = 0.0
         self._bridge_last_try = 0.0
         self._bridge_last_check = 0.0
         self.items_win = None
@@ -1711,7 +1726,8 @@ class App:
         self.cur_group = 'old'
         self.tab_items = {}
         for k, (g, label) in enumerate([('old', '老版功能'), ('new', '新版功能'),
-                                        ('items', '物品添加'), ('entity', '人物属性')]):
+                                        ('items', '物品添加'), ('entity', '人物属性'),
+                                        ('zj', '进阶功能')]):
             x0 = 40 + k * 96
             on = (g == 'old')
             tid = self.cv.create_rectangle(x0, 260, x0 + 88, 288,
@@ -1817,12 +1833,14 @@ class App:
                         if h.get('kind') != 'row'
                         and not str(h.get('tag', '')).startswith(('btn_cfg', 'btn_adv'))]
         self.feat_items = [None] * len(FEATURES)
-        if self.cur_group in ('items', 'entity'):
+        if self.cur_group in ('items', 'entity', 'zj'):
             self._list_bottom = 640
             if self.cur_group == 'items':
                 self._draw_items_page()
-            else:
+            elif self.cur_group == 'entity':
                 self._draw_entity_page()
+            else:
+                self._draw_zj_page()
             return
         y = 298
         ROW_H, GAP = 34, 2
@@ -1834,6 +1852,684 @@ class App:
                 self._paint_feature(i, True)
             y += ROW_H + GAP
         self._list_bottom = y
+
+    # ---------- 进阶功能页（来自另一套实现，进程内直调） ----------
+    ZJ_GROUPS = [
+        ('状态', [
+            ('basic.infinite_health', '无限生命'),
+            ('basic.infinite_stamina', '无限精力'),
+            ('basic.freeze_world_time', '锁定世界时间'),
+            ('basic.interaction_uses', 'NPC 互动次数不减'),
+            ('basic.infinite_exploration_exp', '无限探索属性经验'),
+            ('basic.harvest_multiplier', '采集倍率'),
+            ('basic.harvest_no_cooldown', '采集冷却始终为零'),
+            ('basic.harvest_reset', '清除当前场景采集冷却'),
+            ('basic.experience_multiplier', '经验倍率（修为）'),
+        ]),
+        ('结算', [
+            ('basic.learn_inventory', '自动学习背包可学功法'),
+            ('basic.complete_dual', '自动双修成功结算'),
+            ('basic.complete_pill', '自动炼丹成功结算'),
+            ('basic.complete_artifact', '炼器得分变动后设为 999'),
+        ]),
+        ('数值', [
+            ('basic.alchemy_exp', '炼器经验'),
+            ('basic.alchemy_talent_points', '炼器天赋点'),
+            ('basic.pill_exp', '炼丹经验'),
+            ('basic.lifespan', '寿元'),
+            ('character.alignment', '善恶值'),
+            ('character.attribute', '角色属性（逐项设置）'),
+            ('character.reputation', '宗门 / 城镇声望'),
+        ]),
+        ('法宝', [
+            ('artifact.attribute', '法宝实例属性'),
+            ('artifact.affix', '法宝词条'),
+            ('artifact.quality', '法宝品质'),
+        ]),
+        ('NPC', [
+            ('npc.attribute', 'NPC 属性'),
+            ('npc.intimacy', 'NPC 好感度'),
+            ('npc.max_intimacy', 'NPC 好感度上限'),
+            ('npc.add_skill', '添加 NPC 功法'),
+            ('npc.remove_skill', '移除 NPC 功法'),
+        ]),
+    ]
+    ZJ_PAGE = 9                      # 组内分页，状态组 13 项分 2 页
+
+    # 轮询类开关：configure 只登记状态，真正生效靠心跳在游戏里触发
+    ZJ_POLLING = {
+        'basic.complete_dual', 'basic.complete_pill', 'basic.complete_artifact',
+        'basic.learn_inventory',
+        'basic.infinite_exploration_exp', 'basic.infinite_health',
+        'basic.infinite_stamina', 'basic.infinite_mana', 'basic.interaction_uses',
+        'basic.harvest_no_cooldown', 'basic.freeze_world_time',
+    }
+
+    # 复合参数项：点【配 置】弹表单
+    ZJ_COMPLEX = {
+        'character.attribute', 'character.reputation',
+        'artifact.attribute', 'artifact.affix', 'artifact.quality',
+        'npc.attribute', 'npc.intimacy', 'npc.max_intimacy',
+        'npc.add_skill', 'npc.remove_skill',
+    }
+
+    def _zj_spec(self, fid):
+        for _g, rows in self.ZJ_GROUPS:
+            for f, nm in rows:
+                if f == fid:
+                    return nm
+        return fid
+
+    def _zj_kind(self, fid):
+        """bool / number / int / none / complex"""
+        if fid in self.ZJ_COMPLEX:
+            return 'complex'
+        try:
+            cache = getattr(self, '_zj_feat_cache', None)
+            if cache is None:
+                import zj_engine
+                cache = {f: ps for f, nm, ps, ok in zj_engine.features()}
+                self._zj_feat_cache = cache
+            for f, ps in cache.items():
+                if f != fid:
+                    continue
+                if not ps:
+                    return 'none'
+                if 'enabled' in ps:
+                    return 'bool'
+                t = (ps.get('value') or {}).get('type')
+                return t if t in ('number', 'int') else 'none'
+        except Exception:
+            pass
+        return 'none'
+
+    def _draw_zj_page(self):
+        cv = self.cv
+        try:
+            import zj_engine  # noqa: F401
+        except Exception as e:
+            cv.create_text(360, 420, text='进阶模块加载失败：%s' % e,
+                           font=FONT_NORMAL, fill=C.RED, tags=('featrow',))
+            self._list_bottom = 640
+            return
+
+        # 连接状态已经并到顶部状态卡，这里直接从分组条开始
+        x = 40
+        for g, _rows in self.ZJ_GROUPS:
+            w = 12 + len(g) * 13
+            sel = (g == self.zj_group)
+            cv.create_rectangle(x, 300, x + w, 326,
+                                fill=(C.PANEL_HI if sel else C.PANEL),
+                                outline=(C.GOLD if sel else C.LINE_SOFT),
+                                tags=('featrow',))
+            cv.create_text(x + w / 2, 313, text=g, font=FONT_SMALL,
+                           fill=(C.GOLD_HI if sel else C.TEXT3), tags=('featrow',))
+            self._hit_add(cv, x, 300, x + w, 326, 'btn', None, tag='zjgrp',
+                          cmd=(lambda gg=g: self._zj_set_group(gg)))
+            x += w + 6
+
+        # 行
+        rows = []
+        for g, rr in self.ZJ_GROUPS:
+            if g == self.zj_group:
+                rows = rr
+                break
+        self.zj_inputs = {}
+        y = 334
+        if self.zj_group == 'NPC':
+            y = self._draw_npc_selector(cv)
+        elif self.zj_group == '法宝':
+            y = self._draw_art_selector(cv)
+        # 状态组合并后有 13 项，一屏放不下，按页切
+        total_pages = max(1, (len(rows) + self.ZJ_PAGE - 1) // self.ZJ_PAGE)
+        self.zj_page = min(getattr(self, 'zj_page', 0), total_pages - 1)
+        page_rows = rows[self.zj_page * self.ZJ_PAGE:(self.zj_page + 1) * self.ZJ_PAGE]
+        for fid, name in page_rows:
+            bad = fid in getattr(self, 'zj_failed', ())
+            cv.create_rectangle(40, y, 680, y + 30, fill=C.PANEL, outline='', tags=('featrow',))
+            cv.create_text(52, y + 15, text=name + ('（当前版本不适用）' if bad else ''),
+                           font=FONT_SMALL, fill=(C.TEXT3 if bad else C.TEXT),
+                           anchor='w', tags=('featrow',))
+            kind = self._zj_kind(fid)
+            if bad:
+                cv.create_text(598, y + 15, text='不可用', font=FONT_SMALL,
+                               fill=C.TEXT3, anchor='w', tags=('featrow',))
+                y += 34
+                continue
+            if kind == 'bool':
+                st = bool(self.zj_state.get(fid))
+                if st:
+                    txt = '待触发' if fid in self.ZJ_POLLING else '已开启'
+                else:
+                    txt = '已关闭'
+                self._rect_button(cv, 588, y + 2, 84, 26, txt,
+                                  (lambda f=fid: self._zj_toggle(f)), 'zjb%d' % abs(hash(fid)),
+                                  small=True, accent=st, extra_tags=('featrow',))
+            elif kind in ('number', 'int'):
+                var = tk.StringVar(value=str(self.zj_state.get(fid + ':v', '')))
+                ent = tk.Entry(self.root, textvariable=var, font=FONT_SMALL,
+                               bg=C.ENTRY_BG, fg=C.ENTRY_FG, insertbackground=C.GOLD_HI,
+                               relief='flat', bd=0, justify='center')
+                cv.create_rectangle(500, y + 3, 584, y + 27, fill=C.PANEL,
+                                    outline=C.GOLD, tags=('featrow',))
+                cv.create_window(542, y + 15, window=ent, width=76, height=22,
+                                 tags=('featrow',))
+                self._row_entries.append(ent)
+                self.zj_inputs[fid] = var
+                self._rect_button(cv, 596, y + 2, 76, 26, '设 置',
+                                  (lambda f=fid: self._zj_set(f)), 'zjs%d' % abs(hash(fid)),
+                                  small=True, accent=True, extra_tags=('featrow',))
+            elif kind == 'complex':
+                self._rect_button(cv, 596, y + 2, 76, 26, '配 置',
+                                  (lambda f=fid: self._zj_complex(f)), 'zjc%d' % abs(hash(fid)),
+                                  small=True, extra_tags=('featrow',))
+            else:
+                self._rect_button(cv, 596, y + 2, 76, 26, '执 行',
+                                  (lambda f=fid: self._zj_run(f)), 'zjr%d' % abs(hash(fid)),
+                                  small=True, accent=True, extra_tags=('featrow',))
+            y += 34
+        if total_pages > 1:
+            cv.create_text(360, y + 6, text='第 %d/%d 页 · 共 %d 项'
+                           % (self.zj_page + 1, total_pages, len(rows)),
+                           font=FONT_SMALL, fill=C.TEXT3, tags=('featrow',))
+            self._rect_button(cv, 40, y + 18, 64, 26, '上一页',
+                              lambda: self._zj_flip(-1), 'zprev', small=True,
+                              extra_tags=('featrow',))
+            self._rect_button(cv, 112, y + 18, 64, 26, '下一页',
+                              lambda: self._zj_flip(1), 'znext', small=True,
+                              extra_tags=('featrow',))
+            y += 50
+        self._list_bottom = min(y + 2, 700)
+
+    def _draw_npc_selector(self, cv):
+        """NPC 组顶部：先选目标 NPC，下面 5 项都作用于它"""
+        import tkinter.ttk as ttk
+        cv.create_text(40, 349, text='目标 NPC', font=FONT_SMALL, fill=C.GOLD_HI,
+                       anchor='w', tags=('featrow',))
+        lst = self.zj_npc_list
+        if not lst:
+            self._rect_button(cv, 104, 337, 96, 26, '读取 NPC',
+                              self._zj_load_npcs, 'npcload', small=True,
+                              accent=True, extra_tags=('featrow',))
+            cv.create_text(212, 349, text='点左边读一次（约 3 秒，读完会缓存）',
+                           font=FONT_SMALL, fill=C.TEXT3, anchor='w',
+                           tags=('featrow',))
+            return 372
+
+        kw = self.zj_npc_kw or ''
+        shown = [x for x in lst
+                 if not kw or kw.lower() in (x.get('name') or '').lower()]
+        self._rect_button(cv, 104, 337, 56, 26, '刷新',
+                          self._zj_load_npcs, 'npcload', small=True,
+                          extra_tags=('featrow',))
+        # 搜索框
+        cv.create_rectangle(168, 337, 316, 363, fill=C.PANEL, outline=C.GOLD,
+                            tags=('featrow',))
+        kwvar = tk.StringVar(value=kw)
+        kwent = tk.Entry(self.root, textvariable=kwvar, font=FONT_SMALL,
+                         bg=C.ENTRY_BG, fg=C.ENTRY_FG, insertbackground=C.GOLD_HI,
+                         relief='flat', bd=0)
+        cv.create_window(242, 350, window=kwent, width=140, height=22,
+                         tags=('featrow',))
+        self._row_entries.append(kwent)
+        # 回车才过滤：实时过滤会重画整页，输入框焦点会丢
+        kwent.bind('<Return>', lambda e, v=kwvar: self._zj_npc_search(v.get()))
+        # 下拉
+        labels = ['%s · %s' % (x.get('name') or '?',
+                               x.get('realm_detail') or x.get('realm') or '')
+                  for x in shown]
+        cb = ttk.Combobox(self.root, values=labels, state='readonly',
+                          font=FONT_SMALL, height=20)
+        idx = 0
+        for i, x in enumerate(shown):
+            if x.get('eid') == self.zj_npc_eid:
+                idx = i
+                break
+        if labels:
+            cb.current(idx)
+            self.zj_npc_eid = shown[idx].get('eid') or ''
+        cb.bind('<<ComboboxSelected>>',
+                lambda e, ss=shown, w=cb: self._zj_npc_pick(ss, w.current()))
+        cv.create_window(470, 350, window=cb, width=290, height=26,
+                         tags=('featrow',))
+        cv.create_text(624, 380, text='%d / %d' % (len(shown), len(lst)),
+                       font=FONT_SMALL, fill=C.TEXT3, anchor='w', tags=('featrow',))
+        return 372
+
+    def _draw_art_selector(self, cv):
+        """法宝组顶部：先选一件法宝，下面 3 项都作用于它"""
+        import tkinter.ttk as ttk
+        cv.create_text(40, 349, text='目标法宝', font=FONT_SMALL, fill=C.GOLD_HI,
+                       anchor='w', tags=('featrow',))
+        lst = self.zj_art_list
+        if not lst:
+            self._rect_button(cv, 104, 337, 96, 26, '读取法宝',
+                              self._zj_load_arts, 'artload', small=True,
+                              accent=True, extra_tags=('featrow',))
+            cv.create_text(212, 349, text='点左边读一次背包里的法宝',
+                           font=FONT_SMALL, fill=C.TEXT3, anchor='w',
+                           tags=('featrow',))
+            return 372
+
+        self._rect_button(cv, 104, 337, 56, 26, '刷新',
+                          self._zj_load_arts, 'artload', small=True,
+                          extra_tags=('featrow',))
+        labels = ['%s%s  [uid %s]' % ('★' if x.get('is_equipped') else '',
+                                      x.get('name') or '?', x.get('uid'))
+                  for x in lst]
+        cb = ttk.Combobox(self.root, values=labels, state='readonly',
+                          font=FONT_SMALL, height=20)
+        idx = 0
+        for i, x in enumerate(lst):
+            if x.get('uid') == self.zj_art_uid:
+                idx = i
+                break
+        if labels:
+            cb.current(idx)
+            self.zj_art_uid = lst[idx].get('uid')
+        cb.bind('<<ComboboxSelected>>',
+                lambda e, ss=lst, w=cb: self._zj_art_pick(ss, w.current()))
+        cv.create_window(400, 350, window=cb, width=250, height=26,
+                         tags=('featrow',))
+        d = self.zj_art_detail or {}
+        info = ''
+        if d:
+            if d.get('custom'):
+                info = '祭炼 %s · 属性 %d 条 · 词条 %d 条（可改）' % (
+                    d.get('tier', '?'), len(d.get('attributes') or []),
+                    len(d.get('affixes') or []))
+            else:
+                info = '预设法宝 · 属性只读（没祭炼过，改不了）'
+        cv.create_text(534, 350, text=info or '未读取详情',
+                       font=FONT_SMALL, fill=C.TEXT3, anchor='w', tags=('featrow',))
+        return 372
+
+    def _zj_load_arts(self):
+        if not getattr(self, 'zj_connected', False):
+            self.set_status(detail='先等游戏连上')
+            return
+        self.set_status(detail='正在读取法宝列表…')
+        self.zj_art_list = None
+
+        def work():
+            try:
+                import zj_engine as Z
+                inv, err = Z.inventory()
+            except Exception as e:
+                inv, err = None, str(e)
+            if err:
+                self.task_q.put(('zj_arts', ([], err)))
+                return
+            arts = [x for x in (inv or [])
+                    if 'Artifact' in str(x.get('runtime_class', ''))]
+            self.task_q.put(('zj_arts', (arts, '')))
+        threading.Thread(target=work, daemon=True).start()
+
+    def _zj_art_pick(self, shown, idx):
+        if not (0 <= idx < len(shown)):
+            return
+        self.zj_art_uid = shown[idx].get('uid')
+        self.zj_art_detail = None
+        self._layout_rows()
+        self.set_status(detail='正在读取法宝详情…')
+        uid = self.zj_art_uid
+
+        def work():
+            try:
+                import zj_engine as Z
+                d, err = Z.artifact_details(uid)
+            except Exception as e:
+                d, err = None, str(e)
+            self.task_q.put(('zj_artdetail', (d, err or '')))
+        threading.Thread(target=work, daemon=True).start()
+
+    def _zj_load_npcs(self):
+        if not getattr(self, 'zj_connected', False):
+            self.set_status(detail='先点【连接游戏】')
+            return
+        self.set_status(detail='正在读取 NPC 列表…')
+        self.zj_npc_list = None
+
+        def work():
+            try:
+                import zj_engine as Z
+                lst, err = Z.npcs()
+            except Exception as e:
+                lst, err = None, str(e)
+            self.task_q.put(('zj_npcs', (lst or [], err or '')))
+        threading.Thread(target=work, daemon=True).start()
+
+    def _zj_npc_search(self, kw):
+        self.zj_npc_kw = (kw or '').strip()
+        self._layout_rows()
+
+    def _zj_npc_pick(self, shown, idx):
+        if 0 <= idx < len(shown):
+            self.zj_npc_eid = shown[idx].get('eid') or ''
+            nm = shown[idx].get('name') or ''
+            self.set_status(detail='目标 NPC：%s' % nm)
+
+    def _zj_set_group(self, g):
+        self.zj_group = g
+        self.zj_page = 0
+        self._layout_rows()
+
+    def _zj_flip(self, d):
+        self.zj_page = max(0, getattr(self, 'zj_page', 0) + d)
+        self._layout_rows()
+
+    def _zj_connect(self, auto=False):
+        if getattr(self, '_zj_connecting', False):
+            return
+        self._zj_connecting = True
+        self.zj_conn_msg = '正在连接…'
+        self._layout_rows()
+        if auto:
+            self.set_status(detail='进阶功能：正在连接游戏…')
+
+        def work():
+            try:
+                import zj_engine as Z
+                ok, msg = Z.connect(lambda m: None)
+            except Exception as e:
+                ok, msg = False, str(e)
+            self.task_q.put(('zj_conn', (ok, msg)))
+        threading.Thread(target=work, daemon=True).start()
+
+    def _zj_toggle(self, fid):
+        nxt = not bool(self.zj_state.get(fid))
+        self._zj_send(fid, '开' if nxt else '关', enabled=nxt)
+
+    def _zj_set(self, fid):
+        var = self.zj_inputs.get(fid)
+        if var is None:
+            self.set_status(detail='输入框还没准备好')
+            return
+        txt = var.get().strip()
+        if not txt:
+            self.set_status(detail='先填数值')
+            return
+        kind = self._zj_kind(fid)
+        try:
+            v = int(txt) if kind == 'int' else float(txt)
+        except ValueError:
+            self.set_status(detail='数值格式不对')
+            return
+        self.zj_state[fid + ':v'] = txt
+        self._zj_send(fid, '设置 %s' % txt, value=v)
+
+    def _zj_run(self, fid):
+        self._zj_send(fid, '执行')
+
+    def _zj_send(self, fid, label, **params):
+        name = self._zj_spec(fid)
+        self.set_status(detail='%s：%s 中…' % (name, label))
+        self._layout_rows()
+
+        def work():
+            try:
+                import zj_engine as Z
+                ok, r = Z.command(fid, **params)
+            except Exception as e:
+                ok, r = False, str(e)
+            self.task_q.put(('zj_done', (fid, name, label, ok, r)))
+        threading.Thread(target=work, daemon=True).start()
+
+    ZJ_FORM = {
+        'character.attribute': [('attr', '属性', 'attr'), ('value', '数值', 'value')],
+        # 后端的 kind 是中文「宗门/城镇」，且要和 target_id 配套，所以合成一项选
+        'character.reputation': [('rep', '目标', 'rep2'), ('value', '数值', 'value')],
+        # 法宝目标由页面顶部选，属性/槽位只能从该法宝已有条目里挑
+        'artifact.attribute': [('attr', '属性', 'artattr'), ('value', '数值', 'value')],
+        'artifact.affix': [('slot', '词条槽', 'artslot'), ('affix', '词条', 'affix')],
+        'artifact.quality': [('quality', '品质', 'quality')],
+        'npc.attribute': [('attr', '属性', 'attr'), ('value', '数值', 'value')],
+        'npc.intimacy': [('value', '好感度', 'value')],
+        'npc.max_intimacy': [('value', '好感度上限', 'value')],
+        'npc.add_skill': [('skill', '功法', 'skill'), ('kind', '类别', 'skillkind')],
+        'npc.remove_skill': [('skill', '功法', 'skill'), ('kind', '类别', 'skillkind')],
+    }
+
+    def _zj_choices(self, src):
+        """返回 [(显示文本, 值)]"""
+        try:
+            import zj_engine as Z
+            if src == 'artattr':
+                d = getattr(self, 'zj_art_detail', None) or {}
+                return [('%s（当前 %s）' % (x.get('name', '?'), x.get('value')),
+                         x.get('attribute_id'))
+                        for x in (d.get('attributes') or [])]
+            if src == 'artslot':
+                d = getattr(self, 'zj_art_detail', None) or {}
+                rows = d.get('affixes') or []
+                return [('槽 %s · %s' % (x.get('slot'),
+                                        (x.get('description') or '')[:18]), x.get('slot'))
+                        for x in rows]
+            if src == 'attr':
+                return [(x['name'], x['id']) for x in Z.attribute_catalog()]
+            if src == 'affix':
+                return [(x['name'], x['id']) for x in Z.artifact_passives()]
+            if src == 'skill':
+                return [(x['name'], x['id']) for x in Z.npc_skills()]
+            if src == 'repkind':
+                return [('宗门', 'sect'), ('城镇', 'town')]
+            if src == 'reptarget':
+                return [(x.get('name') or str(x.get('id')), x.get('id'))
+                        for x in Z.reputation_targets()]
+            if src == 'rep2':
+                out = []
+                for x in Z.reputation_targets():
+                    lo, hi = x.get('minimum'), x.get('maximum')
+                    out.append(('%s · %s（%s ~ %s）' % (x['kind'], x['name'], lo, hi),
+                                (x['kind'], x['target_id'])))
+                return out
+            if src == 'skillkind':
+                return [('心法', '心法'), ('功法', '功法')]
+            if src == 'quality':
+                return [(str(i), i) for i in range(6)]
+            if src == 'slot':
+                return [(str(i), i) for i in range(4)]
+        except Exception:
+            pass
+        return []
+
+    def _show_zj_form(self, fid, name, mode, opts, err):
+        if err:
+            self.set_status(detail='%s：%s' % (name, err))
+            return
+        if mode in ('uids', 'npcs') and not opts:
+            self.set_status(detail='%s：没读到可选项（先进存档并点【重新连接】）' % name)
+            return
+        import tkinter.ttk as ttk
+        spec = self.ZJ_FORM.get(fid) or []
+        win = tk.Toplevel(self.root)
+        win.withdraw()
+        win.title(name)
+        win.configure(bg=C.PANEL)
+        win.resizable(False, False)
+        win.transient(self.root)
+
+        pad = 16
+        cv = tk.Canvas(win, width=460, height=10, bg=C.PANEL, highlightthickness=0)
+        cv.pack()
+
+        # 标题区
+        cv.create_text(pad, 22, text=name, font=FONT_NORMAL, fill=C.GOLD_HI, anchor='w')
+        cv.create_line(pad, 38, 460 - pad, 38, fill=C.LINE_SOFT)
+
+        entries = {}
+        combos = {}
+        y = 56
+        for key, label, src in spec:
+            cv.create_text(pad, y + 10, text=label, font=FONT_SMALL,
+                           fill=C.TEXT2, anchor='w')
+            if src in ('value',):
+                var = tk.StringVar(value=str(self.zj_state.get(fid + ':' + key, '')))
+                w = tk.Entry(win, textvariable=var, font=FONT_SMALL, bg=C.ENTRY_BG,
+                             fg=C.ENTRY_FG, insertbackground=C.GOLD_HI,
+                             relief='flat', bd=0, justify='center')
+                cv.create_window(240, y + 10, window=w, width=200, height=24)
+                entries[key] = var
+            else:
+                if src == 'uid':
+                    pairs = [(t, v) for t, v in opts]
+                elif src == 'npc':
+                    pairs = [(t, v) for t, v in opts]
+                else:
+                    pairs = self._zj_choices(src)
+                if not pairs:
+                    pairs = [('（无可用项）', '')]
+                vals = [t for t, _ in pairs]
+                # NPC 有一千多个，下拉框给高一点，方便翻找
+                cb = ttk.Combobox(win, values=vals, state='readonly',
+                                  font=FONT_SMALL, width=30, height=22)
+                if vals:
+                    cb.current(0)
+                cv.create_window(240, y + 10, window=cb, width=200, height=26)
+                combos[key] = (cb, pairs)
+            y += 34
+
+        # 底部按钮
+        bar_y = y + 8
+        cv.config(height=bar_y + 52)
+
+        def do_ok():
+            params = {}
+            try:
+                for key, label, src in spec:
+                    if key in entries:
+                        txt = entries[key].get().strip()
+                        if not txt:
+                            raise ValueError('「%s」不能为空' % label)
+                        if src == 'value':
+                            params['value'] = float(txt) if '.' in txt else int(txt)
+                        else:
+                            params[key] = int(txt)
+                    else:
+                        cb, pairs = combos[key]
+                        idx = cb.current()
+                        if idx < 0:
+                            raise ValueError('请选择「%s」' % label)
+                        v = pairs[idx][1]
+                        if src in ('attr', 'artattr'):
+                            params['attribute_id'] = v
+                        elif src == 'affix':
+                            params['affix_id'] = v
+                        elif src == 'skill':
+                            params['skill_id'] = v
+                        elif src == 'uid':
+                            params['uid'] = v
+                        elif src == 'npc':
+                            params['npc_eid'] = v
+                        elif src == 'quality':
+                            params['quality_id'] = v
+                        elif src in ('slot', 'artslot'):
+                            params['slot'] = v
+                        elif src == 'repkind':
+                            params['kind'] = v
+                        elif src == 'reptarget':
+                            params['target_id'] = v
+                        elif src == 'rep2':
+                            params['kind'], params['target_id'] = v
+                        elif src == 'skillkind':
+                            params['kind'] = v
+            except ValueError as e:
+                self.set_status(detail=str(e))
+                return
+            if fid.startswith('artifact.'):
+                if not getattr(self, 'zj_art_uid', None):
+                    self.set_status(detail='先在页面上方选一件法宝')
+                    return
+                params['uid'] = self.zj_art_uid
+            # NPC 类的目标取页面顶部选好的那个
+            if fid.startswith('npc.'):
+                eid = getattr(self, 'zj_npc_eid', '')
+                if not eid:
+                    self.set_status(detail='先在页面上方选一个 NPC')
+                    return
+                params['npc_eid'] = eid
+            # 记住数值
+            for k, var in entries.items():
+                self.zj_state[fid + ':' + k] = var.get().strip()
+            win.destroy()
+            self._zj_send(fid, '提交', **params)
+
+        def close():
+            win.destroy()
+
+        # 用 canvas 画按钮
+        def btn(x, w, text, cmd, accent=False):
+            r = cv.create_rectangle(x, bar_y, x + w, bar_y + 32,
+                                    fill=(C.BTN_HI if accent else C.BTN),
+                                    outline=(C.GOLD if accent else C.LINE))
+            t = cv.create_text(x + w / 2, bar_y + 16, text=text, font=FONT_SMALL,
+                               fill=(C.GOLD_HI if accent else C.TEXT2))
+            for it in (r, t):
+                cv.tag_bind(it, '<Button-1>', lambda e, c=cmd: c())
+                cv.tag_bind(it, '<Enter>', lambda e, rr=r, aa=accent:
+                            cv.itemconfig(rr, outline=C.GOLD_HI))
+                cv.tag_bind(it, '<Leave>', lambda e, rr=r, aa=accent:
+                            cv.itemconfig(rr, outline=(C.GOLD if aa else C.LINE)))
+
+        btn(240, 96, '取 消', close)
+        btn(344, 100, '执 行', do_ok, accent=True)
+
+        win.update_idletasks()
+        w, h = 460, bar_y + 52
+        rx = self.root.winfo_rootx() + (MAIN_W - w) // 2
+        ry = self.root.winfo_rooty() + 120
+        win.geometry('%dx%d+%d+%d' % (w, h, rx, ry))
+        win.deiconify()
+        win.grab_set()
+
+    def _zj_confirm(self, fid, name, mode, opts, err):
+        self._show_zj_form(fid, name, mode, opts, err)
+
+    def _zj_complex(self, fid):
+        """复合参数项：读列表 → 选目标 → 填值"""
+        name = self._zj_spec(fid)
+        self.set_status(detail='%s：正在读取可选项…' % name)
+
+        def work():
+            try:
+                import zj_engine as Z
+                if fid in ('artifact.attribute', 'artifact.affix', 'artifact.quality'):
+                    # 法宝在页面顶部选好了，这里只弹该法宝已有的属性/词条
+                    if not getattr(self, 'zj_art_uid', None):
+                        self.task_q.put(('zj_form', (fid, name, 'art', [],
+                                                     '先在页面上方选一件法宝')))
+                        return
+                    d0 = self.zj_art_detail or {}
+                    if fid in ('artifact.attribute', 'artifact.affix') and d0 and not d0.get('custom'):
+                        self.task_q.put(('zj_form', (fid, name, 'art', [],
+                                                     '这是预设法宝（没祭炼过），属性和词条只读；'
+                                                     '只有自己祭炼出来的法宝才可改')))
+                        return
+                    if fid != 'artifact.quality' and not (self.zj_art_detail or {}).get('attributes'):
+                        # 详情还没读或没有可改属性，先拉一次
+                        d, err = Z.artifact_details(self.zj_art_uid)
+                        if err:
+                            self.task_q.put(('zj_form', (fid, name, 'art', [], err)))
+                            return
+                        self.zj_art_detail = d
+                    self.task_q.put(('zj_form', (fid, name, 'art', [], '')))
+                elif fid.startswith('npc.'):
+                    lst, err = Z.npcs()
+                    if err:
+                        self.task_q.put(('zj_form', (fid, name, 'npcs', [], err)))
+                        return
+                    opts = []
+                    for x in (lst or []):
+                        eid = x.get('eid') or x.get('entity_id') or x.get('id')
+                        nm = x.get('name') or x.get('display_name') or str(eid)
+                        extra = x.get('realm_detail') or x.get('realm') or ''
+                        opts.append(('%s · %s' % (nm, extra) if extra else nm, eid))
+                    self.task_q.put(('zj_form', (fid, name, 'npcs', opts, '')))
+                else:
+                    self.task_q.put(('zj_form', (fid, name, 'attrs', [], '')))
+            except Exception as e:
+                self.task_q.put(('zj_form', (fid, name, 'attrs', [], str(e))))
+        threading.Thread(target=work, daemon=True).start()
 
     # ---------- 物品添加页 ----------
     ITEM_PAGE_SIZE = 11
@@ -2133,6 +2829,13 @@ class App:
             pass
 
     # ---------- 状态刷新（仅主线程） ----------
+    def _attach_detail(self, text):
+        """附加流程自己的提示。表识别有 4~6 秒的重试，可能比进阶连接还慢，
+        别把已经读到的角色名盖回「正在读取…」。"""
+        if '已连接角色' in (self.status_detail or ''):
+            return
+        self.set_status(detail=text)
+
     def set_status(self, main=None, detail=None):
         if main is not None:
             self.status_main = main
@@ -2140,7 +2843,17 @@ class App:
             self.status_detail = detail
         try:
             self.cv.itemconfig(self.tx_status, text=self.status_main)
-            self.cv.itemconfig(self.tx_detail, text=self.status_detail)
+            # 第二行带上进阶引擎的状态，省得页里再画一条
+            d = self.status_detail or ''
+            if getattr(self, 'zj_connected', False):
+                extra = '进阶已连接'
+            elif getattr(self, '_zj_connecting', False):
+                extra = '进阶连接中…'
+            else:
+                extra = ''
+            if extra and '已连接角色' not in d:
+                d = (d + '   ｜   ' + extra) if d else extra
+            self.cv.itemconfig(self.tx_detail, text=d)
             ready = bool(self.attached_pid)
             self.cv.itemconfig(self.dot, fill=C.JADE if ready else C.RED)
         except Exception:
@@ -2309,6 +3022,13 @@ class App:
                     self._bridge_last_try = now
                     self._ensure_bridge_async()
 
+            # 0.5) 进阶功能自动连接：附加到游戏后自己连，不用手动点
+            if (self.attached_pid and not self.zj_connected
+                    and not getattr(self, '_zj_connecting', False)
+                    and now - getattr(self, '_zj_last_try', 0.0) > 30.0):
+                self._zj_last_try = now
+                self._zj_connect(auto=True)
+
             # 1) 后台结果（线程安全队列）
             while True:
                 try:
@@ -2333,6 +3053,85 @@ class App:
                     else:
                         why = (r or {}).get("message") or "未知原因"
                         self.set_status(detail="%s 失败：%s" % (title, why))
+                elif kind == "zj_conn":
+                    ok, msg = payload
+                    self._zj_connecting = False
+                    self.zj_failed = set()
+                    self.zj_connected = bool(ok)
+                    self.zj_conn_msg = msg
+                    name = ''
+                    if ok:
+                        try:
+                            import zj_engine as Z
+                            name = (Z.game_info() or {}).get('player_name') or ''
+                        except Exception:
+                            name = ''
+                    if ok and name:
+                        self.set_status(detail='已连接角色：%s' % name)
+                    else:
+                        self.set_status(detail=('连接失败：' + msg) if not ok
+                                        else '已连接游戏，未读到角色名')
+                    self._layout_rows()
+                elif kind == "zj_done":
+                    fid, name, label, ok, r = payload
+                    if ok:
+                        if label in ('开', '关') and fid in self.ZJ_POLLING and label == '开':
+                            # 这类只登记了状态，真正结算要等游戏里的面板/条件
+                            self.set_status(detail='✅ %s 已开启，等游戏内触发' % name)
+                        elif label in ('开', '关'):
+                            self.set_status(detail='✅ %s 已%s' % (name, label))
+                        else:
+                            msg = (r or {}).get('message') or (r or {}).get('note') or '已生效'
+                            if isinstance(r, dict):
+                                msg = (r.get('message') or r.get('after') or r.get('value')
+                                       or r.get('count') or '已生效')
+                            self.set_status(detail='✅ %s（%s）' % (name, msg))
+                        if self._zj_kind(fid) == 'bool' and label in ('开', '关'):
+                            self.zj_state[fid] = (label == '开')
+                    else:
+                        self.set_status(detail='%s 失败：%s' % (name, str(r)[:120]))
+                        txt = str(r)
+                        # 这两类错误不是操作问题，是当前游戏版本不支持，标灰免重复点
+                        if '尚未适配' in txt or '结构与预期不符' in txt or '未注册' in txt:
+                            self.zj_failed.add(fid)
+                        if self._zj_kind(fid) == 'bool':
+                            self.zj_state[fid] = not self.zj_state.get(fid)
+                    self._layout_rows()
+                elif kind == "zj_arts":
+                    lst, err = payload
+                    if err:
+                        self.set_status(detail='法宝列表读取失败：%s' % err[:80])
+                        self.zj_art_list = None
+                    else:
+                        self.zj_art_list = lst
+                        self.zj_art_detail = None
+                        self.set_status(detail='已读到 %d 件法宝，选一件再改' % len(lst))
+                    self._layout_rows()
+                elif kind == "zj_artdetail":
+                    d, err = payload
+                    if err:
+                        self.set_status(detail='法宝详情读取失败：%s' % err[:80])
+                        self.zj_art_detail = None
+                    else:
+                        self.zj_art_detail = d
+                        self.set_status(detail='%s：%d 条属性 · %d 条词条'
+                                        % (d.get('name', '法宝'),
+                                           len(d.get('attributes') or []),
+                                           len(d.get('affixes') or [])))
+                    self._layout_rows()
+                elif kind == "zj_npcs":
+                    lst, err = payload
+                    if err:
+                        self.set_status(detail='NPC 列表读取失败：%s' % err[:80])
+                        self.zj_npc_list = None
+                    else:
+                        self.zj_npc_list = lst
+                        self.zj_npc_kw = ''
+                        self.set_status(detail='已读取 %d 个 NPC，选一个再改' % len(lst))
+                    self._layout_rows()
+                elif kind == "zj_form":
+                    fid, name, mode, opts, err = payload
+                    self._zj_confirm(fid, name, mode, opts, err)
                 elif kind == "entity_data":
                     if payload.get('error'):
                         self.set_status(detail='读取属性失败：%s' % payload['error'])
@@ -2687,6 +3486,15 @@ class App:
         self.set_status("正在检测游戏…", "")
         self.check_running = True
         threading.Thread(target=self._bg_check_game, daemon=True).start()
+        # 换存档/游戏重启后进阶引擎也要重连，一并做掉
+        try:
+            import zj_engine as Z
+            Z.disconnect()
+        except Exception:
+            pass
+        self.zj_connected = False
+        self._zj_connecting = False
+        self._zj_last_try = 0.0
 
     def _check_update_bg(self):
         try:
@@ -2801,12 +3609,14 @@ class App:
             self.table_full_hit = bool(full)
             tag = '' if full else '，部分功能可能不可用'
             if best == main_ct:
-                self.set_status('已附加游戏 WorldApart.exe (PID %d)' % pid,
-                                '表指纹识别：最新版（%d/%d 特征匹配%s）' % (hit, total, tag))
+                self.set_status('已附加游戏 WorldApart.exe (PID %d)' % pid)
+                self._attach_detail('正在读取角色信息…')
+                log_boot('table: main table hit %d/%d%s' % (hit, total, tag))
                 return
             self.send_cmd('LOAD|%s' % best)
-            self.set_status('已附加游戏 WorldApart.exe (PID %d)' % pid,
-                            '按表指纹加载 %s（%d/%d%s）' % (best, hit, total, tag))
+            self.set_status('已附加游戏 WorldApart.exe (PID %d)' % pid)
+            self._attach_detail('正在读取角色信息…')
+            log_boot('table: loaded %s (%d/%d%s)' % (best, hit, total, tag))
         except Exception as e:
             log_boot('table detect error: %r' % e)
 
@@ -2839,6 +3649,10 @@ class App:
             '· 数值超范围或填了非数字，该项会被跳过',
             '· 部分功能随游戏更新失效，等待更新即可',
             '· 装了多个 MOD 互相冲突，先停用其它 MOD 再试',
+            '· 进阶功能会随着修改器自动连接，状态栏出现「已连接 xxx」才生效',
+            '· 进阶功能里的战斗类（无限生命/精力）别和「属性强化」同时开，会互相覆盖',
+            '· 进阶页的「结算/自动」类开关开启后按钮变「待触发」，',
+            '   要进游戏做对应动作（双修/炼丹/炼器敲分/背包放功法）才真正结算',
         ]
         self.show_notice("功能说明", '\n'.join(lines))
 

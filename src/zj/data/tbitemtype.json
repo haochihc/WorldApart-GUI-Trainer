@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "bagType": 3,
+    "typeName": {
+      "zh-Hans": "丹药（旧类型禁用）",
+      "zh-Hant": "丹藥（舊型別禁用）",
+      "en-US": "Pill (Legacy Type Disabled)"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 2,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "消耗品",
+      "zh-Hant": "消耗品",
+      "en-US": "Consumable"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 3,
+    "bagType": 1,
+    "typeName": {
+      "zh-Hans": "心法",
+      "zh-Hant": "心法",
+      "en-US": "Mind Art"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 4,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "任务",
+      "zh-Hant": "任務",
+      "en-US": "Quest"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 5,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "货币",
+      "zh-Hant": "貨幣",
+      "en-US": "Currency"
+    },
+    "hideInBag": true,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 6,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "宝箱",
+      "zh-Hant": "寶箱",
+      "en-US": "Treasure Chest"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 7,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "虚拟物品",
+      "zh-Hant": "虛擬物品",
+      "en-US": "Virtual Item"
+    },
+    "hideInBag": true,
+    "hideInDropInfo": true,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 10,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "文房",
+      "zh-Hant": "文房",
+      "en-US": "Study Supplies"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 11,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "珍玩",
+      "zh-Hant": "珍玩",
+      "en-US": "Curio"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 12,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "护符",
+      "zh-Hant": "護符",
+      "en-US": "Amulet"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 13,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "卜具",
+      "zh-Hant": "卜具",
+      "en-US": "Divination Implements"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 14,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "法物",
+      "zh-Hant": "法物",
+      "en-US": "Magic Artifact"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 15,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "日用",
+      "zh-Hant": "日用",
+      "en-US": "Daily Use"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 9,
+    "bagType": 4,
+    "typeName": {
+      "zh-Hans": "炼器材料",
+      "zh-Hant": "煉器材料",
+      "en-US": "Crafting Material"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 8,
+    "bagType": 2,
+    "typeName": {
+      "zh-Hans": "器胚",
+      "zh-Hant": "器胚",
+      "en-US": "Artifact Embryo"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 16,
+    "bagType": 2,
+    "typeName": {
+      "zh-Hans": "法宝",
+      "zh-Hant": "法寶",
+      "en-US": "Artifact"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 17,
+    "bagType": 2,
+    "typeName": {
+      "zh-Hans": "本命法宝",
+      "zh-Hant": "本命法寶",
+      "en-US": "Life-Bound Artifact"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 18,
+    "bagType": 3,
+    "typeName": {
+      "zh-Hans": "丹药",
+      "zh-Hant": "丹藥",
+      "en-US": "Pill"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 1
+  },
+  {
+    "id": 19,
+    "bagType": 3,
+    "typeName": {
+      "zh-Hans": "丹药",
+      "zh-Hant": "丹藥",
+      "en-US": "Pill"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 20,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "炼丹炉",
+      "zh-Hant": "煉丹爐",
+      "en-US": "Alchemy Furnace"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 21,
+    "bagType": 4,
+    "typeName": {
+      "zh-Hans": "药材",
+      "zh-Hant": "藥材",
+      "en-US": "Medicinal Ingredients"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 22,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "灵根果",
+      "zh-Hant": "靈根果",
+      "en-US": "Spirit Root Fruit"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 23,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "机关道具",
+      "zh-Hant": "機關道具",
+      "en-US": "Mechanism Item"
+    },
+    "hideInBag": true,
+    "hideInDropInfo": true,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 24,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "属性果实",
+      "zh-Hant": "屬性果實",
+      "en-US": "Attribute Fruit"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 93,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "璞石",
+      "zh-Hant": "璞石",
+      "en-US": "Uncut Stone"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 94,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "阶段突破灵物",
+      "zh-Hant": "階段突破靈物",
+      "en-US": "Stage Breakthrough Spirit Item"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 95,
+    "bagType": 1,
+    "typeName": {
+      "zh-Hans": "功法",
+      "zh-Hant": "功法",
+      "en-US": "Art"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 96,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "秘令",
+      "zh-Hant": "秘令",
+      "en-US": "Secret Token"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 97,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "境界突破灵物",
+      "zh-Hant": "境界突破靈物",
+      "en-US": "Cultivation Realm Breakthrough Spirit Item"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 98,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "突破助道灵物",
+      "zh-Hant": "突破助道靈物",
+      "en-US": "Breakthrough Support Spirit Item"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 99,
+    "bagType": 4,
+    "typeName": {
+      "zh-Hans": "妖丹",
+      "zh-Hant": "妖丹",
+      "en-US": "Monster Core"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 25,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "修士养成材料",
+      "zh-Hant": "修士養成材料",
+      "en-US": "Cultivator development materials"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 26,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴灵材",
+      "zh-Hant": "道蘊靈材",
+      "en-US": "Dao Essence Spirit Material"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 27,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴灵材",
+      "zh-Hant": "道蘊靈材",
+      "en-US": "Dao Essence Spirit Material"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 28,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴灵材",
+      "zh-Hant": "道蘊靈材",
+      "en-US": "Dao Essence Spirit Material"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 29,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴灵材",
+      "zh-Hant": "道蘊靈材",
+      "en-US": "Dao Essence Spirit Material"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 30,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴灵材",
+      "zh-Hant": "道蘊靈材",
+      "en-US": "Dao Essence Spirit Material"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 31,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴灵材",
+      "zh-Hant": "道蘊靈材",
+      "en-US": "Dao Essence Spirit Material"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 32,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴信物",
+      "zh-Hant": "道蘊信物",
+      "en-US": "Dao Essence Token"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 33,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴信物",
+      "zh-Hant": "道蘊信物",
+      "en-US": "Dao Essence Token"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 34,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴信物",
+      "zh-Hant": "道蘊信物",
+      "en-US": "Dao Essence Token"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 35,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴信物",
+      "zh-Hant": "道蘊信物",
+      "en-US": "Dao Essence Token"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 36,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴信物",
+      "zh-Hant": "道蘊信物",
+      "en-US": "Dao Essence Token"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 37,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "道蕴信物",
+      "zh-Hant": "道蘊信物",
+      "en-US": "Dao Essence Token"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  },
+  {
+    "id": 38,
+    "bagType": 5,
+    "typeName": {
+      "zh-Hans": "专属信物",
+      "zh-Hant": "專屬信物",
+      "en-US": "Exclusive Keepsake"
+    },
+    "hideInBag": false,
+    "hideInDropInfo": false,
+    "UsageRestriction": 0
+  }
+]

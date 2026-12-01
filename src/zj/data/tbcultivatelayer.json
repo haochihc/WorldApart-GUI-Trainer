@@ -1,0 +1,3035 @@
+[
+  {
+    "id": 1,
+    "phase": 1,
+    "layer": 1,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 330
+      },
+      {
+        "type": 2,
+        "value": 40
+      },
+      {
+        "type": 3,
+        "value": 20
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 100
+      },
+      {
+        "type": 7,
+        "value": 100
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 100
+      },
+      {
+        "type": 115,
+        "value": 1000
+      },
+      {
+        "type": 116,
+        "value": 0
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 400,
+    "star_pos": {
+      "x": 112,
+      "y": 124
+    },
+    "npc_next_level_exp": 450
+  },
+  {
+    "id": 2,
+    "phase": 1,
+    "layer": 2,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 335
+      },
+      {
+        "type": 2,
+        "value": 41
+      },
+      {
+        "type": 3,
+        "value": 21
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 102
+      },
+      {
+        "type": 7,
+        "value": 100
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 100
+      },
+      {
+        "type": 115,
+        "value": 1000
+      },
+      {
+        "type": 116,
+        "value": 0
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 400,
+    "star_pos": {
+      "x": 168.67,
+      "y": 109.13
+    },
+    "npc_next_level_exp": 450
+  },
+  {
+    "id": 3,
+    "phase": 1,
+    "layer": 3,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 340
+      },
+      {
+        "type": 2,
+        "value": 42
+      },
+      {
+        "type": 3,
+        "value": 22
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 104
+      },
+      {
+        "type": 7,
+        "value": 100
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 100
+      },
+      {
+        "type": 115,
+        "value": 1000
+      },
+      {
+        "type": 116,
+        "value": 0
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 400,
+    "star_pos": {
+      "x": 225.33,
+      "y": 97.1
+    },
+    "npc_next_level_exp": 450
+  },
+  {
+    "id": 4,
+    "phase": 1,
+    "layer": 4,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 345
+      },
+      {
+        "type": 2,
+        "value": 43
+      },
+      {
+        "type": 3,
+        "value": 23
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 106
+      },
+      {
+        "type": 7,
+        "value": 100
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 100
+      },
+      {
+        "type": 115,
+        "value": 1000
+      },
+      {
+        "type": 116,
+        "value": 0
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 500,
+    "star_pos": {
+      "x": 282,
+      "y": 87.82
+    },
+    "npc_next_level_exp": 450
+  },
+  {
+    "id": 5,
+    "phase": 2,
+    "layer": 5,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 359
+      },
+      {
+        "type": 2,
+        "value": 45
+      },
+      {
+        "type": 3,
+        "value": 25
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 111
+      },
+      {
+        "type": 7,
+        "value": 150
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 110
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 0
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 800,
+    "star_pos": {
+      "x": 338.67,
+      "y": 81.24
+    },
+    "npc_next_level_exp": 675
+  },
+  {
+    "id": 6,
+    "phase": 2,
+    "layer": 6,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 366
+      },
+      {
+        "type": 2,
+        "value": 46
+      },
+      {
+        "type": 3,
+        "value": 26
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 114
+      },
+      {
+        "type": 7,
+        "value": 150
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 110
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 0
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 800,
+    "star_pos": {
+      "x": 395.33,
+      "y": 77.31
+    },
+    "npc_next_level_exp": 675
+  },
+  {
+    "id": 7,
+    "phase": 2,
+    "layer": 7,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 373
+      },
+      {
+        "type": 2,
+        "value": 47
+      },
+      {
+        "type": 3,
+        "value": 27
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 117
+      },
+      {
+        "type": 7,
+        "value": 150
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 110
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 0
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 800,
+    "star_pos": {
+      "x": 452,
+      "y": 76
+    },
+    "npc_next_level_exp": 675
+  },
+  {
+    "id": 8,
+    "phase": 2,
+    "layer": 8,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 380
+      },
+      {
+        "type": 2,
+        "value": 48
+      },
+      {
+        "type": 3,
+        "value": 28
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 120
+      },
+      {
+        "type": 7,
+        "value": 150
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 110
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 0
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 1000,
+    "star_pos": {
+      "x": 508.67,
+      "y": 77.31
+    },
+    "npc_next_level_exp": 675
+  },
+  {
+    "id": 9,
+    "phase": 3,
+    "layer": 9,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 401
+      },
+      {
+        "type": 2,
+        "value": 51
+      },
+      {
+        "type": 3,
+        "value": 30
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 127
+      },
+      {
+        "type": 7,
+        "value": 200
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 120
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 1000,
+    "star_pos": {
+      "x": 565.33,
+      "y": 81.24
+    },
+    "npc_next_level_exp": 900
+  },
+  {
+    "id": 10,
+    "phase": 3,
+    "layer": 10,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 410
+      },
+      {
+        "type": 2,
+        "value": 53
+      },
+      {
+        "type": 3,
+        "value": 31
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 130
+      },
+      {
+        "type": 7,
+        "value": 200
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 120
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 1000,
+    "star_pos": {
+      "x": 622,
+      "y": 87.82
+    },
+    "npc_next_level_exp": 900
+  },
+  {
+    "id": 11,
+    "phase": 3,
+    "layer": 11,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 419
+      },
+      {
+        "type": 2,
+        "value": 55
+      },
+      {
+        "type": 3,
+        "value": 32
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 133
+      },
+      {
+        "type": 7,
+        "value": 200
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 120
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 1000,
+    "star_pos": {
+      "x": 678.67,
+      "y": 97.1
+    },
+    "npc_next_level_exp": 900
+  },
+  {
+    "id": 12,
+    "phase": 3,
+    "layer": 12,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 428
+      },
+      {
+        "type": 2,
+        "value": 57
+      },
+      {
+        "type": 3,
+        "value": 33
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 136
+      },
+      {
+        "type": 7,
+        "value": 200
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 120
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 1000,
+    "star_pos": {
+      "x": 735.33,
+      "y": 109.13
+    },
+    "npc_next_level_exp": 900
+  },
+  {
+    "id": 13,
+    "phase": 3,
+    "layer": 13,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 437
+      },
+      {
+        "type": 2,
+        "value": 59
+      },
+      {
+        "type": 3,
+        "value": 34
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 139
+      },
+      {
+        "type": 7,
+        "value": 200
+      },
+      {
+        "type": 8,
+        "value": 120
+      },
+      {
+        "type": 201,
+        "value": 120
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 0
+      },
+      {
+        "type": 113,
+        "value": 0
+      },
+      {
+        "type": 112,
+        "value": 1500
+      },
+      {
+        "type": 114,
+        "value": 0
+      },
+      {
+        "type": 999,
+        "value": 120
+      }
+    ],
+    "next_level_exp": 1500,
+    "star_pos": {
+      "x": 792,
+      "y": 124
+    },
+    "npc_next_level_exp": 900
+  },
+  {
+    "id": 21,
+    "phase": 21,
+    "layer": 1,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 638
+      },
+      {
+        "type": 2,
+        "value": 84
+      },
+      {
+        "type": 3,
+        "value": 47
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 200
+      },
+      {
+        "type": 7,
+        "value": 200
+      },
+      {
+        "type": 8,
+        "value": 300
+      },
+      {
+        "type": 201,
+        "value": 120
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 30
+      },
+      {
+        "type": 113,
+        "value": 30
+      },
+      {
+        "type": 112,
+        "value": 1530
+      },
+      {
+        "type": 114,
+        "value": 30
+      },
+      {
+        "type": 999,
+        "value": 300
+      }
+    ],
+    "next_level_exp": 2000,
+    "star_pos": {
+      "x": 112,
+      "y": 124
+    },
+    "npc_next_level_exp": 3000
+  },
+  {
+    "id": 22,
+    "phase": 21,
+    "layer": 2,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 659
+      },
+      {
+        "type": 2,
+        "value": 87
+      },
+      {
+        "type": 3,
+        "value": 49
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 207
+      },
+      {
+        "type": 7,
+        "value": 200
+      },
+      {
+        "type": 8,
+        "value": 300
+      },
+      {
+        "type": 201,
+        "value": 120
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 30
+      },
+      {
+        "type": 113,
+        "value": 30
+      },
+      {
+        "type": 112,
+        "value": 1530
+      },
+      {
+        "type": 114,
+        "value": 30
+      },
+      {
+        "type": 999,
+        "value": 300
+      }
+    ],
+    "next_level_exp": 2000,
+    "star_pos": {
+      "x": 197,
+      "y": 102.76
+    },
+    "npc_next_level_exp": 3000
+  },
+  {
+    "id": 23,
+    "phase": 21,
+    "layer": 3,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 680
+      },
+      {
+        "type": 2,
+        "value": 90
+      },
+      {
+        "type": 3,
+        "value": 51
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 214
+      },
+      {
+        "type": 7,
+        "value": 200
+      },
+      {
+        "type": 8,
+        "value": 300
+      },
+      {
+        "type": 201,
+        "value": 120
+      },
+      {
+        "type": 115,
+        "value": 1030
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 30
+      },
+      {
+        "type": 113,
+        "value": 30
+      },
+      {
+        "type": 112,
+        "value": 1530
+      },
+      {
+        "type": 114,
+        "value": 30
+      },
+      {
+        "type": 999,
+        "value": 300
+      }
+    ],
+    "next_level_exp": 3000,
+    "star_pos": {
+      "x": 282,
+      "y": 87.82
+    },
+    "npc_next_level_exp": 3000
+  },
+  {
+    "id": 24,
+    "phase": 22,
+    "layer": 4,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 721
+      },
+      {
+        "type": 2,
+        "value": 96
+      },
+      {
+        "type": 3,
+        "value": 54
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 227
+      },
+      {
+        "type": 7,
+        "value": 250
+      },
+      {
+        "type": 8,
+        "value": 300
+      },
+      {
+        "type": 201,
+        "value": 130
+      },
+      {
+        "type": 115,
+        "value": 1080
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 30
+      },
+      {
+        "type": 113,
+        "value": 30
+      },
+      {
+        "type": 112,
+        "value": 1530
+      },
+      {
+        "type": 114,
+        "value": 30
+      },
+      {
+        "type": 999,
+        "value": 300
+      }
+    ],
+    "next_level_exp": 2500,
+    "star_pos": {
+      "x": 367,
+      "y": 78.94
+    },
+    "npc_next_level_exp": 4500
+  },
+  {
+    "id": 25,
+    "phase": 22,
+    "layer": 5,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 752
+      },
+      {
+        "type": 2,
+        "value": 100
+      },
+      {
+        "type": 3,
+        "value": 56
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 237
+      },
+      {
+        "type": 7,
+        "value": 250
+      },
+      {
+        "type": 8,
+        "value": 300
+      },
+      {
+        "type": 201,
+        "value": 130
+      },
+      {
+        "type": 115,
+        "value": 1080
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 30
+      },
+      {
+        "type": 113,
+        "value": 30
+      },
+      {
+        "type": 112,
+        "value": 1530
+      },
+      {
+        "type": 114,
+        "value": 30
+      },
+      {
+        "type": 999,
+        "value": 300
+      }
+    ],
+    "next_level_exp": 2500,
+    "star_pos": {
+      "x": 452,
+      "y": 76
+    },
+    "npc_next_level_exp": 4500
+  },
+  {
+    "id": 26,
+    "phase": 22,
+    "layer": 6,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 783
+      },
+      {
+        "type": 2,
+        "value": 104
+      },
+      {
+        "type": 3,
+        "value": 58
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 247
+      },
+      {
+        "type": 7,
+        "value": 250
+      },
+      {
+        "type": 8,
+        "value": 300
+      },
+      {
+        "type": 201,
+        "value": 130
+      },
+      {
+        "type": 115,
+        "value": 1080
+      },
+      {
+        "type": 116,
+        "value": 30
+      },
+      {
+        "type": 111,
+        "value": 30
+      },
+      {
+        "type": 113,
+        "value": 30
+      },
+      {
+        "type": 112,
+        "value": 1530
+      },
+      {
+        "type": 114,
+        "value": 30
+      },
+      {
+        "type": 999,
+        "value": 300
+      }
+    ],
+    "next_level_exp": 4000,
+    "star_pos": {
+      "x": 537,
+      "y": 78.94
+    },
+    "npc_next_level_exp": 4500
+  },
+  {
+    "id": 27,
+    "phase": 23,
+    "layer": 7,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 844
+      },
+      {
+        "type": 2,
+        "value": 112
+      },
+      {
+        "type": 3,
+        "value": 63
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 266
+      },
+      {
+        "type": 7,
+        "value": 300
+      },
+      {
+        "type": 8,
+        "value": 300
+      },
+      {
+        "type": 201,
+        "value": 140
+      },
+      {
+        "type": 115,
+        "value": 1080
+      },
+      {
+        "type": 116,
+        "value": 80
+      },
+      {
+        "type": 111,
+        "value": 30
+      },
+      {
+        "type": 113,
+        "value": 30
+      },
+      {
+        "type": 112,
+        "value": 1530
+      },
+      {
+        "type": 114,
+        "value": 30
+      },
+      {
+        "type": 999,
+        "value": 300
+      }
+    ],
+    "next_level_exp": 3500,
+    "star_pos": {
+      "x": 622,
+      "y": 87.82
+    },
+    "npc_next_level_exp": 7500
+  },
+  {
+    "id": 28,
+    "phase": 23,
+    "layer": 8,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 895
+      },
+      {
+        "type": 2,
+        "value": 119
+      },
+      {
+        "type": 3,
+        "value": 67
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 282
+      },
+      {
+        "type": 7,
+        "value": 300
+      },
+      {
+        "type": 8,
+        "value": 300
+      },
+      {
+        "type": 201,
+        "value": 140
+      },
+      {
+        "type": 115,
+        "value": 1080
+      },
+      {
+        "type": 116,
+        "value": 80
+      },
+      {
+        "type": 111,
+        "value": 30
+      },
+      {
+        "type": 113,
+        "value": 30
+      },
+      {
+        "type": 112,
+        "value": 1530
+      },
+      {
+        "type": 114,
+        "value": 30
+      },
+      {
+        "type": 999,
+        "value": 300
+      }
+    ],
+    "next_level_exp": 3500,
+    "star_pos": {
+      "x": 707,
+      "y": 102.76
+    },
+    "npc_next_level_exp": 7500
+  },
+  {
+    "id": 29,
+    "phase": 23,
+    "layer": 9,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 946
+      },
+      {
+        "type": 2,
+        "value": 126
+      },
+      {
+        "type": 3,
+        "value": 71
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 298
+      },
+      {
+        "type": 7,
+        "value": 300
+      },
+      {
+        "type": 8,
+        "value": 300
+      },
+      {
+        "type": 201,
+        "value": 140
+      },
+      {
+        "type": 115,
+        "value": 1080
+      },
+      {
+        "type": 116,
+        "value": 80
+      },
+      {
+        "type": 111,
+        "value": 30
+      },
+      {
+        "type": 113,
+        "value": 30
+      },
+      {
+        "type": 112,
+        "value": 1530
+      },
+      {
+        "type": 114,
+        "value": 30
+      },
+      {
+        "type": 999,
+        "value": 300
+      }
+    ],
+    "next_level_exp": 5000,
+    "star_pos": {
+      "x": 792,
+      "y": 124
+    },
+    "npc_next_level_exp": 7500
+  },
+  {
+    "id": 31,
+    "phase": 31,
+    "layer": 1,
+    "version_required": 1,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 1548
+      },
+      {
+        "type": 2,
+        "value": 199
+      },
+      {
+        "type": 3,
+        "value": 108
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 481
+      },
+      {
+        "type": 7,
+        "value": 300
+      },
+      {
+        "type": 8,
+        "value": 600
+      },
+      {
+        "type": 201,
+        "value": 140
+      },
+      {
+        "type": 115,
+        "value": 1080
+      },
+      {
+        "type": 116,
+        "value": 80
+      },
+      {
+        "type": 111,
+        "value": 80
+      },
+      {
+        "type": 113,
+        "value": 80
+      },
+      {
+        "type": 112,
+        "value": 1580
+      },
+      {
+        "type": 114,
+        "value": 80
+      },
+      {
+        "type": 999,
+        "value": 600
+      }
+    ],
+    "next_level_exp": 7000,
+    "star_pos": {
+      "x": 112,
+      "y": 124
+    },
+    "npc_next_level_exp": 4000
+  },
+  {
+    "id": 32,
+    "phase": 31,
+    "layer": 2,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 1609
+      },
+      {
+        "type": 2,
+        "value": 207
+      },
+      {
+        "type": 3,
+        "value": 112
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 500
+      },
+      {
+        "type": 7,
+        "value": 300
+      },
+      {
+        "type": 8,
+        "value": 600
+      },
+      {
+        "type": 201,
+        "value": 140
+      },
+      {
+        "type": 115,
+        "value": 1080
+      },
+      {
+        "type": 116,
+        "value": 80
+      },
+      {
+        "type": 111,
+        "value": 80
+      },
+      {
+        "type": 113,
+        "value": 80
+      },
+      {
+        "type": 112,
+        "value": 1580
+      },
+      {
+        "type": 114,
+        "value": 80
+      },
+      {
+        "type": 999,
+        "value": 600
+      }
+    ],
+    "next_level_exp": 7000,
+    "star_pos": {
+      "x": 197,
+      "y": 102.76
+    },
+    "npc_next_level_exp": 4000
+  },
+  {
+    "id": 33,
+    "phase": 31,
+    "layer": 3,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 1670
+      },
+      {
+        "type": 2,
+        "value": 215
+      },
+      {
+        "type": 3,
+        "value": 116
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 519
+      },
+      {
+        "type": 7,
+        "value": 300
+      },
+      {
+        "type": 8,
+        "value": 600
+      },
+      {
+        "type": 201,
+        "value": 140
+      },
+      {
+        "type": 115,
+        "value": 1080
+      },
+      {
+        "type": 116,
+        "value": 80
+      },
+      {
+        "type": 111,
+        "value": 80
+      },
+      {
+        "type": 113,
+        "value": 80
+      },
+      {
+        "type": 112,
+        "value": 1580
+      },
+      {
+        "type": 114,
+        "value": 80
+      },
+      {
+        "type": 999,
+        "value": 600
+      }
+    ],
+    "next_level_exp": 9000,
+    "star_pos": {
+      "x": 282,
+      "y": 87.82
+    },
+    "npc_next_level_exp": 4000
+  },
+  {
+    "id": 34,
+    "phase": 32,
+    "layer": 4,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 1791
+      },
+      {
+        "type": 2,
+        "value": 230
+      },
+      {
+        "type": 3,
+        "value": 124
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 556
+      },
+      {
+        "type": 7,
+        "value": 350
+      },
+      {
+        "type": 8,
+        "value": 600
+      },
+      {
+        "type": 201,
+        "value": 150
+      },
+      {
+        "type": 115,
+        "value": 1150
+      },
+      {
+        "type": 116,
+        "value": 80
+      },
+      {
+        "type": 111,
+        "value": 80
+      },
+      {
+        "type": 113,
+        "value": 80
+      },
+      {
+        "type": 112,
+        "value": 1580
+      },
+      {
+        "type": 114,
+        "value": 80
+      },
+      {
+        "type": 999,
+        "value": 600
+      }
+    ],
+    "next_level_exp": 8000,
+    "star_pos": {
+      "x": 367,
+      "y": 78.94
+    },
+    "npc_next_level_exp": 6000
+  },
+  {
+    "id": 35,
+    "phase": 32,
+    "layer": 5,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 1882
+      },
+      {
+        "type": 2,
+        "value": 241
+      },
+      {
+        "type": 3,
+        "value": 130
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 584
+      },
+      {
+        "type": 7,
+        "value": 350
+      },
+      {
+        "type": 8,
+        "value": 600
+      },
+      {
+        "type": 201,
+        "value": 150
+      },
+      {
+        "type": 115,
+        "value": 1150
+      },
+      {
+        "type": 116,
+        "value": 80
+      },
+      {
+        "type": 111,
+        "value": 80
+      },
+      {
+        "type": 113,
+        "value": 80
+      },
+      {
+        "type": 112,
+        "value": 1580
+      },
+      {
+        "type": 114,
+        "value": 80
+      },
+      {
+        "type": 999,
+        "value": 600
+      }
+    ],
+    "next_level_exp": 8000,
+    "star_pos": {
+      "x": 452,
+      "y": 76
+    },
+    "npc_next_level_exp": 6000
+  },
+  {
+    "id": 36,
+    "phase": 32,
+    "layer": 6,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 1973
+      },
+      {
+        "type": 2,
+        "value": 252
+      },
+      {
+        "type": 3,
+        "value": 136
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 612
+      },
+      {
+        "type": 7,
+        "value": 350
+      },
+      {
+        "type": 8,
+        "value": 600
+      },
+      {
+        "type": 201,
+        "value": 150
+      },
+      {
+        "type": 115,
+        "value": 1150
+      },
+      {
+        "type": 116,
+        "value": 80
+      },
+      {
+        "type": 111,
+        "value": 80
+      },
+      {
+        "type": 113,
+        "value": 80
+      },
+      {
+        "type": 112,
+        "value": 1580
+      },
+      {
+        "type": 114,
+        "value": 80
+      },
+      {
+        "type": 999,
+        "value": 600
+      }
+    ],
+    "next_level_exp": 10000,
+    "star_pos": {
+      "x": 537,
+      "y": 78.94
+    },
+    "npc_next_level_exp": 6000
+  },
+  {
+    "id": 37,
+    "phase": 33,
+    "layer": 7,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 2154
+      },
+      {
+        "type": 2,
+        "value": 275
+      },
+      {
+        "type": 3,
+        "value": 148
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 668
+      },
+      {
+        "type": 7,
+        "value": 400
+      },
+      {
+        "type": 8,
+        "value": 600
+      },
+      {
+        "type": 201,
+        "value": 160
+      },
+      {
+        "type": 115,
+        "value": 1150
+      },
+      {
+        "type": 116,
+        "value": 150
+      },
+      {
+        "type": 111,
+        "value": 80
+      },
+      {
+        "type": 113,
+        "value": 80
+      },
+      {
+        "type": 112,
+        "value": 1580
+      },
+      {
+        "type": 114,
+        "value": 80
+      },
+      {
+        "type": 999,
+        "value": 600
+      }
+    ],
+    "next_level_exp": 9000,
+    "star_pos": {
+      "x": 622,
+      "y": 87.82
+    },
+    "npc_next_level_exp": 10000
+  },
+  {
+    "id": 38,
+    "phase": 33,
+    "layer": 8,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 2305
+      },
+      {
+        "type": 2,
+        "value": 294
+      },
+      {
+        "type": 3,
+        "value": 158
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 714
+      },
+      {
+        "type": 7,
+        "value": 400
+      },
+      {
+        "type": 8,
+        "value": 600
+      },
+      {
+        "type": 201,
+        "value": 160
+      },
+      {
+        "type": 115,
+        "value": 1150
+      },
+      {
+        "type": 116,
+        "value": 150
+      },
+      {
+        "type": 111,
+        "value": 80
+      },
+      {
+        "type": 113,
+        "value": 80
+      },
+      {
+        "type": 112,
+        "value": 1580
+      },
+      {
+        "type": 114,
+        "value": 80
+      },
+      {
+        "type": 999,
+        "value": 600
+      }
+    ],
+    "next_level_exp": 9000,
+    "star_pos": {
+      "x": 707,
+      "y": 102.76
+    },
+    "npc_next_level_exp": 10000
+  },
+  {
+    "id": 39,
+    "phase": 33,
+    "layer": 9,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 2456
+      },
+      {
+        "type": 2,
+        "value": 313
+      },
+      {
+        "type": 3,
+        "value": 168
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 760
+      },
+      {
+        "type": 7,
+        "value": 400
+      },
+      {
+        "type": 8,
+        "value": 600
+      },
+      {
+        "type": 201,
+        "value": 160
+      },
+      {
+        "type": 115,
+        "value": 1150
+      },
+      {
+        "type": 116,
+        "value": 150
+      },
+      {
+        "type": 111,
+        "value": 80
+      },
+      {
+        "type": 113,
+        "value": 80
+      },
+      {
+        "type": 112,
+        "value": 1580
+      },
+      {
+        "type": 114,
+        "value": 80
+      },
+      {
+        "type": 999,
+        "value": 600
+      }
+    ],
+    "next_level_exp": 12000,
+    "star_pos": {
+      "x": 792,
+      "y": 124
+    },
+    "npc_next_level_exp": 10000
+  },
+  {
+    "id": 41,
+    "phase": 41,
+    "layer": 1,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 3960
+      },
+      {
+        "type": 2,
+        "value": 496
+      },
+      {
+        "type": 3,
+        "value": 260
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 1216
+      },
+      {
+        "type": 7,
+        "value": 400
+      },
+      {
+        "type": 8,
+        "value": 1000
+      },
+      {
+        "type": 201,
+        "value": 160
+      },
+      {
+        "type": 115,
+        "value": 1150
+      },
+      {
+        "type": 116,
+        "value": 150
+      },
+      {
+        "type": 111,
+        "value": 150
+      },
+      {
+        "type": 113,
+        "value": 150
+      },
+      {
+        "type": 112,
+        "value": 1650
+      },
+      {
+        "type": 114,
+        "value": 150
+      },
+      {
+        "type": 999,
+        "value": 1000
+      }
+    ],
+    "next_level_exp": 15000,
+    "star_pos": {
+      "x": 112,
+      "y": 124
+    },
+    "npc_next_level_exp": 10000
+  },
+  {
+    "id": 42,
+    "phase": 41,
+    "layer": 2,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 4141
+      },
+      {
+        "type": 2,
+        "value": 518
+      },
+      {
+        "type": 3,
+        "value": 271
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 1271
+      },
+      {
+        "type": 7,
+        "value": 400
+      },
+      {
+        "type": 8,
+        "value": 1000
+      },
+      {
+        "type": 201,
+        "value": 160
+      },
+      {
+        "type": 115,
+        "value": 1150
+      },
+      {
+        "type": 116,
+        "value": 150
+      },
+      {
+        "type": 111,
+        "value": 150
+      },
+      {
+        "type": 113,
+        "value": 150
+      },
+      {
+        "type": 112,
+        "value": 1650
+      },
+      {
+        "type": 114,
+        "value": 150
+      },
+      {
+        "type": 999,
+        "value": 1000
+      }
+    ],
+    "next_level_exp": 15000,
+    "star_pos": {
+      "x": 197,
+      "y": 102.76
+    },
+    "npc_next_level_exp": 10000
+  },
+  {
+    "id": 43,
+    "phase": 41,
+    "layer": 3,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 4322
+      },
+      {
+        "type": 2,
+        "value": 540
+      },
+      {
+        "type": 3,
+        "value": 282
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 1326
+      },
+      {
+        "type": 7,
+        "value": 400
+      },
+      {
+        "type": 8,
+        "value": 1000
+      },
+      {
+        "type": 201,
+        "value": 160
+      },
+      {
+        "type": 115,
+        "value": 1150
+      },
+      {
+        "type": 116,
+        "value": 150
+      },
+      {
+        "type": 111,
+        "value": 150
+      },
+      {
+        "type": 113,
+        "value": 150
+      },
+      {
+        "type": 112,
+        "value": 1650
+      },
+      {
+        "type": 114,
+        "value": 150
+      },
+      {
+        "type": 999,
+        "value": 1000
+      }
+    ],
+    "next_level_exp": 20000,
+    "star_pos": {
+      "x": 282,
+      "y": 87.82
+    },
+    "npc_next_level_exp": 10000
+  },
+  {
+    "id": 44,
+    "phase": 42,
+    "layer": 4,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 4683
+      },
+      {
+        "type": 2,
+        "value": 584
+      },
+      {
+        "type": 3,
+        "value": 304
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 1436
+      },
+      {
+        "type": 7,
+        "value": 450
+      },
+      {
+        "type": 8,
+        "value": 1000
+      },
+      {
+        "type": 201,
+        "value": 170
+      },
+      {
+        "type": 115,
+        "value": 1250
+      },
+      {
+        "type": 116,
+        "value": 150
+      },
+      {
+        "type": 111,
+        "value": 150
+      },
+      {
+        "type": 113,
+        "value": 150
+      },
+      {
+        "type": 112,
+        "value": 1650
+      },
+      {
+        "type": 114,
+        "value": 150
+      },
+      {
+        "type": 999,
+        "value": 1000
+      }
+    ],
+    "next_level_exp": 17500,
+    "star_pos": {
+      "x": 367,
+      "y": 78.94
+    },
+    "npc_next_level_exp": 15000
+  },
+  {
+    "id": 45,
+    "phase": 42,
+    "layer": 5,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 4954
+      },
+      {
+        "type": 2,
+        "value": 617
+      },
+      {
+        "type": 3,
+        "value": 321
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 1519
+      },
+      {
+        "type": 7,
+        "value": 450
+      },
+      {
+        "type": 8,
+        "value": 1000
+      },
+      {
+        "type": 201,
+        "value": 170
+      },
+      {
+        "type": 115,
+        "value": 1250
+      },
+      {
+        "type": 116,
+        "value": 150
+      },
+      {
+        "type": 111,
+        "value": 150
+      },
+      {
+        "type": 113,
+        "value": 150
+      },
+      {
+        "type": 112,
+        "value": 1650
+      },
+      {
+        "type": 114,
+        "value": 150
+      },
+      {
+        "type": 999,
+        "value": 1000
+      }
+    ],
+    "next_level_exp": 17500,
+    "star_pos": {
+      "x": 452,
+      "y": 76
+    },
+    "npc_next_level_exp": 15000
+  },
+  {
+    "id": 46,
+    "phase": 42,
+    "layer": 6,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 5225
+      },
+      {
+        "type": 2,
+        "value": 650
+      },
+      {
+        "type": 3,
+        "value": 338
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 1602
+      },
+      {
+        "type": 7,
+        "value": 450
+      },
+      {
+        "type": 8,
+        "value": 1000
+      },
+      {
+        "type": 201,
+        "value": 170
+      },
+      {
+        "type": 115,
+        "value": 1250
+      },
+      {
+        "type": 116,
+        "value": 150
+      },
+      {
+        "type": 111,
+        "value": 150
+      },
+      {
+        "type": 113,
+        "value": 150
+      },
+      {
+        "type": 112,
+        "value": 1650
+      },
+      {
+        "type": 114,
+        "value": 150
+      },
+      {
+        "type": 999,
+        "value": 1000
+      }
+    ],
+    "next_level_exp": 22500,
+    "star_pos": {
+      "x": 537,
+      "y": 78.94
+    },
+    "npc_next_level_exp": 15000
+  },
+  {
+    "id": 47,
+    "phase": 43,
+    "layer": 7,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 5767
+      },
+      {
+        "type": 2,
+        "value": 716
+      },
+      {
+        "type": 3,
+        "value": 371
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 1767
+      },
+      {
+        "type": 7,
+        "value": 500
+      },
+      {
+        "type": 8,
+        "value": 1000
+      },
+      {
+        "type": 201,
+        "value": 180
+      },
+      {
+        "type": 115,
+        "value": 1250
+      },
+      {
+        "type": 116,
+        "value": 250
+      },
+      {
+        "type": 111,
+        "value": 150
+      },
+      {
+        "type": 113,
+        "value": 150
+      },
+      {
+        "type": 112,
+        "value": 1650
+      },
+      {
+        "type": 114,
+        "value": 150
+      },
+      {
+        "type": 999,
+        "value": 1000
+      }
+    ],
+    "next_level_exp": 20000,
+    "star_pos": {
+      "x": 622,
+      "y": 87.82
+    },
+    "npc_next_level_exp": 25000
+  },
+  {
+    "id": 48,
+    "phase": 43,
+    "layer": 8,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 6219
+      },
+      {
+        "type": 2,
+        "value": 771
+      },
+      {
+        "type": 3,
+        "value": 399
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 1904
+      },
+      {
+        "type": 7,
+        "value": 500
+      },
+      {
+        "type": 8,
+        "value": 1000
+      },
+      {
+        "type": 201,
+        "value": 180
+      },
+      {
+        "type": 115,
+        "value": 1250
+      },
+      {
+        "type": 116,
+        "value": 250
+      },
+      {
+        "type": 111,
+        "value": 150
+      },
+      {
+        "type": 113,
+        "value": 150
+      },
+      {
+        "type": 112,
+        "value": 1650
+      },
+      {
+        "type": 114,
+        "value": 150
+      },
+      {
+        "type": 999,
+        "value": 1000
+      }
+    ],
+    "next_level_exp": 20000,
+    "star_pos": {
+      "x": 707,
+      "y": 102.76
+    },
+    "npc_next_level_exp": 25000
+  },
+  {
+    "id": 49,
+    "phase": 43,
+    "layer": 9,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 6671
+      },
+      {
+        "type": 2,
+        "value": 826
+      },
+      {
+        "type": 3,
+        "value": 427
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 2041
+      },
+      {
+        "type": 7,
+        "value": 500
+      },
+      {
+        "type": 8,
+        "value": 1000
+      },
+      {
+        "type": 201,
+        "value": 180
+      },
+      {
+        "type": 115,
+        "value": 1250
+      },
+      {
+        "type": 116,
+        "value": 250
+      },
+      {
+        "type": 111,
+        "value": 150
+      },
+      {
+        "type": 113,
+        "value": 150
+      },
+      {
+        "type": 112,
+        "value": 1650
+      },
+      {
+        "type": 114,
+        "value": 150
+      },
+      {
+        "type": 999,
+        "value": 1000
+      }
+    ],
+    "next_level_exp": 30000,
+    "star_pos": {
+      "x": 792,
+      "y": 124
+    },
+    "npc_next_level_exp": 25000
+  },
+  {
+    "id": 51,
+    "phase": 51,
+    "layer": 1,
+    "version_required": 4,
+    "attrs": [
+      {
+        "type": 4,
+        "value": 11182
+      },
+      {
+        "type": 2,
+        "value": 1373
+      },
+      {
+        "type": 3,
+        "value": 701
+      },
+      {
+        "type": 21,
+        "value": 100
+      },
+      {
+        "type": 22,
+        "value": 3408
+      },
+      {
+        "type": 7,
+        "value": 500
+      },
+      {
+        "type": 8,
+        "value": 2000
+      },
+      {
+        "type": 201,
+        "value": 180
+      },
+      {
+        "type": 115,
+        "value": 1250
+      },
+      {
+        "type": 116,
+        "value": 250
+      },
+      {
+        "type": 111,
+        "value": 250
+      },
+      {
+        "type": 113,
+        "value": 250
+      },
+      {
+        "type": 112,
+        "value": 1750
+      },
+      {
+        "type": 114,
+        "value": 250
+      },
+      {
+        "type": 999,
+        "value": 2000
+      }
+    ],
+    "star_pos": {
+      "x": 452,
+      "y": 76
+    },
+    "npc_next_level_exp": 30000
+  }
+]

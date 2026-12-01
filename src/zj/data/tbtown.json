@@ -1,0 +1,480 @@
+[
+  {
+    "id": 110,
+    "townName": {
+      "zh-Hans": "临州",
+      "zh-Hant": "臨州",
+      "en-US": "Lingzhou"
+    },
+    "sceneIdGroup": [
+      110,
+      11003,
+      11006,
+      11007,
+      11008,
+      11020,
+      11030,
+      11040,
+      11050,
+      11080
+    ],
+    "townReputationId": 1002,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 2,
+    "townDesc": {
+      "zh-Hans": "乾南核心主城，商旅云集，修士与凡人往来不息。",
+      "zh-Hant": "乾南核心主城，商旅雲集，修士與凡人往來不息。",
+      "en-US": "Qiannan's core city, where merchants gather and cultivators and mortals come and go without cease."
+    }
+  },
+  {
+    "id": 140,
+    "townName": {
+      "zh-Hans": "白獠部",
+      "zh-Hant": "白獠部",
+      "en-US": "Bailiao Tribe"
+    },
+    "sceneIdGroup": [
+      140,
+      14004,
+      14010,
+      14020
+    ],
+    "townReputationId": 1003,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 3,
+    "townDesc": {
+      "zh-Hans": "极北雪域中的部落聚落，以苍月晶柱与雪原兽栏维系生计。",
+      "zh-Hant": "極北雪域中的部落聚落，以蒼月晶柱與雪原獸欄維繫生計。",
+      "en-US": "A tribal settlement in the far northern snowlands, sustaining itself with Pale Moon Crystal Pillars and snowfield beast pens."
+    }
+  },
+  {
+    "id": 150,
+    "townName": {
+      "zh-Hans": "归鹤镇",
+      "zh-Hant": "歸鶴鎮",
+      "en-US": "Guihe Town"
+    },
+    "sceneIdGroup": [
+      150,
+      15004,
+      15005,
+      15006,
+      15007,
+      15008,
+      15009
+    ],
+    "townReputationId": 1004,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 4,
+    "townDesc": {
+      "zh-Hans": "云芝山下的清雅古镇，药香与山雾常年萦绕。",
+      "zh-Hant": "雲芝山下的清雅古鎮，藥香與山霧常年縈繞。",
+      "en-US": "An elegant ancient town below Yunzhi Mountain, perpetually steeped in herbal fragrance and mountain mist."
+    }
+  },
+  {
+    "id": 120,
+    "townName": {
+      "zh-Hans": "砚州",
+      "zh-Hant": "硯州",
+      "en-US": "Yan Prefecture"
+    },
+    "sceneIdGroup": [
+      120,
+      12003,
+      12006,
+      12007,
+      12008,
+      12010,
+      12011,
+      12012,
+      12024,
+      12030,
+      12031,
+      12035,
+      12036,
+      12037,
+      12038,
+      12040,
+      12042,
+      12043,
+      12044,
+      12050,
+      12051,
+      12052,
+      12053,
+      12055,
+      12056,
+      12057,
+      12058,
+      12060,
+      12066,
+      12070,
+      12071,
+      12072,
+      12073,
+      12090,
+      12098
+    ],
+    "townReputationId": 1006,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 6,
+    "townDesc": {
+      "zh-Hans": "砚州主城",
+      "zh-Hant": "硯州主城",
+      "en-US": "Yan Prefecture Main City"
+    }
+  },
+  {
+    "id": 130,
+    "townName": {
+      "zh-Hans": "天雍",
+      "zh-Hant": "天雍",
+      "en-US": "Tianyong"
+    },
+    "sceneIdGroup": [
+      130,
+      13006,
+      13008,
+      13011,
+      13030,
+      13031,
+      13035,
+      13040,
+      13042,
+      13043,
+      13044,
+      13052,
+      13053,
+      13054,
+      13057,
+      13058,
+      13059,
+      13090,
+      13098
+    ],
+    "townReputationId": 1007,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 7,
+    "townDesc": {
+      "zh-Hans": "天雍主城",
+      "zh-Hant": "天雍主城",
+      "en-US": "Tianyong Main City"
+    }
+  },
+  {
+    "id": 255,
+    "townName": {
+      "zh-Hans": "冥泉",
+      "zh-Hant": "冥泉",
+      "en-US": "Mingquan"
+    },
+    "sceneIdGroup": [
+      255,
+      25501,
+      25503,
+      25504,
+      25505,
+      25506,
+      25507,
+      25508,
+      25509,
+      25510,
+      25511,
+      25512,
+      25513,
+      25514,
+      25515,
+      25516,
+      25517,
+      25520,
+      25522,
+      25523,
+      25524,
+      25525,
+      25526,
+      25527,
+      25528,
+      25529,
+      25530,
+      25531,
+      25532,
+      25533,
+      25534,
+      25540,
+      25542,
+      25543,
+      25544,
+      25550,
+      25551,
+      25552,
+      25553,
+      25554,
+      25555,
+      25556,
+      25557,
+      25558,
+      25559,
+      25561,
+      25562,
+      25563,
+      25564,
+      25565,
+      25570,
+      25571,
+      25580,
+      25581,
+      25590,
+      25591,
+      25598
+    ],
+    "townReputationId": 1008,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 8,
+    "townDesc": {
+      "zh-Hans": "冥泉主城",
+      "zh-Hant": "冥泉主城",
+      "en-US": "Mingquan Main City"
+    }
+  },
+  {
+    "id": 203,
+    "townName": {
+      "zh-Hans": "青麦村",
+      "zh-Hant": "青麥村",
+      "en-US": "Greenwheat Village"
+    },
+    "sceneIdGroup": [
+      203,
+      20301,
+      20320,
+      20330,
+      20340,
+      20350,
+      20360,
+      20370
+    ],
+    "townReputationId": 1009,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 9,
+    "townDesc": {
+      "zh-Hans": "青麦村是当地居民与往来修士共同生活的聚落。",
+      "zh-Hant": "青麥村是當地居民與往來修士共同生活的聚落。",
+      "en-US": "Greenwheat Village is a settlement where local residents and passing cultivators live together."
+    }
+  },
+  {
+    "id": 160,
+    "townName": {
+      "zh-Hans": "青岚洲",
+      "zh-Hant": "青嵐洲",
+      "en-US": "Qinglan Isle"
+    },
+    "sceneIdGroup": [
+      160,
+      16004,
+      16005,
+      16006,
+      16007,
+      16008,
+      16009,
+      16010
+    ],
+    "townReputationId": 1010,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 10,
+    "townDesc": {
+      "zh-Hans": "青岚洲是当地居民与往来修士共同生活的聚落。",
+      "zh-Hant": "青嵐洲是當地居民與往來修士共同生活的聚落。",
+      "en-US": "Qinglan Isle is a settlement where local residents and traveling cultivators live side by side."
+    }
+  },
+  {
+    "id": 170,
+    "townName": {
+      "zh-Hans": "雨塘村",
+      "zh-Hant": "雨塘村",
+      "en-US": "Yutang Village"
+    },
+    "sceneIdGroup": [
+      170,
+      17004,
+      17005,
+      17006,
+      17007,
+      17008
+    ],
+    "townReputationId": 1011,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 11,
+    "townDesc": {
+      "zh-Hans": "雨塘村是当地居民与往来修士共同生活的聚落。",
+      "zh-Hant": "雨塘村是當地居民與往來修士共同生活的聚落。",
+      "en-US": "Yutang Village is a settlement where local residents and passing cultivators live together."
+    }
+  },
+  {
+    "id": 202,
+    "townName": {
+      "zh-Hans": "烈砂关",
+      "zh-Hant": "烈砂關",
+      "en-US": "Liesha Pass"
+    },
+    "sceneIdGroup": [
+      202,
+      20201,
+      20210,
+      20220,
+      20230,
+      20240,
+      20260,
+      20270,
+      20280
+    ],
+    "townReputationId": 1012,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 12,
+    "townDesc": {
+      "zh-Hans": "烈砂关是当地居民与往来修士共同生活的聚落。",
+      "zh-Hant": "烈砂關是當地居民與往來修士共同生活的聚落。",
+      "en-US": "Liesha Pass is a settlement where local residents and traveling cultivators live side by side."
+    }
+  },
+  {
+    "id": 180,
+    "townName": {
+      "zh-Hans": "杏花集",
+      "zh-Hant": "杏花集",
+      "en-US": "Xinghua Bazaar"
+    },
+    "sceneIdGroup": [
+      180,
+      18001,
+      18010,
+      18020,
+      18030
+    ],
+    "townReputationId": 1013,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 13,
+    "townDesc": {
+      "zh-Hans": "杏花集是当地居民与往来修士共同生活的聚落。",
+      "zh-Hant": "杏花集是當地居民與往來修士共同生活的聚落。",
+      "en-US": "Xinghua Market is a settlement shared by local residents and passing Cultivators."
+    }
+  },
+  {
+    "id": 226,
+    "townName": {
+      "zh-Hans": "尽欢坞",
+      "zh-Hant": "盡歡塢",
+      "en-US": "Jinhuan Hollow"
+    },
+    "sceneIdGroup": [
+      226,
+      22601,
+      22640,
+      22650,
+      22660,
+      22670
+    ],
+    "townReputationId": 1014,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 14,
+    "townDesc": {
+      "zh-Hans": "尽欢坞是当地居民与往来修士共同生活的聚落。",
+      "zh-Hant": "盡歡塢是當地居民與往來修士共同生活的聚落。",
+      "en-US": "Jinhuan Hollow is a settlement where local residents and traveling cultivators live side by side."
+    }
+  },
+  {
+    "id": 241,
+    "townName": {
+      "zh-Hans": "古渡镇",
+      "zh-Hant": "古渡鎮",
+      "en-US": "Gudu Town"
+    },
+    "sceneIdGroup": [
+      241,
+      24101,
+      24140,
+      24150,
+      24160,
+      24170
+    ],
+    "townReputationId": 1015,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 15,
+    "townDesc": {
+      "zh-Hans": "古渡镇是当地居民与往来修士共同生活的聚落。",
+      "zh-Hant": "古渡鎮是當地居民與往來修士共同生活的聚落。",
+      "en-US": "Gudu Town is a settlement where local residents and traveling cultivators live side by side."
+    }
+  },
+  {
+    "id": 256,
+    "townName": {
+      "zh-Hans": "朽牙镇",
+      "zh-Hant": "朽牙鎮",
+      "en-US": "Xiuya Town"
+    },
+    "sceneIdGroup": [
+      256,
+      25601,
+      25640,
+      25650,
+      25660,
+      25670
+    ],
+    "townReputationId": 1016,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 16,
+    "townDesc": {
+      "zh-Hans": "朽牙镇是当地居民与往来修士共同生活的聚落。",
+      "zh-Hant": "朽牙鎮是當地居民與往來修士共同生活的聚落。",
+      "en-US": "Xiuya Town is a settlement shared by local residents and passing cultivators."
+    }
+  },
+  {
+    "id": 257,
+    "townName": {
+      "zh-Hans": "森罗鬼市",
+      "zh-Hant": "森羅鬼市",
+      "en-US": "Senluo Ghost Market"
+    },
+    "sceneIdGroup": [
+      257,
+      25701,
+      25710,
+      25740,
+      25750,
+      25760,
+      25770
+    ],
+    "townReputationId": 1017,
+    "goodValue": 0,
+    "evilValue": 0,
+    "displayOrder": 17,
+    "townDesc": {
+      "zh-Hans": "森罗鬼市是当地居民与往来修士共同生活的聚落。",
+      "zh-Hant": "森羅鬼市是當地居民與往來修士共同生活的聚落。",
+      "en-US": "Senluo Ghost Market is a settlement where local residents and traveling cultivators live together."
+    }
+  }
+]

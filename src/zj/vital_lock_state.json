@@ -1,0 +1,25 @@
+{
+  "basic.infinite_health": {
+    "enabled": false,
+    "status": "disabled",
+    "restores": 0
+  },
+  "basic.infinite_mana": {
+    "enabled": true,
+    "status": "watching",
+    "restores": 1,
+    "pid": 54424,
+    "last_result": {
+      "before": 299.0,
+      "after": 302.0,
+      "effective_max": 302.0,
+      "restored": true,
+      "verified": true
+    }
+  },
+  "basic.infinite_stamina": {
+    "enabled": false,
+    "status": "disabled",
+    "restores": 0
+  }
+}

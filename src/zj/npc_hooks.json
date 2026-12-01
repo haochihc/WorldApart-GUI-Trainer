@@ -1,0 +1,43 @@
+{
+  "metadata_sha256": "2e7c50fdfdb956df3c7afcf8b23c20a96df1a56e7172c3ac0eb2fbc29870f110",
+  "gameassembly_sha256": "bdc163741559f1868024f0b96c5a081e84bdf8267f8d43d04cc875901210e7d6",
+  "gift": {
+    "rva": 20465408,
+    "prefix": "40535556574883ec3883b90802000000",
+    "boundaries": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      9
+    ],
+    "entry_note": "Build 26559738 AddIntimacy(addValue, commissionAffinityActionType, additionalGainPercent). Prologue has no RIP-relative instruction.",
+    "signature": "addValue=edx, action=r8d (GIFT=1), additionalGainPercent=r9",
+    "revalidated_in_build": "26559738"
+  },
+  "attribute": {
+    "rva": 21811632,
+    "prefix": "48895c24084889742410574883ec40",
+    "boundaries": [
+      0,
+      5,
+      10,
+      11
+    ],
+    "entry_note": "Build 26559738 GetTotalAttr full implementation (no longer a thunk). Prologue has no RIP-relative instruction.",
+    "layout_verified": {
+      "CombatModel.entity": 16,
+      "NpcModel.eid": 16,
+      "NpcModel.GameWorld": "runtime-resolved (528)"
+    },
+    "revalidated_in_build": "26559738"
+  },
+  "native_patches_revalidated": true,
+  "build_compatibility": "gift_and_attribute_entry_prefixes_and_class_layout_verified_in_26559738",
+  "audit": {
+    "gift": "Re-derived: rva 0x1384700, 16-byte prologue, GIFT guard r8d==1 and positive addValue retained; new 3rd parameter r9 is passed through untouched.",
+    "attribute": "Re-derived: rva 0x14cd1b0, 15-byte prologue; entity/eid/world offsets re-checked by runtime reflection, stub unchanged.",
+    "action": "native stub must be reverse engineered again before this patch can be installed"
+  }
+}

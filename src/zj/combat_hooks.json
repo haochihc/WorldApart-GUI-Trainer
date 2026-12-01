@@ -1,0 +1,54 @@
+{
+  "metadata_sha256": "2e7c50fdfdb956df3c7afcf8b23c20a96df1a56e7172c3ac0eb2fbc29870f110",
+  "gameassembly_sha256": "bdc163741559f1868024f0b96c5a081e84bdf8267f8d43d04cc875901210e7d6",
+  "team_field_offset": 144,
+  "player_team": 1,
+  "incoming_damage_stat": 1001,
+  "routes": [
+    {
+      "kind": "damage",
+      "rva": 24071952,
+      "prefix": "40555356574156488d6c24e94881ecb0000000",
+      "boundaries": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7,
+        12
+      ],
+      "class": "Game.Logic.Combat.GameplayEffectContext",
+      "method": "AddOutputModifier",
+      "argc": 6
+    },
+    {
+      "kind": "debuff",
+      "rva": 23864304,
+      "prefix": "4c89442418488954241048894c2408",
+      "boundaries": [
+        0,
+        5,
+        10
+      ],
+      "class": "Game.Logic.Combat.AbilityActor",
+      "method": "TryGetIncomingDebuffImmunity",
+      "argc": 2
+    }
+  ],
+  "native_patches_revalidated": true,
+  "build_compatibility": "entry_prefixes_and_class_layout_verified_in_26559738",
+  "audit": {
+    "evidence": "live_native_audit.json + live_layout_audit.json (read-only)",
+    "entry_prefix_identical": true,
+    "team_field": "Game.Logic.Combat.AbilityActor.TeamId at 0x90 (144)",
+    "context_fields_unchanged": {
+      "0x10": "Instigator",
+      "0x18": "Target"
+    },
+    "pending_gameplay_verification": [
+      "incoming_damage_stat id 1001",
+      "actual invincible / one-hit-kill outcome in a real battle on this build"
+    ]
+  }
+}

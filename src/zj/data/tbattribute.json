@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "zh-Hans": "生命",
+      "zh-Hant": "生命",
+      "en-US": "Health"
+    },
+    "desc": {
+      "zh-Hans": "角色当前的生命与生命上限。受到伤害会减少生命，生命耗尽时将无法继续战斗。",
+      "zh-Hant": "角色目前的生命與生命上限。受到傷害會減少生命，生命耗盡時將無法繼續戰鬥。",
+      "en-US": "The character's current Health and maximum Health. Taking Damage reduces Health. When Health is depleted, the character can no longer fight."
+    },
+    "format": 1,
+    "tmpSprite": "icon_life"
+  },
+  {
+    "id": 2,
+    "name": {
+      "zh-Hans": "攻击",
+      "zh-Hant": "攻擊",
+      "en-US": "Attack"
+    },
+    "desc": {
+      "zh-Hans": "角色的攻击属性，影响使用攻击系数计算的技能伤害。",
+      "zh-Hant": "角色的攻擊屬性，會影響使用攻擊係數計算的技能傷害。",
+      "en-US": "The character's Attack stat, which affects the Damage of skills calculated using Attack scaling."
+    },
+    "format": 1,
+    "tmpSprite": "icon_attcak"
+  },
+  {
+    "id": 3,
+    "name": {
+      "zh-Hans": "防御",
+      "zh-Hant": "防禦",
+      "en-US": "Defense"
+    },
+    "desc": {
+      "zh-Hans": "角色的防御属性，参与受到攻击时的伤害计算。",
+      "zh-Hant": "角色的防禦屬性，會參與受到攻擊時的傷害計算。",
+      "en-US": "角色的防御属性，参与受到攻击时的伤害计算。"
+    },
+    "format": 1,
+    "tmpSprite": "icon_defense"
+  },
+  {
+    "id": 4,
+    "name": {
+      "zh-Hans": "生命上限",
+      "zh-Hant": "生命上限",
+      "en-US": "Max Health"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "icon_life"
+  },
+  {
+    "id": 11,
+    "name": {
+      "zh-Hans": "生命百分比",
+      "zh-Hant": "生命百分比",
+      "en-US": "Health Percentage"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "icon_life"
+  },
+  {
+    "id": 12,
+    "name": {
+      "zh-Hans": "攻击百分比",
+      "zh-Hant": "攻擊百分比",
+      "en-US": "Attack Percentage"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "icon_attcak"
+  },
+  {
+    "id": 13,
+    "name": {
+      "zh-Hans": "防御百分比",
+      "zh-Hant": "防禦百分比",
+      "en-US": "Defense Percentage"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "icon_defense"
+  },
+  {
+    "id": 21,
+    "name": {
+      "zh-Hans": "速度",
+      "zh-Hant": "速度",
+      "en-US": "Speed"
+    },
+    "desc": {
+      "zh-Hans": "角色的战斗速度，参与战斗中的行动顺序计算。",
+      "zh-Hant": "角色的戰鬥速度，用於計算戰鬥中的行動順序。",
+      "en-US": "The character's combat Speed, used to calculate turn order in battle."
+    },
+    "format": 1,
+    "tmpSprite": "attr_008"
+  },
+  {
+    "id": 22,
+    "name": {
+      "zh-Hans": "灵力上限",
+      "zh-Hant": "靈力上限",
+      "en-US": "Max Spirit Energy"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "icon_mana"
+  },
+  {
+    "id": 23,
+    "name": {
+      "zh-Hans": "韧性值",
+      "zh-Hant": "韌性值",
+      "en-US": "Tenacity"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_012"
+  },
+  {
+    "id": 24,
+    "name": {
+      "zh-Hans": "韧性上限",
+      "zh-Hant": "韌性上限",
+      "en-US": "Tenacity Cap"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_042"
+  },
+  {
+    "id": 25,
+    "name": {
+      "zh-Hans": "灵力",
+      "zh-Hant": "靈力",
+      "en-US": "Spirit Energy"
+    },
+    "desc": {
+      "zh-Hans": "角色当前的灵力与灵力上限。施展需要灵力的技能时会消耗灵力。",
+      "zh-Hant": "角色目前的靈力與靈力上限。施展需要靈力的技能時會消耗靈力。",
+      "en-US": "The character's current Spirit Energy and maximum Spirit Energy. Using skills that require Spirit Energy consumes Spirit Energy."
+    },
+    "format": 1,
+    "tmpSprite": "icon_mana"
+  },
+  {
+    "id": 26,
+    "name": {
+      "zh-Hans": "共鸣值",
+      "zh-Hant": "共鳴值",
+      "en-US": "Resonance"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_013"
+  },
+  {
+    "id": 27,
+    "name": {
+      "zh-Hans": "共鸣值上限",
+      "zh-Hant": "共鳴值上限",
+      "en-US": "Resonance Cap"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_014"
+  },
+  {
+    "id": 28,
+    "name": {
+      "zh-Hans": "护盾",
+      "zh-Hant": "護盾",
+      "en-US": "Shield"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_015"
+  },
+  {
+    "id": 101,
+    "name": {
+      "zh-Hans": "伤害加成",
+      "zh-Hant": "傷害加成",
+      "en-US": "Damage Bonus"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "attr_016"
+  },
+  {
+    "id": 102,
+    "name": {
+      "zh-Hans": "伤害减免",
+      "zh-Hant": "傷害減免",
+      "en-US": "Damage Reduction"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "attr_017"
+  },
+  {
+    "id": 103,
+    "name": {
+      "zh-Hans": "生命偷取效率",
+      "zh-Hant": "生命偷取效率",
+      "en-US": "Lifesteal Efficiency"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "attr_018"
+  },
+  {
+    "id": 104,
+    "name": {
+      "zh-Hans": "治疗效率",
+      "zh-Hant": "治療效率",
+      "en-US": "Healing Efficiency"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "attr_019"
+  },
+  {
+    "id": 111,
+    "name": {
+      "zh-Hans": "暴击率",
+      "zh-Hant": "暴擊率",
+      "en-US": "Critical Hit Chance"
+    },
+    "desc": {
+      "zh-Hans": "角色触发暴击的概率属性。实际暴击概率还会受到目标抗暴等因素影响。",
+      "zh-Hant": "角色觸發暴擊的機率屬性。實際暴擊機率還會受到目標抗暴等因素影響。",
+      "en-US": "The character's Critical Hit Chance stat. Actual Critical Hit Chance is also affected by factors such as the target's Critical Resistance."
+    },
+    "format": 2,
+    "tmpSprite": "attr_020"
+  },
+  {
+    "id": 112,
+    "name": {
+      "zh-Hans": "暴击伤害",
+      "zh-Hant": "暴擊傷害",
+      "en-US": "Critical Hit Damage"
+    },
+    "desc": {
+      "zh-Hans": "角色触发暴击时的伤害倍率属性。实际暴击伤害还会受到目标暴伤减免等因素影响。",
+      "zh-Hant": "角色觸發暴擊時的傷害倍率屬性。實際暴擊傷害還會受到目標暴擊傷害減免等因素影響。",
+      "en-US": "The character's Damage multiplier stat when triggering a Critical Hit. Actual Critical Hit Damage is also affected by factors such as the target's Critical Hit Damage Reduction."
+    },
+    "format": 2,
+    "tmpSprite": "attr_021"
+  },
+  {
+    "id": 113,
+    "name": {
+      "zh-Hans": "抗暴",
+      "zh-Hant": "抗暴",
+      "en-US": "Critical Resistance"
+    },
+    "desc": {
+      "zh-Hans": "角色的抗暴属性，用于降低受到攻击时被暴击的概率。",
+      "zh-Hant": "角色的抗暴屬性，用於降低受到攻擊時被暴擊的機率。",
+      "en-US": "角色的抗暴属性，用于降低受到攻击时被暴击的概率。"
+    },
+    "format": 2,
+    "tmpSprite": "attr_022"
+  },
+  {
+    "id": 114,
+    "name": {
+      "zh-Hans": "暴伤减免",
+      "zh-Hant": "暴傷減免",
+      "en-US": "Critical Damage Reduction"
+    },
+    "desc": {
+      "zh-Hans": "角色的暴伤减免属性，用于减轻受到暴击时的伤害。",
+      "zh-Hant": "角色的暴擊傷害減免屬性，用於減輕受到暴擊時的傷害。",
+      "en-US": "The character's Critical Hit Damage Reduction stat, which reduces Damage taken from Critical Hits."
+    },
+    "format": 2,
+    "tmpSprite": "attr_023"
+  },
+  {
+    "id": 115,
+    "name": {
+      "zh-Hans": "命中",
+      "zh-Hant": "命中",
+      "en-US": "Hit Rate"
+    },
+    "desc": {
+      "zh-Hans": "角色的命中属性，参与攻击是否命中的判定。实际命中概率还会受到目标闪避等因素影响。",
+      "zh-Hant": "角色的命中屬性，會參與攻擊是否命中的判定。實際命中機率還會受到目標閃避等因素影響。",
+      "en-US": "The character's Hit stat, used to determine whether an Attack hits. The actual hit chance is also affected by factors such as the target's Dodge."
+    },
+    "format": 2,
+    "tmpSprite": "attr_024"
+  },
+  {
+    "id": 116,
+    "name": {
+      "zh-Hans": "闪避",
+      "zh-Hant": "閃避",
+      "en-US": "Dodge"
+    },
+    "desc": {
+      "zh-Hans": "角色的闪避属性，参与受到攻击时是否闪避的判定。实际闪避概率还会受到攻击方命中等因素影响。",
+      "zh-Hant": "角色的閃避屬性，會參與受到攻擊時是否閃避的判定。實際閃避機率還會受到攻擊方命中等因素影響。",
+      "en-US": "The character's Dodge stat, used to determine whether an incoming Attack is dodged. The actual Dodge chance is also affected by factors such as the attacker's Hit."
+    },
+    "format": 2,
+    "tmpSprite": "attr_025"
+  },
+  {
+    "id": 117,
+    "name": {
+      "zh-Hans": "无视防御",
+      "zh-Hant": "無視防禦",
+      "en-US": "Ignore Defense"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "attr_026"
+  },
+  {
+    "id": 118,
+    "name": {
+      "zh-Hans": "无视防御抵抗",
+      "zh-Hant": "無視防禦抵抗",
+      "en-US": "Ignore Defense Resistance"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "attr_027"
+  },
+  {
+    "id": 200,
+    "name": {
+      "zh-Hans": "精力",
+      "zh-Hant": "精力",
+      "en-US": "Energy"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_028"
+  },
+  {
+    "id": 201,
+    "name": {
+      "zh-Hans": "精力上限",
+      "zh-Hant": "精力上限",
+      "en-US": "Max Energy"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_029"
+  },
+  {
+    "id": 5,
+    "name": {
+      "zh-Hans": "幸运",
+      "zh-Hant": "幸運",
+      "en-US": "Lucky"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_030"
+  },
+  {
+    "id": 6,
+    "name": {
+      "zh-Hans": "魅力",
+      "zh-Hant": "魅力",
+      "en-US": "Charm"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_031"
+  },
+  {
+    "id": 7,
+    "name": {
+      "zh-Hans": "移速",
+      "zh-Hant": "移速",
+      "en-US": "Movement Speed"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_032"
+  },
+  {
+    "id": 8,
+    "name": {
+      "zh-Hans": "寿元",
+      "zh-Hant": "壽元",
+      "en-US": "Lifespan"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 1,
+    "tmpSprite": "attr_033"
+  },
+  {
+    "id": 108,
+    "name": {
+      "zh-Hans": "破韧效率",
+      "zh-Hant": "破韌效率",
+      "en-US": "Toughness Break Efficiency"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "attr_034"
+  },
+  {
+    "id": 119,
+    "name": {
+      "zh-Hans": "追击概率",
+      "zh-Hant": "追擊機率",
+      "en-US": "Follow-Up Attack Chance"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "attr_035"
+  },
+  {
+    "id": 120,
+    "name": {
+      "zh-Hans": "反击概率",
+      "zh-Hant": "反擊機率",
+      "en-US": "Counterattack Chance"
+    },
+    "desc": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "format": 2,
+    "tmpSprite": "attr_036"
+  },
+  {
+    "id": 51,
+    "name": {
+      "zh-Hans": "金属性增伤",
+      "zh-Hant": "金屬性增傷",
+      "en-US": "Metal Damage Bonus"
+    },
+    "desc": {
+      "zh-Hans": "金灵根赋予的金系伤害加成",
+      "zh-Hant": "金靈根賦予的金系傷害加成",
+      "en-US": "Metal damage bonus granted by the Metal Spirit Root"
+    },
+    "format": 0,
+    "tmpSprite": "attr_037"
+  },
+  {
+    "id": 52,
+    "name": {
+      "zh-Hans": "木属性增伤",
+      "zh-Hant": "木屬性增傷",
+      "en-US": "Wood Damage Bonus"
+    },
+    "desc": {
+      "zh-Hans": "木灵根赋予的木系伤害加成",
+      "zh-Hant": "木靈根賦予的木系傷害加成",
+      "en-US": "Wood-element damage bonus granted by the Wood Spirit Root"
+    },
+    "format": 0,
+    "tmpSprite": "attr_038"
+  },
+  {
+    "id": 53,
+    "name": {
+      "zh-Hans": "水属性增伤",
+      "zh-Hant": "水屬性增傷",
+      "en-US": "Water Damage Bonus"
+    },
+    "desc": {
+      "zh-Hans": "水灵根赋予的水系伤害加成",
+      "zh-Hant": "水靈根賦予的水系傷害加成",
+      "en-US": "Water damage bonus granted by Water Spirit Root"
+    },
+    "format": 0,
+    "tmpSprite": "attr_039"
+  },
+  {
+    "id": 54,
+    "name": {
+      "zh-Hans": "火属性增伤",
+      "zh-Hant": "火屬性增傷",
+      "en-US": "Fire Damage Bonus"
+    },
+    "desc": {
+      "zh-Hans": "火灵根赋予的火系伤害加成",
+      "zh-Hant": "火靈根賦予的火系傷害加成",
+      "en-US": "Fire damage bonus granted by Fire Spirit Root"
+    },
+    "format": 0,
+    "tmpSprite": "attr_040"
+  },
+  {
+    "id": 55,
+    "name": {
+      "zh-Hans": "土属性增伤",
+      "zh-Hant": "土屬性增傷",
+      "en-US": "Earth Damage Bonus"
+    },
+    "desc": {
+      "zh-Hans": "土灵根赋予的土系伤害加成",
+      "zh-Hant": "土靈根賦予的土系傷害加成",
+      "en-US": "Earth Damage bonus granted by the Earth Spirit Root"
+    },
+    "format": 0,
+    "tmpSprite": "attr_041"
+  },
+  {
+    "id": 999,
+    "name": {
+      "zh-Hans": "突破寿元获取基数",
+      "zh-Hant": "突破壽元獲取基數",
+      "en-US": "Breakthrough Lifespan Gain Base"
+    },
+    "desc": {
+      "zh-Hans": "修炼层寿元加成基础值，作为突破寿元获取基数；由难度档位 lifespan_break_gain（千分比）放大，不参与常规属性结算",
+      "zh-Hant": "修煉層壽元加成基礎值，作為突破壽元獲取基數；由難度檔位 lifespan_break_gain（千分比）放大，不參與常規屬性結算",
+      "en-US": "Base value of the cultivation-tier lifespan bonus, used as the breakthrough lifespan gain base; scaled by the difficulty tier's lifespan_break_gain (in per-mille), and not included in regular stat calculations."
+    },
+    "format": 1,
+    "tmpSprite": ""
+  }
+]

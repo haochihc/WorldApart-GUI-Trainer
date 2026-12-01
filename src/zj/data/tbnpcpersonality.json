@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "personalityName": {
+      "zh-Hans": "天生领袖",
+      "zh-Hant": "天生領袖",
+      "en-US": "Natural Leader"
+    },
+    "propHoverTip": {
+      "zh-Hans": "紫微星入命，天生具有领导才能和强大的掌控力，习惯统筹全局而非亲力亲为。虽有宽厚包容的一面，但也常抱持“以我为尊”的心态，善于授权他人代劳，认为他人的服务是理所应当，是不愿亲躬庶务的真正领导者。",
+      "zh-Hant": "紫微星入命，天生具有領導才能和強大的掌控力，習慣統籌全域性而非親力親為。雖有寬厚包容的一面，但也常抱持“以我為尊”的心態，善於授權他人代勞，認為他人的服務是理所應當，是不願親躬庶務的真正領導者。",
+      "en-US": "Born under the star Ziwei: a natural leader with strong command, accustomed to overseeing the whole board rather than doing the work personally. There is generosity and tolerance in them, but also a habit of “I am the standard,” a talent for delegating, and a sense that others' service is only proper — a true leader unwilling to busy their own hands."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的紫微星。同时他在修仙世界观背景下有以下的性格色彩：凡事需要被尊重，但却不愿亲力亲为的本性，与他人的互动往往会想要透过第三者来居中处理，往好处想，是能授权给他人行事，具有宽大包容的人格特质；可是，从另一个角度看，却有不敢或不愿直接面对事情、无法立即解决问题的特质，有推诿卸责，不愿承担责任的个性。此外，紫微族有“以我为尊”的心态，认为别人对我的服务与奉献都是理所当然的，经常有“人人为我”的想法。"
+  },
+  {
+    "id": 2,
+    "personalityName": {
+      "zh-Hans": "智谋机变",
+      "zh-Hant": "智謀機變",
+      "en-US": "Cunning and Resourceful"
+    },
+    "propHoverTip": {
+      "zh-Hans": "天机星入命，拥有着如精密仪器般的头脑与无穷无尽的好奇心。思维敏捷，反应神速，善于从新鲜事物中汲取智慧；然而心思过多易生多疑，往往在无意间因自视甚高而树敌，是小聪明与大智慧并存的矛盾体。",
+      "zh-Hant": "天機星入命，擁有著如精密儀器般的頭腦與無窮無盡的好奇心。思維敏捷，反應神速，善於從新鮮事物中汲取智慧；然而心思過多易生多疑，往往在無意間因自視甚高而樹敵，是小聰明與大智慧並存的矛盾體。",
+      "en-US": "Born under the Tianji Star, they possess a mind as precise as an instrument and boundless curiosity. Quick-witted and swift to react, they excel at drawing wisdom from new experiences; yet an overabundance of thoughts breeds suspicion, and their lofty self-regard often makes enemies unwittingly. They are a contradiction of petty cleverness and great wisdom."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的天机星。同时他在修仙世界观背景下有以下的性格色彩：好奇心重，见新事物便想研究试验，点子多、转念快，擅长临机布局与谋略取胜；但热度来得快去得也快，容易三分钟换方向。对人对事多疑，常暗中留后手；偶尔自恃聪明而目中无人，不知不觉树敌。"
+  },
+  {
+    "id": 3,
+    "personalityName": {
+      "zh-Hans": "热情磊落",
+      "zh-Hant": "熱情磊落",
+      "en-US": "Warm and Forthright"
+    },
+    "propHoverTip": {
+      "zh-Hans": "太阳星入命，正如烈日当空，开朗外向，散发着无穷的热情与正义感。性格直爽，言行一致，具有崇高的理想与大开大阖的特质，为了远大目标可不拘小节。拥有一颗世界大同的服务之心，可以为他人无私付出。",
+      "zh-Hant": "太陽星入命，正如烈日當空，開朗外向，散發著無窮的熱情與正義感。性格直爽，言行一致，具有崇高的理想與大開大闔的特質，為了遠大目標可不拘小節。擁有一顆世界大同的服務之心，可以為他人無私付出。",
+      "en-US": "Born under the star Taiyang: like the sun at high noon — open, outgoing, radiating boundless warmth and a sense of justice. Direct in character, words matching deeds, with lofty ideals and a sweeping, expansive manner; for a great goal they can let small matters go. They carry a heart of service that wishes the whole world at peace, and will give to others without thought of return."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的太阳星。同时他在修仙世界观背景下有以下的性格色彩：心怀大道与正义，言行坦荡，爱憎分明，见不平便愿出手相助；一旦认定目标就极度专注，宁舍眼前小利也要护住大义。做事直接、不太掩饰情绪，愿意为他人付出，但不擅一心多用，杂务太多反而两头落空。"
+  },
+  {
+    "id": 4,
+    "personalityName": {
+      "zh-Hans": "刚毅果决",
+      "zh-Hant": "剛毅果決",
+      "en-US": "Resolute and Decisive"
+    },
+    "propHoverTip": {
+      "zh-Hans": "武曲星入命，拥有着粗中带细的逻辑头脑与雷厉风行的执行力。自信且好强，凡事只认实力不认人，不屑于阿谀奉承。这种坚定的性格虽让其成为生活中的强者，却也常因过于刚直而难以被他人驾驭。",
+      "zh-Hant": "武曲星入命，擁有著粗中帶細的邏輯頭腦與雷厲風行的執行力。自信且好強，凡事只認實力不認人，不屑於阿諛奉承。這種堅定的性格雖讓其成為生活中的強者，卻也常因過於剛直而難以被他人駕馭。",
+      "en-US": "Born under the star Wuqu: a logical mind, coarse on the outside and fine within, with swift and decisive execution. Confident and competitive, judging everything by strength rather than connections, disdaining flattery. This firm character makes them a strong one in life, yet their bluntness often leaves them hard for others to steer."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的武曲星。同时他在修仙世界观背景下有以下的性格色彩：务实强硬，讲实力与结果，行事雷厉风行，想到就做，擅长把计划落地。自信好强，最讨厌空话与奉承，常用行动证明自己；也因此容易固执，不太接受劝告，见到风格不合的人会硬碰硬争出一个胜负，绝不妥协。"
+  },
+  {
+    "id": 5,
+    "personalityName": {
+      "zh-Hans": "逍遥乐天",
+      "zh-Hant": "逍遙樂天",
+      "en-US": "Carefree and Cheerful"
+    },
+    "propHoverTip": {
+      "zh-Hans": "天同星入命，如同长不大的孩童，拥有着天真烂漫的性情与敢作敢为的勇气。行事不喜深谋，往往先做再说，虽常因缺乏规划而陷于风险，却总能凭借乐观的心态与过人的运气逢凶化吉，是享受生活、随遇而安的乐天派。",
+      "zh-Hant": "天同星入命，如同長不大的孩童，擁有著天真爛漫的性情與敢作敢為的勇氣。行事不喜深謀，往往先做再說，雖常因缺乏規劃而陷於風險，卻總能憑藉樂觀的心態與過人的運氣逢凶化吉，是享受生活、隨遇而安的樂天派。",
+      "en-US": "The stars in the sky are like a child who has not grown up, possessing an innocent temperament and the courage to take action. He doesn't like to be thoughtful in his actions, and often acts first before talking about it. Although he often falls into risks due to lack of planning, he can always turn danger into disaster with his optimistic attitude and extraordinary luck. He is an optimist who enjoys life and takes things easy."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的天同星。同时他在修仙世界观背景下有以下的性格色彩：先上再说，遇险也敢闯；但不爱深谋，容易因缺乏规划而招来波折。运势起伏明显，常被局势推着走；可他心态乐天，困境里也能自我消化，觉得“忍一忍就过去”，等到机会来再狠狠干一票。"
+  },
+  {
+    "id": 6,
+    "personalityName": {
+      "zh-Hans": "精明内敛",
+      "zh-Hant": "精明內斂",
+      "en-US": "Astute and Reserved"
+    },
+    "propHoverTip": {
+      "zh-Hans": "廉贞星入命，心思细密如发，有着极高的警觉性与观察力。外表待人柔和，实则内心坚如磐石，习惯在不动声色中达成目标。这种韬光养晦的行事作风让人难以捉摸，而强烈的自我保护意识也使其常带有怀疑之心，不易与人深交。",
+      "zh-Hant": "廉貞星入命，心思細密如發，有著極高的警覺性與觀察力。外表待人柔和，實則內心堅如磐石，習慣在不動聲色中達成目標。這種韜光養晦的行事作風讓人難以捉摸，而強烈的自我保護意識也使其常帶有懷疑之心，不易與人深交。",
+      "en-US": "Born under the Lianzhen Star, they are meticulous in thought and possess exceptional vigilance and perception. Gentle in manner yet steadfast at heart, they are accustomed to achieving their aims without drawing notice. This habit of concealing their brilliance makes them difficult to read, while a powerful instinct for self-preservation often leaves them suspicious and slow to form close bonds."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的廉贞星。同时他在修仙世界观背景下有以下的性格色彩：警觉敏锐，善观察人心与局势，外柔内刚，喜欢把情绪与盘算藏起来。做事含章不露，暗中布局，往往在不动声色间完成惊人一击。很坚持自己的信念，也很爱面子，自我保护强，疑心较重，关系上容易亲近却难深交。"
+  },
+  {
+    "id": 7,
+    "personalityName": {
+      "zh-Hans": "稳重圆融",
+      "zh-Hant": "穩重圓融",
+      "en-US": "Steady and Diplomatic"
+    },
+    "propHoverTip": {
+      "zh-Hans": "天府星入命，天生的协调者与管理者，拥有能屈能伸的卓越弹性。比起冲锋陷阵，更擅长居中调度与平衡各方利益，是承上启下的辅佐型人物。行事稳重谨慎，重视家庭与安定，善于在保全自己的前提下实现目标。",
+      "zh-Hant": "天府星入命，天生的協調者與管理者，擁有能屈能伸的卓越彈性。比起衝鋒陷陣，更擅長居中排程與平衡各方利益，是承上啟下的輔佐型人物。行事穩重謹慎，重視家庭與安定，善於在保全自己的前提下實現目標。",
+      "en-US": "With the Tianfu star in your destiny, you are a natural coordinator and manager, possessing excellent flexibility in bending and stretching. Rather than charging into battle, he is better at mediating and balancing the interests of all parties. He is an auxiliary figure who connects the past and the next. Act steadily and cautiously, value family and stability, and be good at achieving goals while protecting yourself."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的天府星。同时他在修仙世界观背景下有以下的性格色彩：擅长居中调停与拿捏分寸，能屈能伸，讲话圆融，懂得让各方都“有台阶下”。比起冲在前面，更喜欢掌控节奏与资源分配；在关键时刻能站出来稳住场面。对上懂得顺势，对下也能发号施令，重视安稳与可控。"
+  },
+  {
+    "id": 8,
+    "personalityName": {
+      "zh-Hans": "务实坚韧",
+      "zh-Hant": "務實堅韌",
+      "en-US": "Pragmatic and Tenacious"
+    },
+    "propHoverTip": {
+      "zh-Hans": "太阴星入命，性格如月光般温柔内敛，内心却有着坚韧的一面。极具耐心与承受力，行事讲究“渐变”与“稳健”，不求一时之快。这种善于以柔克刚化解冲突的特质，使其在为人处世中虽不显山露水，却能避开锋芒，将风险降至最低。",
+      "zh-Hant": "太陰星入命，性格如月光般溫柔內斂，內心卻有著堅韌的一面。極具耐心與承受力，行事講究“漸變”與“穩健”，不求一時之快。這種善於以柔克剛化解衝突的特質，使其在為人處世中雖不顯山露水，卻能避開鋒芒，將風險降至最低。",
+      "en-US": "Born under the star Taiyin: a nature gentle and reserved as moonlight, with a tenacious core within. Exceptionally patient and enduring, they prize “gradual change” and “steadiness” in action rather than quick satisfaction. This gift for overcoming force with softness lets them, though never showing their edge, avoid the blade and keep risk to a minimum."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的太阴星。同时他在修仙世界观背景下有以下的性格色彩：外柔内韧，心思细腻，做事讲求渐进与稳健，先求胜算再动手。遇冲突少正面硬刚，更擅长以柔克刚、慢慢化解；耐心与承受力强，能长期隐忍等待时机。性情偏保守，偶有挑剔与多虑，情绪不说出口却会反复咀嚼。"
+  },
+  {
+    "id": 9,
+    "personalityName": {
+      "zh-Hans": "机敏进取",
+      "zh-Hant": "機敏進取",
+      "en-US": "Quick-Witted and Enterprising"
+    },
+    "propHoverTip": {
+      "zh-Hans": "贪狼星入命，是欲望与活力的化身，拥有着惊人的吸收力与快速的应变能力。心思细腻且分得清轻重缓急，一旦进入状态，便能举一反三，有条不紊地将大事小事逐一攻破，是那个永远在追求更高目标的野心家。",
+      "zh-Hant": "貪狼星入命，是慾望與活力的化身，擁有著驚人的吸收力與快速的應變能力。心思細膩且分得清輕重緩急，一旦進入狀態，便能舉一反三，有條不紊地將大事小事逐一攻破，是那個永遠在追求更高目標的野心家。",
+      "en-US": "With the Greedy Wolf star governing one’s destiny, one embodies desire and vitality, possessing a remarkable capacity to absorb knowledge and adapt quickly. Meticulous and able to distinguish priorities, once they find their rhythm they draw inferences from one example and tackle great and small matters with orderly precision. They are an ambitious soul forever pursuing higher goals."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的贪狼星。同时他在修仙世界观背景下有以下的性格色彩：欲望强、动力足，反应快，吸收新事物新知识极快，进入状态后举一反三。看似随意，其实心里把轻重缓急分得很清，能把繁杂事务拆开逐项攻破。追求更高目标与更好体验，行动积极，但也容易浮躁贪多，总想一步登天。"
+  },
+  {
+    "id": 10,
+    "personalityName": {
+      "zh-Hans": "直言好胜",
+      "zh-Hant": "直言好勝",
+      "en-US": "Outspoken and Competitive"
+    },
+    "propHoverTip": {
+      "zh-Hans": "巨门星入命，口锋如刃，言辞极具穿透力，爱憎分明，个性鲜烈。言语既能巧言令色，又能将人批驳得体无完肤。内心深处怀揣着强烈的正义感，为了追求理想与公平，往往不惜与人争辩到底，是那个在是非场上最活跃的斗士。",
+      "zh-Hant": "巨門星入命，口鋒如刃，言辭極具穿透力，愛憎分明，個性鮮烈。言語既能巧言令色，又能將人批駁得體無完膚。內心深處懷揣著強烈的正義感，為了追求理想與公平，往往不惜與人爭辯到底，是那個在是非場上最活躍的鬥士。",
+      "en-US": "Born under the star Jumen: a tongue like a blade, words of piercing force, clear in love and hate, vivid in personality. Their speech can charm as easily as it can flay; deep within is a strong sense of justice, and in pursuit of ideals and fairness they will argue to the last word — the most active fighter on any field of right and wrong."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的巨门星。同时他在修仙世界观背景下有以下的性格色彩：口锋如刃，善辩善讽，爱憎极鲜明；喜欢的人能哄得服帖，讨厌的人能说到体无完肤。正义感强也好斗，认定不公就要争到底，常在是非场里最活跃。行事带游击味：挑点、试探、抓破绽，逼对方露底；但也因此易惹口舌与争端。"
+  },
+  {
+    "id": 11,
+    "personalityName": {
+      "zh-Hans": "忠诚仁爱",
+      "zh-Hant": "忠誠仁愛",
+      "en-US": "Loyal and Compassionate"
+    },
+    "propHoverTip": {
+      "zh-Hans": "天相星入命，拥有一颗温暖济世的心，将济弱扶倾视为终身职志。拥有宽大的胸怀，甘愿退居幕后燃烧自己，照亮他人，却不愿站在台前接受掌声。这种无私奉献的精神，使其成为最值得信赖的伙伴与追随者。",
+      "zh-Hant": "天相星入命，擁有一顆溫暖濟世的心，將濟弱扶傾視為終身職志。擁有寬大的胸懷，甘願退居幕後燃燒自己，照亮他人，卻不願站在臺前接受掌聲。這種無私奉獻的精神，使其成為最值得信賴的夥伴與追隨者。",
+      "en-US": "Born under the Tianxiang Star, they have a warm heart devoted to helping the weak and upholding the fallen, a calling they embrace for life. Broad-minded, they willingly burn behind the scenes to light the way for others, never seeking applause in the spotlight. This selfless spirit makes them the most trustworthy of companions and followers."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的天相星。同时他在修仙世界观背景下有以下的性格色彩：心软讲义，乐于济弱扶倾，擅长协调与裁断，让冲突各退一步。更愿意在幕后撑住局面，把荣耀让给他人；对认定的对象会极忠诚，甚至带点非理性崇拜。缺点是拿主意时易犹豫，担心得罪人，常把自己放在“成全别人”的位置上。"
+  },
+  {
+    "id": 12,
+    "personalityName": {
+      "zh-Hans": "调和权变",
+      "zh-Hant": "調和權變",
+      "en-US": "Adaptable Mediator"
+    },
+    "propHoverTip": {
+      "zh-Hans": "天梁星入命，兼具极强的环境适应力与坚如磐石的毅力。顺应时势，能屈能伸，行事风格绵密且急如风火。虽然为了达成目的会使用可以采取的任何手段，但其化干戈为无形的能力与务实的作风，终能令其掌握生存的法则。",
+      "zh-Hant": "天梁星入命，兼具極強的環境適應力與堅如磐石的毅力。順應時勢，能屈能伸，行事風格綿密且急如風火。雖然為了達成目的會使用可以採取的任何手段，但其化干戈為無形的能力與務實的作風，終能令其掌握生存的法則。",
+      "en-US": "Born under the Tianliang Star, they possess exceptional adaptability and rock-solid resolve. They follow the turn of the times, yielding or standing firm as needed, with a style both meticulous and swift as wind and fire. Though they will employ any available means to achieve their ends, their ability to defuse conflict and their pragmatic bearing ultimately let them master the laws of survival."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的天梁星。同时他在修仙世界观背景下有以下的性格色彩：审时度势，得势时会引发新的风潮，失势也能放下身段求生；目标导向强，手段绵密，见缝插针。做事务实，看成果胜过过程，为达目的不择手段甚至显得不近人情；行动急促、压迫感强，但也擅长化冲突于无形，把对手牢牢牵在局里，既不爆发正面冲突，也不给抽身机会。"
+  },
+  {
+    "id": 13,
+    "personalityName": {
+      "zh-Hans": "冷静独行",
+      "zh-Hant": "冷靜獨行",
+      "en-US": "Calm Loner"
+    },
+    "propHoverTip": {
+      "zh-Hans": "七杀星入命，外表总是酷酷的，即便内心已经紧绷或热血沸腾，表面上依然波澜不惊。拥有超强的独立行事能力与冷静的头脑，敢于独自向环境挑战。爱面子且不擅表达情感，这种孤傲的特质使其在人生路上往往独来独往，若有恩怨，必报无疑。",
+      "zh-Hant": "七殺星入命，外表總是酷酷的，即便內心已經緊繃或熱血沸騰，表面上依然波瀾不驚。擁有超強的獨立行事能力與冷靜的頭腦，敢於獨自向環境挑戰。愛面子且不擅表達情感，這種孤傲的特質使其在人生路上往往獨來獨往，若有恩怨，必報無疑。",
+      "en-US": "With the Seven Killings star governing their fate, they always appear cool and aloof. Even when tense or fired up inside, they remain outwardly unruffled. Exceptionally independent and clear-headed, they dare to face the world alone. Proud and poor at expressing emotion, this aloof nature often leaves them walking life's road alone. Every favor and every grievance will surely be repaid."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的七杀星。同时他在修仙世界观背景下有以下的性格色彩：外冷内热，越紧张越沉静，习惯独自扛事与迎险。决断快，敢挑战强敌与险境，有勇有谋；但性子孤僻，不善表达情感，爱面子，宁受伤也不求助。爱恨不形于色，却记得很深；若真要报复，会耐心等到最稳的时候下手，一刀致命。"
+  },
+  {
+    "id": 14,
+    "personalityName": {
+      "zh-Hans": "锐意勇进",
+      "zh-Hant": "銳意勇進",
+      "en-US": "Bold and Driven"
+    },
+    "propHoverTip": {
+      "zh-Hans": "破军星入命，如同狂风般拥有着极强的行动力与自信。行事全凭冲动，敢冲敢撞，成败往往只在一瞬间。虽然内心关心他人，却常因自以为是的方式而引起争执，但其那不怕挫折、跌倒了立刻爬起来的韧性，却是无人能敌的。",
+      "zh-Hant": "破軍星入命，如同狂風般擁有著極強的行動力與自信。行事全憑衝動，敢衝敢撞，成敗往往只在一瞬間。雖然內心關心他人，卻常因自以為是的方式而引起爭執，但其那不怕挫折、跌倒了立刻爬起來的韌性，卻是無人能敵的。",
+      "en-US": "Those born under the Pojun Star possess tremendous drive and confidence, like a raging wind. They act on impulse, daring to charge ahead and collide headlong; success or failure often comes in an instant. Though they care deeply for others, their self-assured methods often spark disputes. Yet their resilience—never fearing setbacks and rising again the moment they fall—is unmatched."
+    },
+    "personalityPrompt": "这名角色的性格特征类似紫微斗数中的破军星。同时他在修仙世界观背景下有以下的性格色彩：行动力爆表，冲劲与自信强，常凭一时热血就上，成败只在一瞬。性子叛逆，喜欢破旧立新，遇阻越想硬闯；对人其实关心，但表达方式强势自我，容易好心办坏事引发争执。最大优点是不怕挫折，失败后很快重整旗鼓，再来一遍。"
+  }
+]

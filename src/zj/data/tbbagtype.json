@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "typeName": {
+      "zh-Hans": "功法",
+      "zh-Hant": "功法",
+      "en-US": "Art"
+    }
+  },
+  {
+    "id": 2,
+    "typeName": {
+      "zh-Hans": "法宝",
+      "zh-Hant": "法寶",
+      "en-US": "Artifact"
+    }
+  },
+  {
+    "id": 3,
+    "typeName": {
+      "zh-Hans": "丹药",
+      "zh-Hant": "丹藥",
+      "en-US": "Pill"
+    }
+  },
+  {
+    "id": 4,
+    "typeName": {
+      "zh-Hans": "材料",
+      "zh-Hant": "材料",
+      "en-US": "Materials"
+    }
+  },
+  {
+    "id": 5,
+    "typeName": {
+      "zh-Hans": "道具",
+      "zh-Hant": "道具",
+      "en-US": "Item"
+    }
+  }
+]

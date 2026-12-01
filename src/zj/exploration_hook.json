@@ -1,0 +1,17 @@
+{
+  "metadata_sha256": "2e7c50fdfdb956df3c7afcf8b23c20a96df1a56e7172c3ac0eb2fbc29870f110",
+  "gameassembly_sha256": "bdc163741559f1868024f0b96c5a081e84bdf8267f8d43d04cc875901210e7d6",
+  "method": "IncreaseInteractAttributeValueCore",
+  "native_patches_revalidated": true,
+  "build_compatibility": "build 26559738 uses public attribute API instead of an inline native patch",
+  "strategy": "public_api_polling",
+  "native_patch_installed": false,
+  "note": "Build 26559738 rewrote this method (new stack frame, register allocation and clamp flow). Patching inside it is unsafe; the feature now watches GetInteractAttributeValue and fills to GetInteractAttributeMaxValue after a positive gain.",
+  "verified_api": {
+    "GetInteractAttributeValue": "(attrId)->i4",
+    "GetInteractAttributeMaxValue": "(attrId)->i4",
+    "SetInteractAttributeValue": "(attrId,i4)->void",
+    "IncreaseInteractAttributeValue": "(attrId,i4)->i4"
+  },
+  "poll_seconds": 0.35
+}

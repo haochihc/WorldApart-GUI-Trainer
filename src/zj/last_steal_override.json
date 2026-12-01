@@ -1,0 +1,14 @@
+{
+  "feature": "basic.steal_success",
+  "enabled": false,
+  "before": {
+    "has_override": true,
+    "rate": 1.0
+  },
+  "after": {
+    "has_override": false,
+    "rate": null
+  },
+  "verified": true,
+  "scope": "success rate override; theft eligibility and actual attempt still require gameplay verification"
+}

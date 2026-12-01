@@ -1,0 +1,942 @@
+[
+  {
+    "id": 1,
+    "realm_name": {
+      "zh-Hans": "炼气期",
+      "zh-Hant": "煉氣期",
+      "en-US": "Qi Refining"
+    },
+    "spirit_spot_name": "聚灵之地",
+    "spirit_spot_effect_prefab": "Assets/Res/GUI/Prefabs/UIBuilder/ui_LiziEffect.prefab",
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "next_realm": 2,
+    "breakthrough_material": [
+      {
+        "type": 20037,
+        "value": 1
+      },
+      {
+        "type": 20038,
+        "value": 1
+      },
+      {
+        "type": 20040,
+        "value": 1
+      }
+    ],
+    "cost_days": [
+      3650,
+      3650,
+      3650,
+      3650,
+      3650
+    ],
+    "realmPrompt": {
+      "zh-Hans": "修仙入门之境，核心是吸纳天地灵气入体，淬炼凡胎转化为灵躯。能初步运用灵气施展基础术法（如引火、御水、御风），体魄与感知远超常人，可辟谷数日。此境界修士数量最多，灵气储备浅薄，术法威力有限，需依赖低阶法器或符箓辅助；晋升关键在于灵气积累的纯度，多数修士会卡在此阶段打磨根基，是修仙之路的 “打基础期”。",
+      "zh-Hant": "修仙入門之境，核心是吸納天地靈氣入體，淬鍊凡胎轉化為靈軀。能初步運用靈氣施展基礎術法（如引火、御水、御風），體魄與感知遠超常人，可辟穀數日。此境界修士數量最多，靈氣儲備淺薄，術法威力有限，需依賴低階法器或符籙輔助；晉升關鍵在於靈氣積累的純度，多數修士會卡在此階段打磨根基，是修仙之路的 “打基礎期”。",
+      "en-US": "The entry realm of Immortal Cultivation centers on drawing the spirit energy of Heaven and Earth into the body, tempering the mortal flesh into a spiritual body. Cultivators can begin using spirit energy for basic arts, such as summoning fire, commanding water, and controlling wind. Their physique and senses greatly surpass those of ordinary people, and they can go without food for several days. This realm has the most cultivators; their reserves of spirit energy are shallow and their arts are limited in power, so they must rely on low-tier Artifacts or talismans. Advancement hinges on the purity of accumulated spirit energy. Most cultivators become stuck here to strengthen their foundations; it is the \"foundation-building phase\" of the Immortal Path."
+    },
+    "path_point_gain": 10,
+    "spirit_point_gain": 5,
+    "spirit_root_cap": 50,
+    "base_breakthrough_rate": 0.4,
+    "optional_material_pool": [
+      {
+        "item_id": 20057,
+        "success_rate_bonus": 0.15,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 81
+          },
+          {
+            "type": 112,
+            "value": 20
+          }
+        ]
+      },
+      {
+        "item_id": 20059,
+        "success_rate_bonus": 0.15,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 81
+          },
+          {
+            "type": 114,
+            "value": 20
+          }
+        ]
+      },
+      {
+        "item_id": 20060,
+        "success_rate_bonus": 0.15,
+        "attr_bonuses": [
+          {
+            "type": 2,
+            "value": 10
+          },
+          {
+            "type": 112,
+            "value": 20
+          }
+        ]
+      },
+      {
+        "item_id": 20056,
+        "success_rate_bonus": 0.15,
+        "attr_bonuses": [
+          {
+            "type": 2,
+            "value": 10
+          },
+          {
+            "type": 114,
+            "value": 20
+          }
+        ]
+      },
+      {
+        "item_id": 20061,
+        "success_rate_bonus": 0.15,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 81
+          },
+          {
+            "type": 112,
+            "value": 20
+          }
+        ]
+      },
+      {
+        "item_id": 20058,
+        "success_rate_bonus": 0.15,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 81
+          },
+          {
+            "type": 114,
+            "value": 20
+          }
+        ]
+      },
+      {
+        "item_id": 20063,
+        "success_rate_bonus": 0.15,
+        "attr_bonuses": [
+          {
+            "type": 3,
+            "value": 5
+          },
+          {
+            "type": 114,
+            "value": 20
+          }
+        ]
+      },
+      {
+        "item_id": 20062,
+        "success_rate_bonus": 0.15,
+        "attr_bonuses": [
+          {
+            "type": 3,
+            "value": 5
+          },
+          {
+            "type": 112,
+            "value": 20
+          }
+        ]
+      }
+    ],
+    "optional_material_limit": 4,
+    "validation_battle_id": 940001,
+    "erosion_exp_penalty": 0.5,
+    "default_space_id": 160,
+    "spirit_total_exp": 500,
+    "spirit_exp_per_drag": 5,
+    "real_time_per_game_day_ms": 10000,
+    "spirit_spot_count_min": 6,
+    "spirit_spot_count_max": 8,
+    "spirit_scenes": [
+      {
+        "groupId": 710001,
+        "clipId": 1
+      },
+      {
+        "groupId": 710002,
+        "clipId": 1
+      },
+      {
+        "groupId": 710003,
+        "clipId": 1
+      },
+      {
+        "groupId": 710004,
+        "clipId": 1
+      }
+    ],
+    "spirit_particle_density": 30,
+    "spirit_tiers": [
+      {
+        "realm_id": 1,
+        "probability": 67,
+        "max_count": 0
+      },
+      {
+        "realm_id": 2,
+        "probability": 33,
+        "max_count": 0
+      }
+    ],
+    "spirit_full_absorb_days": 1,
+    "meditate_video": {
+      "groupId": 9912001,
+      "clipId": 1
+    },
+    "cultivate_reserve_exp_limit": 3000,
+    "escape_success_timeline": "Assets/Res/Timelines/Escape/Escape_Success.prefab",
+    "breakthrough_methods": [
+      {
+        "method_id": 0,
+        "method_name": {
+          "zh-Hans": "<color=#6ce4c4>九转筑基</color>",
+          "zh-Hant": "<color=#6ce4c4>九轉築基</color>",
+          "en-US": "<color=#6ce4c4>Nine-Turn Foundation Establishment</color>"
+        },
+        "required_optional_material_count": 4
+      },
+      {
+        "method_id": 0,
+        "method_name": {
+          "zh-Hans": "<color=#deaf66>六转筑基</color>",
+          "zh-Hant": "<color=#deaf66>六轉築基</color>",
+          "en-US": "<color=#deaf66>Six-Turn Foundation Establishment</color>"
+        },
+        "required_optional_material_count": 2
+      },
+      {
+        "method_id": 0,
+        "method_name": {
+          "zh-Hans": "<color=#bcbcbc>三转筑基</color>",
+          "zh-Hant": "<color=#bcbcbc>三轉築基</color>",
+          "en-US": "<color=#bcbcbc>Three-Turn Foundation Establishment</color>"
+        },
+        "required_optional_material_count": 0
+      }
+    ],
+    "npc_dao_ally_capacity": 3,
+    "npc_monthly_exp": 25,
+    "npc_transmit_exp_min": 800,
+    "npc_breakthrough_days": 7300,
+    "npc_transmit_exp_max": 1200,
+    "dual_cultivate_reward_id": 60407
+  },
+  {
+    "id": 2,
+    "realm_name": {
+      "zh-Hans": "筑基期",
+      "zh-Hant": "築基期",
+      "en-US": "Foundation Establishment"
+    },
+    "spirit_spot_name": "灵泉福地",
+    "spirit_spot_effect_prefab": "Assets/Res/GUI/Prefabs/UIBuilder/ui_LiziEffect_02.prefab",
+    "phases": [
+      21,
+      22,
+      23
+    ],
+    "next_realm": 3,
+    "breakthrough_material": [
+      {
+        "type": 20042,
+        "value": 1
+      },
+      {
+        "type": 20043,
+        "value": 1
+      },
+      {
+        "type": 20044,
+        "value": 1
+      },
+      {
+        "type": 20045,
+        "value": 1
+      }
+    ],
+    "cost_days": [
+      27375,
+      27375,
+      27375,
+      27375,
+      27375
+    ],
+    "realmPrompt": {
+      "zh-Hans": "突破炼气瓶颈后的关键境界，以灵气凝聚 “道基” 于丹田，奠定长久修炼之基。道基稳固者灵气储量翻倍，术法造诣大幅提升，可御使飞剑短距离飞行，寿命增至两百载。能独立开辟洞府修炼，对灵脉敏感度提高，可炼制低阶丹药与法器；弱点是道基怕受重击，一旦破损需耗费大量珍稀资源修复，甚至可能跌落境界；此阶段修士开始划分流派，是修仙界的 “中坚储备力量”。",
+      "zh-Hant": "突破煉氣瓶頸後的關鍵境界，以靈氣凝聚 “道基” 于丹田，奠定長久修煉之基。道基穩固者靈氣儲量翻倍，術法造詣大幅提升，可御使飛劍短距離飛行，壽命增至兩百載。能獨立開闢洞府修煉，對靈脈敏感度提高，可煉製低階丹藥與法器；弱點是道基怕受重擊，一旦破損需耗費大量珍稀資源修復，甚至可能跌落境界；此階段修士開始劃分流派，是修仙界的 “中堅儲備力量”。",
+      "en-US": "The crucial Cultivation Realm after breaking through the Qi Refinement bottleneck. Spiritual Energy is condensed into a Dao Foundation in the Dantian, laying the groundwork for long-term cultivation. Those with a stable Dao Foundation have double the Spiritual Energy reserves and greatly improved mastery of Mystic Arts. They can wield Flying Swords to fly short distances, and their lifespan increases to 200 years. They can establish a cave abode to cultivate on their own and become more sensitive to Spirit Veins. They can refine low-tier Pills and Magic Artifacts. Their weakness is that their Dao Foundation is vulnerable to heavy blows; if damaged, it takes a large amount of rare resources to repair, and their Cultivation Realm may even regress. Cultivators at this stage begin to form different schools and serve as a core reserve force in the Immortal Cultivation world."
+    },
+    "path_point_gain": 20,
+    "spirit_point_gain": 20,
+    "spirit_root_cap": 125,
+    "base_breakthrough_rate": 0.3,
+    "optional_material_pool": [
+      {
+        "item_id": 20065,
+        "success_rate_bonus": 0.12,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 184
+          },
+          {
+            "type": 112,
+            "value": 25
+          }
+        ]
+      },
+      {
+        "item_id": 20067,
+        "success_rate_bonus": 0.12,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 184
+          },
+          {
+            "type": 114,
+            "value": 25
+          }
+        ]
+      },
+      {
+        "item_id": 20068,
+        "success_rate_bonus": 0.12,
+        "attr_bonuses": [
+          {
+            "type": 2,
+            "value": 23
+          },
+          {
+            "type": 112,
+            "value": 25
+          }
+        ]
+      },
+      {
+        "item_id": 20064,
+        "success_rate_bonus": 0.12,
+        "attr_bonuses": [
+          {
+            "type": 2,
+            "value": 23
+          },
+          {
+            "type": 114,
+            "value": 25
+          }
+        ]
+      },
+      {
+        "item_id": 20069,
+        "success_rate_bonus": 0.12,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 184
+          },
+          {
+            "type": 112,
+            "value": 25
+          }
+        ]
+      },
+      {
+        "item_id": 20066,
+        "success_rate_bonus": 0.12,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 184
+          },
+          {
+            "type": 114,
+            "value": 25
+          }
+        ]
+      },
+      {
+        "item_id": 20071,
+        "success_rate_bonus": 0.12,
+        "attr_bonuses": [
+          {
+            "type": 3,
+            "value": 12
+          },
+          {
+            "type": 114,
+            "value": 25
+          }
+        ]
+      },
+      {
+        "item_id": 20070,
+        "success_rate_bonus": 0.12,
+        "attr_bonuses": [
+          {
+            "type": 3,
+            "value": 12
+          },
+          {
+            "type": 112,
+            "value": 25
+          }
+        ]
+      }
+    ],
+    "optional_material_limit": 5,
+    "validation_battle_id": 940002,
+    "erosion_exp_penalty": 1,
+    "default_space_id": 130,
+    "spirit_total_exp": 1000,
+    "spirit_exp_per_drag": 9,
+    "real_time_per_game_day_ms": 8000,
+    "spirit_spot_count_min": 4,
+    "spirit_spot_count_max": 6,
+    "spirit_scenes": [
+      {
+        "groupId": 720001,
+        "clipId": 1
+      },
+      {
+        "groupId": 720002,
+        "clipId": 1
+      },
+      {
+        "groupId": 720003,
+        "clipId": 1
+      }
+    ],
+    "spirit_particle_density": 40,
+    "spirit_tiers": [
+      {
+        "realm_id": 2,
+        "probability": 67,
+        "max_count": 0
+      },
+      {
+        "realm_id": 3,
+        "probability": 33,
+        "max_count": 0
+      }
+    ],
+    "spirit_full_absorb_days": 2,
+    "meditate_video": {
+      "groupId": 9912001,
+      "clipId": 2
+    },
+    "cultivate_reserve_exp_limit": 6000,
+    "escape_success_timeline": "Assets/Res/Timelines/Escape/ZhuJi_Escape_Success.prefab",
+    "breakthrough_methods": [],
+    "npc_dao_ally_capacity": 5,
+    "npc_monthly_exp": 25,
+    "npc_transmit_exp_min": 1600,
+    "npc_breakthrough_days": 54750,
+    "npc_transmit_exp_max": 2400,
+    "dual_cultivate_reward_id": 60410
+  },
+  {
+    "id": 3,
+    "realm_name": {
+      "zh-Hans": "结丹期",
+      "zh-Hant": "結丹期",
+      "en-US": "Golden Core"
+    },
+    "spirit_spot_name": "灵脉洞天",
+    "spirit_spot_effect_prefab": "Assets/Res/GUI/Prefabs/UIBuilder/ui_LiziEffect_03.prefab",
+    "phases": [
+      31,
+      32,
+      33
+    ],
+    "next_realm": 4,
+    "breakthrough_material": [
+      {
+        "type": 20047,
+        "value": 1
+      },
+      {
+        "type": 20048,
+        "value": 1
+      },
+      {
+        "type": 20049,
+        "value": 1
+      },
+      {
+        "type": 20050,
+        "value": 1
+      }
+    ],
+    "cost_days": [
+      36500,
+      36500,
+      36500,
+      36500,
+      36500
+    ],
+    "realmPrompt": {
+      "zh-Hans": "将丹田道基与全身灵气压缩凝结为 “灵丹”，灵气运转效率呈几何级提升。灵丹可自主温养修士神魂，术法威力雄浑，能御器长途飞行，寿命延长至五百载。可熟练炼制中阶丹药、法器，部分修士能领悟专属神通，在一方地域拥有不小话语权；弱点是灵丹为修士核心，受创会直接影响修为，战斗中需严防灵丹被击破；此境界修士已属高阶，常被低阶修士尊为 “丹主”，是宗门的核心战力。",
+      "zh-Hant": "將丹田道基與全身靈氣壓縮凝結為 “靈丹”，靈氣運轉效率呈幾何級提升。靈丹可自主溫養修士神魂，術法威力雄渾，能御器長途飛行，壽命延長至五百載。可熟練煉製中階丹藥、法器，部分修士能領悟專屬神通，在一方地域擁有不小話語權；弱點是靈丹為修士核心，受創會直接影響修為，戰鬥中需嚴防靈丹被擊破；此境界修士已屬高階，常被低階修士尊為 “丹主”，是宗門的核心戰力。",
+      "en-US": "The Dao Foundation in the dantian and all the body's spirit energy are compressed and condensed into a \"Golden Core\", and the efficiency of spirit energy circulation rises by orders of magnitude. The Golden Core can nourish the cultivator's own Primordial Spirit; arts grow mighty; they can wield artifacts in long-distance flight, and their lifespan extends to five hundred years. They can skillfully refine mid-grade pills and magic artifacts, and some cultivators can grasp a personal divine power, giving them no small say in a region. Their weakness is that the Golden Core is the cultivator's core—injury to it directly affects their cultivation base, so in battle they must strictly guard it from being shattered. Cultivators of this realm are already high-tier, often honored by their juniors as \"Core Lord\", and are the core fighting strength of a sect."
+    },
+    "path_point_gain": 20,
+    "spirit_point_gain": 40,
+    "spirit_root_cap": 225,
+    "base_breakthrough_rate": 0.2,
+    "optional_material_pool": [
+      {
+        "item_id": 20073,
+        "success_rate_bonus": 0.09,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 303
+          },
+          {
+            "type": 112,
+            "value": 30
+          }
+        ]
+      },
+      {
+        "item_id": 20075,
+        "success_rate_bonus": 0.09,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 303
+          },
+          {
+            "type": 114,
+            "value": 30
+          }
+        ]
+      },
+      {
+        "item_id": 20076,
+        "success_rate_bonus": 0.09,
+        "attr_bonuses": [
+          {
+            "type": 2,
+            "value": 37
+          },
+          {
+            "type": 112,
+            "value": 30
+          }
+        ]
+      },
+      {
+        "item_id": 20072,
+        "success_rate_bonus": 0.09,
+        "attr_bonuses": [
+          {
+            "type": 2,
+            "value": 37
+          },
+          {
+            "type": 114,
+            "value": 30
+          }
+        ]
+      },
+      {
+        "item_id": 20077,
+        "success_rate_bonus": 0.09,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 303
+          },
+          {
+            "type": 112,
+            "value": 30
+          }
+        ]
+      },
+      {
+        "item_id": 20074,
+        "success_rate_bonus": 0.09,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 303
+          },
+          {
+            "type": 114,
+            "value": 30
+          }
+        ]
+      },
+      {
+        "item_id": 20079,
+        "success_rate_bonus": 0.09,
+        "attr_bonuses": [
+          {
+            "type": 3,
+            "value": 19
+          },
+          {
+            "type": 114,
+            "value": 30
+          }
+        ]
+      },
+      {
+        "item_id": 20078,
+        "success_rate_bonus": 0.09,
+        "attr_bonuses": [
+          {
+            "type": 3,
+            "value": 19
+          },
+          {
+            "type": 112,
+            "value": 30
+          }
+        ]
+      }
+    ],
+    "optional_material_limit": 6,
+    "validation_battle_id": 940003,
+    "erosion_exp_penalty": 1.5,
+    "default_space_id": 242,
+    "spirit_total_exp": 2000,
+    "spirit_exp_per_drag": 15,
+    "real_time_per_game_day_ms": 7000,
+    "spirit_spot_count_min": 4,
+    "spirit_spot_count_max": 6,
+    "spirit_scenes": [
+      {
+        "groupId": 730001,
+        "clipId": 1
+      },
+      {
+        "groupId": 730002,
+        "clipId": 1
+      }
+    ],
+    "spirit_particle_density": 50,
+    "spirit_tiers": [
+      {
+        "realm_id": 3,
+        "probability": 70,
+        "max_count": 0
+      },
+      {
+        "realm_id": 4,
+        "probability": 30,
+        "max_count": 0
+      }
+    ],
+    "spirit_full_absorb_days": 4,
+    "meditate_video": {
+      "groupId": 9912001,
+      "clipId": 3
+    },
+    "cultivate_reserve_exp_limit": 25000,
+    "escape_success_timeline": "Assets/Res/Timelines/Escape/JieDan_Escape_Success.prefab",
+    "breakthrough_methods": [],
+    "npc_dao_ally_capacity": 10,
+    "npc_monthly_exp": 25,
+    "npc_transmit_exp_min": 3500,
+    "npc_breakthrough_days": 109500,
+    "npc_transmit_exp_max": 4500,
+    "dual_cultivate_reward_id": 60413
+  },
+  {
+    "id": 4,
+    "realm_name": {
+      "zh-Hans": "元婴期",
+      "zh-Hant": "元嬰期",
+      "en-US": "Nascent Soul"
+    },
+    "spirit_spot_name": "天元仙境",
+    "spirit_spot_effect_prefab": "Assets/Res/GUI/Prefabs/UIBuilder/ui_LiziEffect_04.prefab",
+    "phases": [
+      41,
+      42,
+      43
+    ],
+    "next_realm": 5,
+    "breakthrough_material": [
+      {
+        "type": 20052,
+        "value": 1
+      },
+      {
+        "type": 20053,
+        "value": 1
+      },
+      {
+        "type": 20054,
+        "value": 1
+      },
+      {
+        "type": 20055,
+        "value": 1
+      }
+    ],
+    "cost_days": [
+      182500,
+      182500,
+      182500,
+      182500,
+      182500
+    ],
+    "realmPrompt": {
+      "zh-Hans": "灵丹碎裂，孕育出与自身神魂绑定的 “元婴”，实现 “身外有身” 的蜕变。元婴可离体存活，即便肉身损毁也能夺舍重生，寿命增至千年以上。术法已达 “化繁为简” 之境，举手投足间引动天地灵气，能开辟小世界作为洞府，炼制高阶丹药与灵宝；核心优势是神魂强大，可推演天机、操控他人心神，部分元婴修士能组建势力；弱点是元婴培育耗时极长，需海量天材地宝滋养，且元婴离体时肉身防御薄弱，是修仙界公认的 “大能之境”。",
+      "zh-Hant": "靈丹碎裂，孕育出與自身神魂繫結的 “元嬰”，實現 “身外有身” 的蛻變。元嬰可離體存活，即便肉身損毀也能奪舍重生，壽命增至千年以上。術法已達 “化繁為簡” 之境，舉手投足間引動天地靈氣，能開闢小世界作為洞府，煉製高階丹藥與靈寶；核心優勢是神魂強大，可推演天機、操控他人心神，部分元嬰修士能組建勢力；弱點是元嬰培育耗時極長，需海量天材地寶滋養，且元嬰離體時肉身防禦薄弱，是修仙界公認的 “大能之境”。",
+      "en-US": "When the Golden Core shatters, it gestates a \"Nascent Soul\" bound to one's own Primordial Spirit, achieving the transformation of \"a body beyond the body\". The Nascent Soul can survive outside the body; even if the physical body is destroyed, one can seize another's body and be reborn, and the lifespan extends beyond a thousand years. Their arts have reached the stage of \"simplifying the complex\"; a raise of the hand stirs the spirit energy of heaven and earth; they can open a small world as a cave abode, and refine high-grade pills and spirit treasures. Their core advantage is a powerful Primordial Spirit—they can deduce heaven's workings and control others' minds, and some Nascent Soul cultivators can build their own forces. Their weakness is that nurturing a Nascent Soul takes an extremely long time and vast Heavenly Material Earthly Treasures; and while the Nascent Soul is outside the body, the body's defense is weak. It is acknowledged by the cultivation world as the \"realm of great powers\"."
+    },
+    "path_point_gain": 20,
+    "spirit_point_gain": 80,
+    "spirit_root_cap": 375,
+    "base_breakthrough_rate": 0.1,
+    "optional_material_pool": [
+      {
+        "item_id": 20081,
+        "success_rate_bonus": 0.05,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 679
+          },
+          {
+            "type": 112,
+            "value": 40
+          }
+        ]
+      },
+      {
+        "item_id": 20083,
+        "success_rate_bonus": 0.05,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 679
+          },
+          {
+            "type": 114,
+            "value": 40
+          }
+        ]
+      },
+      {
+        "item_id": 20084,
+        "success_rate_bonus": 0.05,
+        "attr_bonuses": [
+          {
+            "type": 2,
+            "value": 83
+          },
+          {
+            "type": 112,
+            "value": 40
+          }
+        ]
+      },
+      {
+        "item_id": 20080,
+        "success_rate_bonus": 0.05,
+        "attr_bonuses": [
+          {
+            "type": 2,
+            "value": 83
+          },
+          {
+            "type": 114,
+            "value": 40
+          }
+        ]
+      },
+      {
+        "item_id": 20085,
+        "success_rate_bonus": 0.05,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 679
+          },
+          {
+            "type": 112,
+            "value": 40
+          }
+        ]
+      },
+      {
+        "item_id": 20082,
+        "success_rate_bonus": 0.05,
+        "attr_bonuses": [
+          {
+            "type": 4,
+            "value": 679
+          },
+          {
+            "type": 114,
+            "value": 40
+          }
+        ]
+      },
+      {
+        "item_id": 20087,
+        "success_rate_bonus": 0.05,
+        "attr_bonuses": [
+          {
+            "type": 3,
+            "value": 42
+          },
+          {
+            "type": 114,
+            "value": 40
+          }
+        ]
+      },
+      {
+        "item_id": 20086,
+        "success_rate_bonus": 0.05,
+        "attr_bonuses": [
+          {
+            "type": 3,
+            "value": 42
+          },
+          {
+            "type": 112,
+            "value": 40
+          }
+        ]
+      }
+    ],
+    "optional_material_limit": 8,
+    "validation_battle_id": 940004,
+    "erosion_exp_penalty": 2,
+    "default_space_id": 242,
+    "spirit_total_exp": 4000,
+    "spirit_exp_per_drag": 25,
+    "real_time_per_game_day_ms": 5000,
+    "spirit_spot_count_min": 4,
+    "spirit_spot_count_max": 6,
+    "spirit_scenes": [
+      {
+        "groupId": 740001,
+        "clipId": 1
+      }
+    ],
+    "spirit_particle_density": 60,
+    "spirit_tiers": [
+      {
+        "realm_id": 3,
+        "probability": 20,
+        "max_count": 0
+      },
+      {
+        "realm_id": 4,
+        "probability": 80,
+        "max_count": 0
+      }
+    ],
+    "spirit_full_absorb_days": 8,
+    "meditate_video": {
+      "groupId": 9912001,
+      "clipId": 4
+    },
+    "cultivate_reserve_exp_limit": 60000,
+    "escape_success_timeline": "Assets/Res/Timelines/Escape/Escape_Success.prefab",
+    "breakthrough_methods": [],
+    "npc_dao_ally_capacity": 15,
+    "npc_monthly_exp": 25,
+    "npc_transmit_exp_min": 8000,
+    "npc_breakthrough_days": 547500,
+    "npc_transmit_exp_max": 12000,
+    "dual_cultivate_reward_id": 60416
+  },
+  {
+    "id": 5,
+    "realm_name": {
+      "zh-Hans": "化神期",
+      "zh-Hant": "化神期",
+      "en-US": "Spirit Severing"
+    },
+    "spirit_spot_name": "天元仙境",
+    "spirit_spot_effect_prefab": "Assets/Res/GUI/Prefabs/UIBuilder/ui_LiziEffect_04.prefab",
+    "phases": [
+      51
+    ],
+    "breakthrough_material": [],
+    "cost_days": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "realmPrompt": {
+      "zh-Hans": "元婴彻底融入神魂，突破肉身与空间桎梏，达到 “神形合一” 的至高境界。可随意穿梭虚空，开辟稳定秘境，寿命长达五千载，举手投足便能重塑山河、执掌乾坤。无需依赖法器，自身神魂即可化作神通，能炼制仙器、点化灵兽为神兽，甚至影响一方天地的灵气流转；此境界修士数量极少，多隐于上古秘境或星界，是修仙界的 “传说级存在”；核心特点是脱离凡俗规则束缚，可窥探大道本质，偶尔现身便能改变三界格局，弱点是修炼需感悟天地法则，进阶极为艰难，每一步都可能引发大道反噬。",
+      "zh-Hant": "元嬰徹底融入神魂，突破肉身與空間桎梏，達到 “神形合一” 的至高境界。可隨意穿梭虛空，開闢穩定秘境，壽命長達五千載，舉手投足便能重塑山河、執掌乾坤。無需依賴法器，自身神魂即可化作神通，能煉製仙器、點化靈獸為神獸，甚至影響一方天地的靈氣流轉；此境界修士數量極少，多隱於上古秘境或星界，是修仙界的 “傳說級存在”；核心特點是脫離凡俗規則束縛，可窺探大道本質，偶爾現身便能改變三界格局，弱點是修煉需感悟天地法則，進階極為艱難，每一步都可能引發大道反噬。",
+      "en-US": "The Nascent Soul fully merges with the primordial spirit, breaking the fetters of flesh and space to attain the supreme realm of “unity of spirit and form.” One may traverse the Void at will, open stable secret realms, and live for five thousand years; with a gesture, one can reshape mountains and rivers and command heaven and earth. No artifact is needed, as one's own primordial spirit can become divine power. One can forge immortal artifacts, enlighten spirit beasts into divine beasts, and even influence the flow of spirit energy across a region. Cultivators at this realm are exceedingly rare, most hiding in ancient secret realms or star realms; they are the “legendary beings” of the immortal cultivation world. Their defining trait is freedom from the constraints of mortal rules, allowing them to glimpse the essence of the Dao; even an occasional appearance can alter the balance of the Three Realms. Their weakness is that cultivation requires comprehension of the laws of heaven and earth, making advancement extraordinarily difficult—every step may trigger a backlash from the Dao."
+    },
+    "path_point_gain": 40,
+    "spirit_point_gain": 160,
+    "spirit_root_cap": 375,
+    "base_breakthrough_rate": 0,
+    "optional_material_pool": [],
+    "optional_material_limit": 0,
+    "validation_battle_id": 940005,
+    "erosion_exp_penalty": 0,
+    "default_space_id": 242,
+    "spirit_total_exp": 4000,
+    "spirit_exp_per_drag": 25,
+    "real_time_per_game_day_ms": 4000,
+    "spirit_spot_count_min": 4,
+    "spirit_spot_count_max": 6,
+    "spirit_scenes": [
+      {
+        "groupId": 740001,
+        "clipId": 1
+      }
+    ],
+    "spirit_particle_density": 70,
+    "spirit_tiers": [
+      {
+        "realm_id": 5,
+        "probability": 100,
+        "max_count": 0
+      }
+    ],
+    "spirit_full_absorb_days": 8,
+    "meditate_video": {
+      "groupId": 9912001,
+      "clipId": 5
+    },
+    "cultivate_reserve_exp_limit": 60000,
+    "escape_success_timeline": "Assets/Res/Timelines/Escape/Escape_Success.prefab",
+    "breakthrough_methods": [],
+    "npc_dao_ally_capacity": 20,
+    "npc_monthly_exp": 3000,
+    "npc_transmit_exp_min": 1,
+    "npc_breakthrough_days": 0,
+    "npc_transmit_exp_max": 1,
+    "dual_cultivate_reward_id": 60416
+  }
+]

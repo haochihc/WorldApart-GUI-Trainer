@@ -1,0 +1,912 @@
+[
+  {
+    "id": 1,
+    "propHoverTip": {
+      "zh-Hans": "玄一门",
+      "zh-Hant": "玄一門",
+      "en-US": "Xuanyi Sect"
+    },
+    "sectName": {
+      "zh-Hans": "玄一门",
+      "zh-Hant": "玄一門",
+      "en-US": "Xuanyi Sect"
+    },
+    "sectPrompt": {
+      "zh-Hans": "正道领袖，维系乾南道秩序的中流砥柱。功法以水系灵力为根基，温润中蕴藏着磅礴力量，讲究以柔克刚、后发制人。门规极严，犯戒者轻则废去修为、重则逐出师门。但对忠心弟子关怀备至，资源倾斜、传道授业从不吝啬。",
+      "zh-Hant": "正道領袖，維繫乾南道秩序的中流砥柱。功法以水系靈力為根基，溫潤中蘊藏著磅礴力量，講究以柔克剛、後發制人。門規極嚴，犯戒者輕則廢去修為、重則逐出師門。但對忠心弟子關懷備至，資源傾斜、傳道授業從不吝嗇。",
+      "en-US": "Leader of the Righteous Path and a central pillar maintaining order in Qiannan Circuit. Its Arts are rooted in Water Spirit Energy; beneath their gentleness lies immense power, emphasizing the use of softness to overcome hardness and striking after the opponent acts. Sect rules are extremely strict: lesser transgressions may result in the loss of one's cultivation, while graver ones bring expulsion from the sect. Yet loyal disciples receive its utmost care, with ample resources and unstinting instruction."
+    },
+    "join_quest_id": 60000,
+    "align_type": 1,
+    "short_name": "玄",
+    "element_ids": [
+      3
+    ],
+    "region_text": "乾南道",
+    "join_realm_id": 1,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      3
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 190,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 190013,
+    "scriptorium_low_npc_id": 190601,
+    "scriptorium_high_npc_id": 190602,
+    "story_text": "创立于上古仙战之后，首任掌门以水灵之力平定乾南纷争，立下护道卫正的宗训。",
+    "feature_text": "水系功法为主，以柔克刚。门规森严但对弟子关怀备至。",
+    "intro_bg_scene_id": 190,
+    "exit_return_space_id": 110,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": true,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "正道魁首",
+          "zh-Hant": "正道魁首",
+          "en-US": "Leader of the Righteous Path"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "水系功法",
+          "zh-Hant": "水系功法",
+          "en-US": "Water Element Art"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "门规森严",
+          "zh-Hant": "門規森嚴",
+          "en-US": "Strict Sect Rules"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "以柔克刚",
+          "zh-Hant": "以柔克剛",
+          "en-US": "Yielding Overcomes Force"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "乾南中流",
+          "zh-Hant": "乾南中流",
+          "en-US": "Qiannan Mainstream"
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "propHoverTip": {
+      "zh-Hans": "焚天宗",
+      "zh-Hant": "焚天宗",
+      "en-US": "Burning Heaven Sect"
+    },
+    "sectName": {
+      "zh-Hans": "焚天宗",
+      "zh-Hant": "焚天宗",
+      "en-US": "Burning Heaven Sect"
+    },
+    "sectPrompt": {
+      "zh-Hans": "崇拜毁灭与烈焰的魔道宗门，是乾南道最危险的掠夺者。弟子以无情嗜杀、手段残暴闻名，人人敬畏三分。火系功法威力极强、直来直去，却也容易反噬自身，属于一种极端的修炼路线。宗门内部弱肉强食，不讲丝毫情面。",
+      "zh-Hant": "崇拜毀滅與烈焰的魔道宗門，是乾南道最危險的掠奪者。弟子以無情嗜殺、手段殘暴聞名，人人敬畏三分。火系功法威力極強、直來直去，卻也容易反噬自身，屬於一種極端的修煉路線。宗門內部弱肉強食，不講絲毫情面。",
+      "en-US": "A demonic sect that worships destruction and flame, it is the most dangerous raider in the Qiannan Circuit. Its disciples are notorious for ruthless killing and brutal methods, and all regard them with fear. Their fire-element Arts are immensely powerful and straightforward, but easily backlash upon their users, making this an extreme path of cultivation. Within the sect, the strong prey on the weak, with not the slightest room for sentiment."
+    },
+    "join_quest_id": 60017,
+    "align_type": 2,
+    "short_name": "焚",
+    "element_ids": [
+      4
+    ],
+    "region_text": "乾南道",
+    "join_realm_id": 1,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      4
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 191,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 191012,
+    "scriptorium_low_npc_id": 191601,
+    "scriptorium_high_npc_id": 191602,
+    "story_text": "起源于邪修联盟，以灭世炎焰闻名。宗内崇尚力量至上，弱肉强食。",
+    "feature_text": "火系功法为主，刚猛暴烈。内部竞争激烈，修炼资源靠实力争夺。",
+    "intro_bg_scene_id": 191,
+    "exit_return_space_id": 110,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": true,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "魔道火宗",
+          "zh-Hant": "魔道火宗",
+          "en-US": "Demonic Path Fire Sect"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "烈焰攻伐",
+          "zh-Hant": "烈焰攻伐",
+          "en-US": "Blazing Offensive"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "弱肉强食",
+          "zh-Hant": "弱肉強食",
+          "en-US": "The Strong Prey on the Weak"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "地火传承",
+          "zh-Hant": "地火傳承",
+          "en-US": "Earthfire Legacy"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "高危修行",
+          "zh-Hant": "高危修行",
+          "en-US": "High-Risk Cultivation"
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "propHoverTip": {
+      "zh-Hans": "镇岳宗",
+      "zh-Hant": "鎮嶽宗",
+      "en-US": "Zhenyue Sect"
+    },
+    "sectName": {
+      "zh-Hans": "镇岳宗",
+      "zh-Hant": "鎮嶽宗",
+      "en-US": "Zhenyue Sect"
+    },
+    "sectPrompt": {
+      "zh-Hans": "坚如磐石的正道宗门，乾南道最可靠的守护者。弟子多为忠厚之辈，性格内敛而意志坚定。土系功法偏重防御与耐力，虽不善主动攻伐，但一旦陷入持久战，几乎无人能攻破他们的防线。镇岳宗的承诺比山还重——答应保护的人，必定拼死相护。",
+      "zh-Hant": "堅如磐石的正道宗門，乾南道最可靠的守護者。弟子多為忠厚之輩，性格內斂而意志堅定。土系功法偏重防禦與耐力，雖不善主動攻伐，但一旦陷入持久戰，幾乎無人能攻破他們的防線。鎮嶽宗的承諾比山還重——答應保護的人，必定拼死相護。",
+      "en-US": "An upright sect as steadfast as bedrock, and the most dependable guardian of the Qiannan Circuit. Its disciples are largely honest and loyal, reserved in temperament yet firm in will. Their Earth Arts emphasize defense and endurance. Though not adept at aggressive offense, once drawn into a prolonged fight, almost no one can break their line. A Zhenyue Sect promise weighs more than a mountain—whomever they promise to protect, they will defend to the death."
+    },
+    "join_quest_id": 60011,
+    "align_type": 1,
+    "short_name": "镇",
+    "element_ids": [
+      5
+    ],
+    "region_text": "乾南道",
+    "join_realm_id": 1,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      5
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 192,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 192011,
+    "scriptorium_low_npc_id": 192601,
+    "scriptorium_high_npc_id": 192602,
+    "story_text": "以厚土之力镇守中原，擅长防御和阵法，千年未被攻破山门。",
+    "feature_text": "土系功法为主，防御阵法冠绝天下。稳重务实，不轻易收徒。",
+    "intro_bg_scene_id": 192,
+    "exit_return_space_id": 110,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": true,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "土系正宗",
+          "zh-Hant": "土系正宗",
+          "en-US": "Orthodox Earth Element"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "防御见长",
+          "zh-Hant": "防禦見長",
+          "en-US": "Excels at Defense"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "阵法稳固",
+          "zh-Hant": "陣法穩固",
+          "en-US": "Formation Stabilized"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "重诺守护",
+          "zh-Hant": "重諾守護",
+          "en-US": "Faithful Guardianship"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "厚重坚忍",
+          "zh-Hant": "厚重堅忍",
+          "en-US": "Stoic and Steadfast"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "propHoverTip": {
+      "zh-Hans": "云芝山",
+      "zh-Hant": "雲芝山",
+      "en-US": "Yunzhi Mountain"
+    },
+    "sectName": {
+      "zh-Hans": "云芝山",
+      "zh-Hant": "雲芝山",
+      "en-US": "Yunzhi Mountain"
+    },
+    "sectPrompt": {
+      "zh-Hans": "乾南道首屈一指的丹药与灵植圣地，是悬壶济世为己任的正道宗门。山中遍植奇花异草，灵气馥郁，弟子多温和善良，但性子慢、不擅争斗。木系功法以疗愈、生长为核心，虽杀伤力不足，却是任何团体中最不可或缺的后方支柱。",
+      "zh-Hant": "乾南道首屈一指的丹藥與靈植聖地，是懸壺濟世為己任的正道宗門。山中遍植奇花異草，靈氣馥郁，弟子多溫和善良，但性子慢、不擅爭鬥。木系功法以療癒、生長為核心，雖殺傷力不足，卻是任何團體中最不可或缺的後方支柱。",
+      "en-US": "The foremost holy land of pills and spirit herbs in the Qiannan Dao, and a righteous sect that takes healing the world as its duty. Rare flowers and strange herbs grow throughout its mountains, the spiritual energy rich and fragrant, and its disciples are mostly gentle and kind—though slow by nature and poor at fighting. Its wood-element arts center on healing and growth; lacking in lethality, they are nonetheless the indispensable rear support of any group."
+    },
+    "join_quest_id": 60023,
+    "align_type": 1,
+    "short_name": "云",
+    "element_ids": [
+      2
+    ],
+    "region_text": "乾南道",
+    "join_realm_id": 1,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      2
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 193,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 193011,
+    "scriptorium_low_npc_id": 193601,
+    "scriptorium_high_npc_id": 193602,
+    "story_text": "灵草遍山，以炼丹术闻名天下。门下弟子多为医修，济世救人。",
+    "feature_text": "木系功法为主，精通炼丹和灵植栽培。氛围平和，医修圣地。",
+    "intro_bg_scene_id": 193,
+    "exit_return_space_id": 110,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": true,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "药修圣地",
+          "zh-Hant": "藥修聖地",
+          "en-US": "Holy Land of Medicine Cultivators"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "灵植丹道",
+          "zh-Hant": "靈植丹道",
+          "en-US": "Spiritual Herbalism"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "悬壶济世",
+          "zh-Hant": "懸壺濟世",
+          "en-US": "Healing the World"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "木系疗愈",
+          "zh-Hant": "木系療愈",
+          "en-US": "Wood Healing"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "神树宗门",
+          "zh-Hant": "神樹宗門",
+          "en-US": "Divine Tree Sect"
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "propHoverTip": {
+      "zh-Hans": "砺剑盟",
+      "zh-Hant": "礪劍盟",
+      "en-US": "Sword-Tempering Alliance"
+    },
+    "sectName": {
+      "zh-Hans": "砺剑盟",
+      "zh-Hant": "礪劍盟",
+      "en-US": "Sword-Tempering Alliance"
+    },
+    "sectPrompt": {
+      "zh-Hans": "由一群崇尚实战、各持所长的金系兵修组成的松散联盟，金系功法刚猛凌厉，以一往无前的锋意闻名。盟中不设师徒辈分，只论临敌本领与出手分寸。成员多为游侠，行走乾南道行侠仗义，没有固定师门的牵绊。有人说他们是最自由的修士，也有人说他们是最孤独的。",
+      "zh-Hant": "由一群崇尚實戰、各持所長的金系兵修組成的鬆散聯盟，金系功法剛猛凌厲，以一往無前的鋒意聞名。盟中不設師徒輩分，只論臨敵本領與出手分寸。成員多為遊俠，行走乾南道行俠仗義，沒有固定師門的牽絆。有人說他們是最自由的修士，也有人說他們是最孤獨的。",
+      "en-US": "A loose alliance of Metal-aligned martial cultivators who value practical combat and each have their own strengths. Metal arts are fierce and keen, renowned for an unstoppable edge. The alliance has no master-disciple seniority; it judges only one's skill in facing enemies and restraint in striking. Most members are wandering heroes who travel the Qian'nan Circuit to uphold justice, unbound by any fixed sect. Some say they are the freest cultivators; others say they are the loneliest."
+    },
+    "join_quest_id": 60004,
+    "align_type": 3,
+    "short_name": "砺",
+    "element_ids": [
+      1
+    ],
+    "region_text": "乾南道",
+    "join_realm_id": 1,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      1
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 194,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 194011,
+    "scriptorium_low_npc_id": 194601,
+    "scriptorium_high_npc_id": 194602,
+    "story_text": "汇聚天下兵修的松散联盟，以武会友，不问正邪。",
+    "feature_text": "金系功法为主，刀枪剑戟、斧钺等兵刃路数各异。自由散漫，以实战本领与出手分寸论高下。",
+    "intro_bg_scene_id": 194,
+    "exit_return_space_id": 110,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": true,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "金系兵修联盟",
+          "zh-Hant": "金系兵修聯盟",
+          "en-US": "Metal Element Weapon-Cultivator Alliance"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "金系锋意",
+          "zh-Hant": "金系鋒意",
+          "en-US": "Metal Element Edge-Intent"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "行侠仗义",
+          "zh-Hant": "行俠仗義",
+          "en-US": "Chivalrous Righteousness"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "不拘师承",
+          "zh-Hant": "不拘師承",
+          "en-US": "Unbound by Lineage"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "剑冢传承",
+          "zh-Hant": "劍冢傳承",
+          "en-US": "Sword Tomb Legacy"
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "propHoverTip": {
+      "zh-Hans": "凌霜宗",
+      "zh-Hant": "凌霜宗",
+      "en-US": "Lingshuang Sect"
+    },
+    "sectName": {
+      "zh-Hans": "凌霜宗",
+      "zh-Hant": "凌霜宗",
+      "en-US": "Lingshuang Sect"
+    },
+    "sectPrompt": {
+      "zh-Hans": "世世代代镇守结界长城的守护者，功法如万年玄冰般冷冽强大。在朔北道修士眼中，他们是阻挡灵气南泄的屏障，地位崇高，不容置喙。每一位凌霜宗弟子都带着与生俱来的骄傲。",
+      "zh-Hant": "世世代代鎮守結界長城的守護者，功法如萬年玄冰般冷冽強大。在朔北道修士眼中，他們是阻擋靈氣南洩的屏障，地位崇高，不容置喙。每一位凌霜宗弟子都帶著與生俱來的驕傲。",
+      "en-US": "Guardians of the barrier wall for generations, their Art is as cold and powerful as ten-thousand-year black ice. In the eyes of Cultivators of Shuobei Circuit, they are the bulwark that prevents Spirit Energy from leaking south, their standing exalted and beyond question. Every Lingshuang Sect disciple bears an inborn pride."
+    },
+    "join_quest_id": 0,
+    "align_type": 1,
+    "short_name": "凌",
+    "element_ids": [
+      3
+    ],
+    "region_text": "乾北道",
+    "join_realm_id": 2,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      3
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 195,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 0,
+    "scriptorium_low_npc_id": 0,
+    "scriptorium_high_npc_id": 0,
+    "story_text": "隐居极北冰原，以冰系功法独步天下。门规严苛，出入受限。",
+    "feature_text": "冰系功法为主，极寒之力独步天下。纪律森严，分舵制度完善。",
+    "intro_bg_scene_id": 195,
+    "exit_return_space_id": 130,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": false,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "长城守护",
+          "zh-Hant": "長城守護",
+          "en-US": "Great Wall Guardian"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "冰水功法",
+          "zh-Hant": "冰水功法",
+          "en-US": "Ice and Water Arts"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "冷冽严整",
+          "zh-Hant": "冷冽嚴整",
+          "en-US": "Cold and Meticulous"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "边防重地",
+          "zh-Hant": "邊防重地",
+          "en-US": "Key Border Defense Area"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "朔北屏障",
+          "zh-Hant": "朔北屏障",
+          "en-US": "Shuobei Barrier"
+        }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "propHoverTip": {
+      "zh-Hans": "曜日阁",
+      "zh-Hant": "曜日閣",
+      "en-US": "Radiant Sun Pavilion"
+    },
+    "sectName": {
+      "zh-Hans": "曜日阁",
+      "zh-Hant": "曜日閣",
+      "en-US": "Radiant Sun Pavilion"
+    },
+    "sectPrompt": {
+      "zh-Hans": "朔北道的正道楷模，其门人功法光明正大，如煌煌大日，普照四方。他们热衷于维护朔北道的秩序，时常替天行道，是正义与威严的象征。",
+      "zh-Hant": "朔北道的正道楷模，其門人功法光明正大，如煌煌大日，普照四方。他們熱衷於維護朔北道的秩序，時常替天行道，是正義與威嚴的象徵。",
+      "en-US": "A model of the righteous path of Shuobei Dao, his disciples' skills are bright and upright, like the bright sun, shining in all directions. They are keen to maintain the order of Shuobei Road and often act on behalf of heaven. They are a symbol of justice and majesty."
+    },
+    "join_quest_id": 0,
+    "align_type": 3,
+    "short_name": "曜",
+    "element_ids": [
+      4
+    ],
+    "region_text": "乾北道",
+    "join_realm_id": 2,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      4
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 196,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 0,
+    "scriptorium_low_npc_id": 0,
+    "scriptorium_high_npc_id": 0,
+    "story_text": "商道与修仙并行的特殊宗门，掌控大量灵石矿脉和拍卖行。",
+    "feature_text": "商道修仙，灵石资源丰厚。重利轻义但信守商约。",
+    "intro_bg_scene_id": 196,
+    "exit_return_space_id": 130,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": false,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "朔北正道",
+          "zh-Hant": "朔北正道",
+          "en-US": "Shuobei Zhengdao"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "大日威仪",
+          "zh-Hant": "大日威儀",
+          "en-US": "The majesty of the sun"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "秩序威压",
+          "zh-Hant": "秩序威壓",
+          "en-US": "Dominion of Order"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "火系传承",
+          "zh-Hant": "火系傳承",
+          "en-US": "Fire Element Legacy"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "高门威严",
+          "zh-Hant": "高門威嚴",
+          "en-US": "Majesty of a Great Sect"
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "propHoverTip": {
+      "zh-Hans": "九劫雷狱",
+      "zh-Hant": "九劫雷獄",
+      "en-US": "Nine-Tribulation Thunder Purgatory"
+    },
+    "sectName": {
+      "zh-Hans": "九劫雷狱",
+      "zh-Hant": "九劫雷獄",
+      "en-US": "Nine-Tribulation Thunder Purgatory"
+    },
+    "sectPrompt": {
+      "zh-Hans": "令人闻之色变的魔道巨擘。传说他们引九天神雷入体，淬炼出的神通霸道无匹。他们是朔北道的执法者，只不过执的是他们自己的“法”，顺之者昌，逆之者亡，无人敢轻易招惹。",
+      "zh-Hant": "令人聞之色變的魔道巨擘。傳說他們引九天神雷入體，淬鍊出的神通霸道無匹。他們是朔北道的執法者，只不過執的是他們自己的“法”，順之者昌，逆之者亡，無人敢輕易招惹。",
+      "en-US": "A terrifying power of the demonic path, feared at the very mention of its name. Legend says they draw the divine thunder of the Nine Heavens into their bodies, tempering unmatched and tyrannical Arts. They are the enforcers of the Shuobei Circuit—except they enforce their own 'law': obey and prosper, defy and perish. None dare provoke them lightly."
+    },
+    "join_quest_id": 0,
+    "align_type": 2,
+    "short_name": "九",
+    "element_ids": [
+      1
+    ],
+    "region_text": "乾北道",
+    "join_realm_id": 2,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      1
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 197,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 0,
+    "scriptorium_low_npc_id": 0,
+    "scriptorium_high_npc_id": 0,
+    "story_text": "以雷法修行著称的邪道宗门，弟子需历九重雷劫方可出师。",
+    "feature_text": "雷系功法为主，修炼极为危险但进境极快。邪道中的战力翘楚。",
+    "intro_bg_scene_id": 197,
+    "exit_return_space_id": 130,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": false,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "雷法魔宗",
+          "zh-Hant": "雷法魔宗",
+          "en-US": "Thunder Arts Demon Sect"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "引雷淬体",
+          "zh-Hant": "引雷淬體",
+          "en-US": "Lightning Tempering"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "驭兽阵法",
+          "zh-Hant": "馭獸陣法",
+          "en-US": "Beast-Taming Formation"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "强权执法",
+          "zh-Hant": "強權執法",
+          "en-US": "Enforcement by Might"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "朔北巨擘",
+          "zh-Hant": "朔北巨擘",
+          "en-US": "Shuobei Giant"
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "propHoverTip": {
+      "zh-Hans": "骸谷",
+      "zh-Hant": "骸谷",
+      "en-US": "Bone Valley"
+    },
+    "sectName": {
+      "zh-Hans": "骸谷",
+      "zh-Hant": "骸谷",
+      "en-US": "Bone Valley"
+    },
+    "sectPrompt": {
+      "zh-Hans": "一处位于死亡之地的神秘宗门。在朔北道的传说中，那里堆满了人类、妖兽的骸骨，骸谷修士能驱使枯骨、幽魂作战，手段阴森可怖。寻常修士连靠近其领地的勇气都没有。",
+      "zh-Hant": "一處位於死亡之地的神秘宗門。在朔北道的傳說中，那裡堆滿了人類、妖獸的骸骨，骸谷修士能驅使枯骨、幽魂作戰，手段陰森可怖。尋常修士連靠近其領地的勇氣都沒有。",
+      "en-US": "A mysterious sect located in a land of death. Legends in the Shuobei Circuit say that it is piled high with the bones of humans and Monster Beasts. Bone Valley cultivators can command dry bones and wandering souls in battle, their methods grim and terrifying. Ordinary cultivators do not even dare approach its territory."
+    },
+    "join_quest_id": 0,
+    "align_type": 2,
+    "short_name": "骸",
+    "element_ids": [
+      5
+    ],
+    "region_text": "乾北道",
+    "join_realm_id": 2,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      5
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 198,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 0,
+    "scriptorium_low_npc_id": 0,
+    "scriptorium_high_npc_id": 0,
+    "story_text": "隐匿于万骨深渊的神秘宗门，修习禁术与傀儡之道。",
+    "feature_text": "暗系功法为主，傀儡术和禁术独树一帜。神秘莫测，行事诡异。",
+    "intro_bg_scene_id": 198,
+    "exit_return_space_id": 130,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": false,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "骸骨秘宗",
+          "zh-Hant": "骸骨秘宗",
+          "en-US": "Bone Secret Sect"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "幽魂术法",
+          "zh-Hant": "幽魂術法",
+          "en-US": "Nether Soul Arts"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "地下峡谷",
+          "zh-Hant": "地下峽谷",
+          "en-US": "Underground Gorge"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "阴森诡秘",
+          "zh-Hant": "陰森詭秘",
+          "en-US": "Sinister and Uncanny"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "死地传承",
+          "zh-Hant": "死地傳承",
+          "en-US": "Legacy of the Dead Ground"
+        }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "propHoverTip": {
+      "zh-Hans": "世乐合欢",
+      "zh-Hant": "世樂合歡",
+      "en-US": "Shile Hehuan"
+    },
+    "sectName": {
+      "zh-Hans": "世乐合欢",
+      "zh-Hant": "世樂合歡",
+      "en-US": "Shile Hehuan"
+    },
+    "sectPrompt": {
+      "zh-Hans": "朔北道最富庶、最令人向往的“销金窟”，也是最大的情报交易中心。表面上歌舞升平，是修士们寻欢作乐的天堂，但精明的人都知道，那温柔乡的背后，隐藏着能吞噬一切的无形罗网。",
+      "zh-Hant": "朔北道最富庶、最令人嚮往的“銷金窟”，也是最大的情報交易中心。表面上歌舞昇平，是修士們尋歡作樂的天堂，但精明的人都知道，那溫柔鄉的背後，隱藏著能吞噬一切的無形羅網。",
+      "en-US": "The richest and most coveted \"Gold Sales Cave\" in Shuobei Road is also the largest information trading center. On the surface, it is a paradise for monks to enjoy themselves with singing and dancing, but astute people know that behind the gentle countryside, there is an invisible trap that can swallow everything."
+    },
+    "join_quest_id": 0,
+    "align_type": 3,
+    "short_name": "世",
+    "element_ids": [
+      2
+    ],
+    "region_text": "乾北道",
+    "join_realm_id": 2,
+    "join_alignment_min": -9999,
+    "join_alignment_max": 9999,
+    "unlock_scene_id": 0,
+    "join_ceremony_video_id": 0,
+    "skill_element_ids": [
+      2
+    ],
+    "skill_tendency_text_id": 0,
+    "headquarters_scene_id": 199,
+    "subordinate_scene_ids": [
+      0
+    ],
+    "master_npc_id": 0,
+    "scriptorium_low_npc_id": 0,
+    "scriptorium_high_npc_id": 0,
+    "story_text": "以音律和幻术闻名的中立宗门，门下弟子多才多艺。",
+    "feature_text": "幻系功法为主，以音律入道。门风开放，交友广泛。",
+    "intro_bg_scene_id": 199,
+    "exit_return_space_id": 130,
+    "is_branch_initial": false,
+    "branch_initial_scene_id": 0,
+    "branch_upgrade_quest_id": 0,
+    "show_in_overview": false,
+    "sectTagList": [
+      {
+        "colorIndex": 0,
+        "desc": {
+          "zh-Hans": "永夜水乡",
+          "zh-Hant": "永夜水鄉",
+          "en-US": "Eternal Night Waterlands"
+        }
+      },
+      {
+        "colorIndex": 1,
+        "desc": {
+          "zh-Hans": "双修幻术",
+          "zh-Hant": "雙修幻術",
+          "en-US": "Dual Cultivation Illusion Art"
+        }
+      },
+      {
+        "colorIndex": 2,
+        "desc": {
+          "zh-Hans": "情报黑市",
+          "zh-Hant": "情報黑市",
+          "en-US": "Intelligence Black Market"
+        }
+      },
+      {
+        "colorIndex": 3,
+        "desc": {
+          "zh-Hans": "享乐仙门",
+          "zh-Hant": "享樂仙門",
+          "en-US": "Worldly Pleasure Sect"
+        }
+      },
+      {
+        "colorIndex": 4,
+        "desc": {
+          "zh-Hans": "销金秘境",
+          "zh-Hant": "銷金秘境",
+          "en-US": "Gold-Draining Secret Realm"
+        }
+      }
+    ]
+  }
+]

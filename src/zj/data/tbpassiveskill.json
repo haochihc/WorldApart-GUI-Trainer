@@ -1,0 +1,1870 @@
+[
+  {
+    "id": 101,
+    "name": {
+      "zh-Hans": "青阳剑法",
+      "zh-Hant": "青陽劍法",
+      "en-US": "Azure Sun Sword Art"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "<#65e7be>青阳剑气</color>每层提高<#65e7be>3%</color>命中，上限10层。部分功法消耗<#65e7be>青阳剑气</color>，获得强化。",
+      "zh-Hant": "<#65e7be>青陽劍氣</color>每層提高<#65e7be>3%</color>命中，上限10層。部分功法消耗<#65e7be>青陽劍氣</color>，獲得強化。",
+      "en-US": "<#65e7be>Azure Sun Blade Qi</color> increases Accuracy by <#65e7be>3%</color> per stack, up to 10 stacks. Some Arts consume <#65e7be>Azure Sun Blade Qi</color> to gain enhancements."
+    },
+    "icon": 28,
+    "element": 2,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "<#65e7be>青阳剑气</color>每层提高<#65e7be>3%</color>命中。部分功法消耗<#65e7be>青阳剑气</color>，获得强化。",
+      "zh-Hant": "<#65e7be>青陽劍氣</color>每層提高<#65e7be>3%</color>命中。部分功法消耗<#65e7be>青陽劍氣</color>，獲得強化。",
+      "en-US": "<#65e7be>Azure Sun Blade Qi</color> increases Accuracy by <#65e7be>3%</color> per stack. Some Arts consume <#65e7be>Azure Sun Blade Qi</color> to gain enhancements."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前<#65e7be>剑气</color>：{0}/{1}层",
+      "zh-Hant": "當前<#65e7be>劍氣</color>：{0}/{1}層",
+      "en-US": "Current <#65e7be>Sword Qi</color>: {0}/{1} Stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          101,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_QingYuanSwordAura",
+    "skill_tier": 1,
+    "battle_art_icon": "battle10",
+    "companion_id": 0,
+    "item_id": 31010,
+    "sect_id": 4,
+    "init_skills": [
+      101,
+      106
+    ],
+    "sub_passives": [
+      {
+        "element_id": 2,
+        "element_count": 10,
+        "passive_skill_id": 0,
+        "skill_id": 12004
+      },
+      {
+        "element_id": 2,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 12005
+      },
+      {
+        "element_id": 2,
+        "element_count": 30,
+        "passive_skill_id": 0,
+        "skill_id": 12006
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 102,
+    "name": {
+      "zh-Hans": "沧溟真诀",
+      "zh-Hant": "滄溟真訣",
+      "en-US": "Vast Sea True Scripture"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "首次或连续使用不同水系招式积累<#578fcb>沧流</color>，<#578fcb>4</color>层<#578fcb>沧流</color>复演本次释放的水系技能。",
+      "zh-Hant": "首次或連續使用不同水系招式積累<#578fcb>滄流</color>，<#578fcb>4</color>層<#578fcb>滄流</color>複演本次釋放的水系技能。",
+      "en-US": "The first time, and each time you keep using different Water Element moves in a row, accumulate <#578fcb>Cangliu</color>. At <#578fcb>4</color> stacks of <#578fcb>Cangliu</color>, repeat the Water Element skill just cast."
+    },
+    "icon": 29,
+    "element": 3,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "连续使用不同水系招式积累<#578fcb>沧流</color>，<#578fcb>4</color>层<#578fcb>沧流</color>，复演本次水系功法。",
+      "zh-Hant": "連續使用不同水系招式積累<#578fcb>滄流</color>，<#578fcb>4</color>層<#578fcb>滄流</color>，複演本次水系功法。",
+      "en-US": "Keep using different Water Element moves in a row to accumulate <#578fcb>Cangliu</color>. At <#578fcb>4</color> stacks of <#578fcb>Cangliu</color>, repeat this Water Element Art."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前<#578fcb>沧流</color>：{0}/{1}层",
+      "zh-Hant": "當前<#578fcb>滄流</color>：{0}/{1}層",
+      "en-US": "Current <#578fcb>Cangliu</color>: {0}/{1} Stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          102,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_WaterFlowShadow",
+    "skill_tier": 1,
+    "battle_art_icon": "battle01",
+    "companion_id": 0,
+    "item_id": 31020,
+    "sect_id": 1,
+    "init_skills": [
+      201,
+      205
+    ],
+    "sub_passives": [
+      {
+        "element_id": 3,
+        "element_count": 10,
+        "passive_skill_id": 0,
+        "skill_id": 12007
+      },
+      {
+        "element_id": 3,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 12008
+      },
+      {
+        "element_id": 3,
+        "element_count": 30,
+        "passive_skill_id": 0,
+        "skill_id": 12009
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 103,
+    "name": {
+      "zh-Hans": "烬魂诀",
+      "zh-Hant": "燼魂訣",
+      "en-US": "Cinder Soul Art"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "火伤命中破韧或生命低于<#f3544c>30.0%</color>的目标，增伤<#f3544c>30.0%</color>，每层<#f3544c>灼烧</color>再增<#f3544c>4.5%</color>。当<#f3544c>灼烧</color>燃尽，会留下等量<#f3544c>灰烬</color>。",
+      "zh-Hant": "火傷命中破韌或生命低於<#f3544c>30.0%</color>的目標，增傷<#f3544c>30.0%</color>，每層<#f3544c>灼燒</color>再增<#f3544c>4.5%</color>。當<#f3544c>灼燒</color>燃盡，會留下等量<#f3544c>灰燼</color>。",
+      "en-US": "Fire damage hitting a target that is Broken or below <#f3544c>30.0%</color> Health gains <#f3544c>30.0%</color> increased damage, and each stack of <#f3544c>Burn</color> adds a further <#f3544c>4.5%</color>. When <#f3544c>Burn</color> burns out, it leaves an equal amount of <#f3544c>Ash</color> behind."
+    },
+    "icon": 30,
+    "element": 4,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "火伤命中破韧或生命低于<#f3544c>30.0%</color>的目标，增伤<#f3544c>30.0%</color>，每层<#f3544c>灼烧</color>再增<#f3544c>4.5%</color>。",
+      "zh-Hant": "火傷命中破韌或生命低於<#f3544c>30.0%</color>的目標，增傷<#f3544c>30.0%</color>，每層<#f3544c>灼燒</color>再增<#f3544c>4.5%</color>。",
+      "en-US": "Fire damage hitting a target that is Broken or below <#f3544c>30.0%</color> Health gains <#f3544c>30.0%</color> increased damage, and each stack of <#f3544c>Burn</color> adds a further <#f3544c>4.5%</color>."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "目标<#f3544c>灼烧</color>：{0}/{1}层",
+      "zh-Hant": "目標<#f3544c>灼燒</color>：{0}/{1}層",
+      "en-US": "Target <#f3544c>Burn</color>: {0}/{1} Stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          103,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_WorldFire",
+    "skill_tier": 1,
+    "battle_art_icon": "battle02",
+    "companion_id": 0,
+    "item_id": 31030,
+    "sect_id": 2,
+    "init_skills": [
+      301,
+      303
+    ],
+    "sub_passives": [
+      {
+        "element_id": 4,
+        "element_count": 10,
+        "passive_skill_id": 0,
+        "skill_id": 12010
+      },
+      {
+        "element_id": 4,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 12011
+      },
+      {
+        "element_id": 4,
+        "element_count": 30,
+        "passive_skill_id": 0,
+        "skill_id": 12012
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 104,
+    "name": {
+      "zh-Hans": "磐甲生怒诀",
+      "zh-Hant": "磐甲生怒訣",
+      "en-US": "Stone Armor Rage Art"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "土系施法激活1回合<#d29b5e>岩甲</color>，期间回合末获得5点<#d29b5e>岩怒</color>，受击获得10点；每点<#d29b5e>岩怒</color>减伤0.4%，上限120点。",
+      "zh-Hant": "土系施法啟動1回合<#d29b5e>岩甲</color>，期間回合末獲得5點<#d29b5e>岩怒</color>，受擊獲得10點；每點<#d29b5e>岩怒</color>減傷0.4%，上限120點。",
+      "en-US": "Casting an Earth Art activates <#d29b5e>Stoneguard</color> for 1 turn; during it you gain 5 <#d29b5e>Stone Wrath</color> at the end of the turn and 10 when hit. Each point of <#d29b5e>Stone Wrath</color> gives 0.4% damage reduction, up to 120 points."
+    },
+    "icon": 31,
+    "element": 5,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "土系施法激活<#d29b5e>岩甲</color>，回合末和受击获得<#d29b5e>岩怒</color>，每点<#d29b5e>岩怒</color>减伤0.4%。",
+      "zh-Hant": "土系施法啟動<#d29b5e>岩甲</color>，回合末和受擊獲得<#d29b5e>岩怒</color>，每點<#d29b5e>岩怒</color>減傷0.4%。",
+      "en-US": "Casting an Earth Art activates <#d29b5e>Stoneguard</color>; gain <#d29b5e>Stone Wrath</color> at the end of the turn and when hit, and each point of <#d29b5e>Stone Wrath</color> gives 0.4% damage reduction."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前<#d29b5e>岩怒</color>：{0}/{1}点",
+      "zh-Hant": "當前<#d29b5e>岩怒</color>：{0}/{1}點",
+      "en-US": "Current <#d29b5e>Stone Wrath</color>: {0}/{1} Points"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          104,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_RockSolid",
+    "skill_tier": 1,
+    "battle_art_icon": "battle03",
+    "companion_id": 0,
+    "item_id": 31040,
+    "sect_id": 3,
+    "init_skills": [
+      401,
+      402
+    ],
+    "sub_passives": [
+      {
+        "element_id": 5,
+        "element_count": 10,
+        "passive_skill_id": 0,
+        "skill_id": 12013
+      },
+      {
+        "element_id": 5,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 12014
+      },
+      {
+        "element_id": 5,
+        "element_count": 30,
+        "passive_skill_id": 0,
+        "skill_id": 12015
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 105,
+    "name": {
+      "zh-Hans": "金魄显尊诀",
+      "zh-Hant": "金魄顯尊訣",
+      "en-US": "Golden Soul Manifest-Venerable Art"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "金系施法获得1层<#f1ae3c>金魄</color>，每层提高<#f1ae3c>3.4%</color>金系暴击率，上限10层。暴击清空<#f1ae3c>金魄</color>并召唤金尊，持续3回合，暴击率提高<#f1ae3c>1.9%</color>。施法后，金尊46.3%发动追击，玩家暴击必追击，造成<#f1ae3c>60%</color>攻击力金系伤害。",
+      "zh-Hant": "金系施法獲得1層<#f1ae3c>金魄</color>，每層提高<#f1ae3c>3.4%</color>金系暴擊率，上限10層。暴擊清空<#f1ae3c>金魄</color>並召喚金尊，持續3回合，暴擊率提高<#f1ae3c>1.9%</color>。施法後，金尊46.3%發動追擊，玩家暴擊必追擊，造成<#f1ae3c>60%</color>攻擊力金系傷害。",
+      "en-US": "Casting a Metal Art grants 1 stack of <#f1ae3c>Golden Soul</color>, each stack increasing Metal Critical Hit Rate by <#f1ae3c>3.4%</color>, up to 10 stacks. A critical hit clears <#f1ae3c>Golden Soul</color> and summons Golden Wrath for 3 turns, increasing Critical Hit Rate by <#f1ae3c>1.9%</color>. After casting, Golden Wrath has a 46.3% chance to launch a follow-up attack — guaranteed on your critical hits — dealing <#f1ae3c>60%</color> of Attack as Metal damage."
+    },
+    "icon": 32,
+    "element": 1,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "金系施法回1<#f1ae3c>金魄</color>，每层提高<#f1ae3c>3.4%</color>暴击率；暴击清空<#f1ae3c>金魄</color>并召唤金尊，概率追击。",
+      "zh-Hant": "金系施法回1<#f1ae3c>金魄</color>，每層提高<#f1ae3c>3.4%</color>暴擊率；暴擊清空<#f1ae3c>金魄</color>並召喚金尊，機率追擊。",
+      "en-US": "Casting a Metal Art restores 1 <#f1ae3c>Golden Soul</color>, and each stack increases Critical Hit Rate by <#f1ae3c>3.4%</color>; a critical hit clears <#f1ae3c>Golden Soul</color>, summons Golden Wrath, and may trigger a follow-up attack."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前<#f1ae3c>金魄</color>：{0}/{1}层",
+      "zh-Hant": "當前<#f1ae3c>金魄</color>：{0}/{1}層",
+      "en-US": "Current <#f1ae3c>Golden Soul</color>: {0}/{1} Stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          105,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_RockGlory",
+    "skill_tier": 1,
+    "battle_art_icon": "battle04",
+    "companion_id": 0,
+    "item_id": 31000,
+    "sect_id": 5,
+    "init_skills": [
+      501,
+      504
+    ],
+    "sub_passives": [
+      {
+        "element_id": 1,
+        "element_count": 10,
+        "passive_skill_id": 0,
+        "skill_id": 12001
+      },
+      {
+        "element_id": 1,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 12002
+      },
+      {
+        "element_id": 1,
+        "element_count": 30,
+        "passive_skill_id": 0,
+        "skill_id": 12003
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 106,
+    "name": {
+      "zh-Hans": "青元化生",
+      "zh-Hant": "青元化生",
+      "en-US": "Azure Origin Transmutation"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "木系施法得2层<color=#65e7be>枯荣剑意</color>（基础上限10）。<color=#65e7be>青阳剑气</color>等量转为<color=#65e7be>剑意</color>，可代付<color=#65e7be>剑气</color>消耗，每次最多5层。本回合施放木系功法后，每层<color=#65e7be>剑意</color>使自身回合末回复0.25%最大生命、木系功法吸血+1.52%。",
+      "zh-Hant": "木系施法得2层<color=#65e7be>枯荣剑意</color>（基础上限10）。<color=#65e7be>青阳剑气</color>等量转为<color=#65e7be>剑意</color>，可代付<color=#65e7be>剑气</color>消耗，每次最多5层。本回合施放木系功法后，每层<color=#65e7be>剑意</color>使自身回合末回复0.25%最大生命、木系功法吸血+1.52%。",
+      "en-US": "木系施法得2层<color=#65e7be>枯荣剑意</color>（基础上限10）。<color=#65e7be>青阳剑气</color>等量转为<color=#65e7be>剑意</color>，可代付<color=#65e7be>剑气</color>消耗，每次最多5层。本回合施放木系功法后，每层<color=#65e7be>剑意</color>使自身回合末回复0.25%最大生命、木系功法吸血+1.52%。"
+    },
+    "icon": 33,
+    "element": 2,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "木系施法得2<color=#65e7be>剑意</color>（上限10）。本回合施放木系功法，每层<color=#65e7be>剑意</color>回合末回复0.25%最大生命、木系吸血+1.52%。<color=#65e7be>剑气</color>转<color=#65e7be>剑意</color>，可代付<color=#65e7be>剑气</color>消耗，每次最多5层。",
+      "zh-Hant": "木系施法得2<color=#65e7be>剑意</color>（上限10）。本回合施放木系功法，每层<color=#65e7be>剑意</color>回合末回复0.25%最大生命、木系吸血+1.52%。<color=#65e7be>剑气</color>转<color=#65e7be>剑意</color>，可代付<color=#65e7be>剑气</color>消耗，每次最多5层。",
+      "en-US": "木系施法得2<color=#65e7be>剑意</color>（上限10）。本回合施放木系功法，每层<color=#65e7be>剑意</color>回合末回复0.25%最大生命、木系吸血+1.52%。<color=#65e7be>剑气</color>转<color=#65e7be>剑意</color>，可代付<color=#65e7be>剑气</color>消耗，每次最多5层。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "<color=#65e7be>枯荣剑意</color>：{0}/{1}层",
+      "zh-Hant": "<color=#65e7be>枯榮劍意</color>：{0}/{1}層",
+      "en-US": "<color=#65e7be>Withered and Flourishing Sword Intent</color>: {0}/{1} layers"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          214,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_MuJinCore",
+    "skill_tier": 2,
+    "battle_art_icon": "battle05",
+    "companion_id": 0,
+    "item_id": 31110,
+    "sect_id": 4,
+    "init_skills": [
+      603,
+      602
+    ],
+    "sub_passives": [
+      {
+        "element_id": 2,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 13004
+      },
+      {
+        "element_id": 2,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 13005
+      },
+      {
+        "element_id": 2,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 13006
+      }
+    ],
+    "combat_power": 300,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 107,
+    "name": {
+      "zh-Hans": "万川养势",
+      "zh-Hant": "萬川養勢",
+      "en-US": "Myriad Rivers Gather Might"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "水系施法、功法造成水伤各得1层<color=#578fcb>沧流</color>；本心法每个自身回合基础最多产3层，持有上限15。每层伤害加成+0.57%、治疗+2.29%。",
+      "zh-Hant": "水系施法、功法造成水伤各得1层<color=#578fcb>沧流</color>；本心法每个自身回合基础最多产3层，持有上限15。每层伤害加成+0.57%、治疗+2.29%。",
+      "en-US": "水系施法、功法造成水伤各得1层<color=#578fcb>沧流</color>；本心法每个自身回合基础最多产3层，持有上限15。每层伤害加成+0.57%、治疗+2.29%。"
+    },
+    "icon": 34,
+    "element": 3,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "水系施法、命中各得1<color=#578fcb>沧流</color>；本心法每个自身回合基础最多产3层（上限15）。每层增伤0.57%、治疗+2.29%。",
+      "zh-Hant": "水系施法、命中各得1<color=#578fcb>沧流</color>；本心法每个自身回合基础最多产3层（上限15）。每层增伤0.57%、治疗+2.29%。",
+      "en-US": "水系施法、命中各得1<color=#578fcb>沧流</color>；本心法每个自身回合基础最多产3层（上限15）。每层增伤0.57%、治疗+2.29%。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "<color=#578fcb>沧流</color>：{0}/{1}层",
+      "zh-Hant": "<color=#578fcb>滄流</color>：{0}/{1}層",
+      "en-US": "<color=#578fcb>Cangliu</color>: {0}/{1} layers"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          221,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_WaterRoundGrowth",
+    "skill_tier": 2,
+    "battle_art_icon": "battle06",
+    "companion_id": 0,
+    "item_id": 31120,
+    "sect_id": 1,
+    "init_skills": [
+      108,
+      109
+    ],
+    "sub_passives": [
+      {
+        "element_id": 3,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 13007
+      },
+      {
+        "element_id": 3,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 13008
+      },
+      {
+        "element_id": 3,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 13009
+      }
+    ],
+    "combat_power": 300,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 113,
+    "name": {
+      "zh-Hans": "聚尘成锋",
+      "zh-Hant": "聚塵成鋒",
+      "en-US": "Dust Wrought to Edge"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "金系功法施放、暴击各得1层<color=#f1ae3c>百炼金魄</color>（基础上限30），每层暴击率+1.27%。<color=#f1ae3c>金魄</color>等量转为<color=#f1ae3c>百炼金魄</color>，并可代付<color=#f1ae3c>金魄</color>消耗。",
+      "zh-Hant": "金系功法施放、暴击各得1层<color=#f1ae3c>百炼金魄</color>（基础上限30），每层暴击率+1.27%。<color=#f1ae3c>金魄</color>等量转为<color=#f1ae3c>百炼金魄</color>，并可代付<color=#f1ae3c>金魄</color>消耗。",
+      "en-US": "金系功法施放、暴击各得1层<color=#f1ae3c>百炼金魄</color>（基础上限30），每层暴击率+1.27%。<color=#f1ae3c>金魄</color>等量转为<color=#f1ae3c>百炼金魄</color>，并可代付<color=#f1ae3c>金魄</color>消耗。"
+    },
+    "icon": 35,
+    "element": 1,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "金系施法、暴击各得1<color=#f1ae3c>百炼金魄</color>（上限30），每层暴击率+1.27%。<color=#f1ae3c>金魄</color>等量转为<color=#f1ae3c>百炼金魄</color>，并可代付<color=#f1ae3c>金魄</color>消耗。",
+      "zh-Hant": "金系施法、暴击各得1<color=#f1ae3c>百炼金魄</color>（上限30），每层暴击率+1.27%。<color=#f1ae3c>金魄</color>等量转为<color=#f1ae3c>百炼金魄</color>，并可代付<color=#f1ae3c>金魄</color>消耗。",
+      "en-US": "金系施法、暴击各得1<color=#f1ae3c>百炼金魄</color>（上限30），每层暴击率+1.27%。<color=#f1ae3c>金魄</color>等量转为<color=#f1ae3c>百炼金魄</color>，并可代付<color=#f1ae3c>金魄</color>消耗。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "<color=#f1ae3c>百炼金魄</color>：{0}/{1}层",
+      "zh-Hant": "<color=#f1ae3c>百煉金魄</color>：{0}/{1}層",
+      "en-US": "<color=#f1ae3c>Hundred-Forged Golden Essence</color>: {0}/{1} layers"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          228,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_AllMetalDustCore",
+    "skill_tier": 2,
+    "battle_art_icon": "battle07",
+    "companion_id": 0,
+    "item_id": 31100,
+    "sect_id": 5,
+    "init_skills": [
+      701,
+      702
+    ],
+    "sub_passives": [
+      {
+        "element_id": 1,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 13001
+      },
+      {
+        "element_id": 1,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 13002
+      },
+      {
+        "element_id": 1,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 13003
+      }
+    ],
+    "combat_power": 300,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 114,
+    "name": {
+      "zh-Hans": "焚血破罡",
+      "zh-Hant": "焚血破罡",
+      "en-US": "Blood-Burning Gangbreaker"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "每损失1%生命，火系破韧效率约+0.14%。功法攻击<color=#f3544c>灼烧</color>目标，非弱点/弱点削韧按80%/120%结算。火系功法命中已破韧目标，追加实际伤害22.68%的火系真伤。<color=#f3544c>灼烧</color>上限5层，燃尽留等量<color=#f3544c>灰烬</color>1回合。",
+      "zh-Hant": "每损失1%生命，火系破韧效率约+0.14%。功法攻击<color=#f3544c>灼烧</color>目标，非弱点/弱点削韧按80%/120%结算。火系功法命中已破韧目标，追加实际伤害22.68%的火系真伤。<color=#f3544c>灼烧</color>上限5层，燃尽留等量<color=#f3544c>灰烬</color>1回合。",
+      "en-US": "每损失1%生命，火系破韧效率约+0.14%。功法攻击<color=#f3544c>灼烧</color>目标，非弱点/弱点削韧按80%/120%结算。火系功法命中已破韧目标，追加实际伤害22.68%的火系真伤。<color=#f3544c>灼烧</color>上限5层，燃尽留等量<color=#f3544c>灰烬</color>1回合。"
+    },
+    "icon": 36,
+    "element": 4,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "每损失1%生命，火系破韧效率约+0.14%。攻击<color=#f3544c>灼烧</color>目标，非弱点/弱点削韧按80%/120%结算；火系功法命中破韧目标，追加该次伤害22.68%的火系真伤。<color=#f3544c>灼烧</color>燃尽留<color=#f3544c>灰烬</color>1回合。",
+      "zh-Hant": "每损失1%生命，火系破韧效率约+0.14%。攻击<color=#f3544c>灼烧</color>目标，非弱点/弱点削韧按80%/120%结算；火系功法命中破韧目标，追加该次伤害22.68%的火系真伤。<color=#f3544c>灼烧</color>燃尽留<color=#f3544c>灰烬</color>1回合。",
+      "en-US": "每损失1%生命，火系破韧效率约+0.14%。攻击<color=#f3544c>灼烧</color>目标，非弱点/弱点削韧按80%/120%结算；火系功法命中破韧目标，追加该次伤害22.68%的火系真伤。<color=#f3544c>灼烧</color>燃尽留<color=#f3544c>灰烬</color>1回合。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "<color=#f3544c>已损生命</color>：{0}%",
+      "zh-Hant": "<color=#f3544c>已損生命</color>：{0}%",
+      "en-US": "<color=#f3544c>Health lost</color>: {0}%"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          247,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_FireBreakCore",
+    "skill_tier": 2,
+    "battle_art_icon": "battle08",
+    "companion_id": 0,
+    "item_id": 31130,
+    "sect_id": 2,
+    "init_skills": [
+      801,
+      812
+    ],
+    "sub_passives": [
+      {
+        "element_id": 4,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 13011
+      },
+      {
+        "element_id": 4,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 13012
+      },
+      {
+        "element_id": 4,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 13010
+      }
+    ],
+    "combat_power": 300,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 1005,
+    "name": {
+      "zh-Hans": "危崖心",
+      "zh-Hant": "危崖心",
+      "en-US": "Cliff Heart"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "土系施法得1回合<color=#d29b5e>岩甲</color>，期间受敌方攻击得10点<color=#d29b5e>岩怒</color>、自身回合末得5点（上限120）。每点<color=#d29b5e>岩怒</color>减伤0.1%；每损失1%生命，每点减伤再约+0.0064%，功法命中追加0.5625%攻击力土系真伤（最高56.25%）。",
+      "zh-Hant": "土系施法得1回合<color=#d29b5e>岩甲</color>，期间受敌方攻击得10点<color=#d29b5e>岩怒</color>、自身回合末得5点（上限120）。每点<color=#d29b5e>岩怒</color>减伤0.1%；每损失1%生命，每点减伤再约+0.0064%，功法命中追加0.5625%攻击力土系真伤（最高56.25%）。",
+      "en-US": "土系施法得1回合<color=#d29b5e>岩甲</color>，期间受敌方攻击得10点<color=#d29b5e>岩怒</color>、自身回合末得5点（上限120）。每点<color=#d29b5e>岩怒</color>减伤0.1%；每损失1%生命，每点减伤再约+0.0064%，功法命中追加0.5625%攻击力土系真伤（最高56.25%）。"
+    },
+    "icon": 37,
+    "element": 5,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "土系施法得1回合<color=#d29b5e>岩甲</color>，期间受击得10<color=#d29b5e>岩怒</color>、自身回合末得5（上限120）。每点减伤0.1%，生命越低越强；功法命中追加土系真伤，最高56.25%攻击力。",
+      "zh-Hant": "土系施法得1回合<color=#d29b5e>岩甲</color>，期间受击得10<color=#d29b5e>岩怒</color>、自身回合末得5（上限120）。每点减伤0.1%，生命越低越强；功法命中追加土系真伤，最高56.25%攻击力。",
+      "en-US": "土系施法得1回合<color=#d29b5e>岩甲</color>，期间受击得10<color=#d29b5e>岩怒</color>、自身回合末得5（上限120）。每点减伤0.1%，生命越低越强；功法命中追加土系真伤，最高56.25%攻击力。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "<color=#d29b5e>岩怒</color>：{0}/{1}点",
+      "zh-Hant": "<color=#d29b5e>岩怒</color>：{0}/{1}點",
+      "en-US": "<color=#d29b5e>Stone Wrath</color>: {0}/{1} points"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          104,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_CanXueZengShang",
+    "skill_tier": 2,
+    "battle_art_icon": "battle09",
+    "companion_id": 0,
+    "item_id": 31140,
+    "sect_id": 3,
+    "init_skills": [
+      806,
+      808
+    ],
+    "sub_passives": [
+      {
+        "element_id": 5,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 13013
+      },
+      {
+        "element_id": 5,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 13014
+      },
+      {
+        "element_id": 5,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 13015
+      }
+    ],
+    "combat_power": 300,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 91010,
+    "name": {
+      "zh-Hans": "苇海流梭",
+      "zh-Hant": "葦海流梭",
+      "en-US": "Reed Sea Gliding Shuttle"
+    },
+    "ability_kind": 4,
+    "des": {
+      "zh-Hans": "每次出手后，速度提升2%，最多8层，持续至战斗结束。",
+      "zh-Hant": "每次出手後，速度提升2%，最多8層，持續至戰鬥結束。",
+      "en-US": "After each action, Speed increases by 2%, up to 8 stacks, lasting until the end of combat."
+    },
+    "icon": 1,
+    "element": 0,
+    "show_in_battle": 0,
+    "text_in_battle": {
+      "zh-Hans": "每次出手后，速度提升2%，最多8层，持续至战斗结束。",
+      "zh-Hant": "每次出手後，速度提升2%，最多8層，持續至戰鬥結束。",
+      "en-US": "After each action, Speed increases by 2%, up to 8 stacks, lasting until the end of combat."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_WeiHaiLiuSuo",
+    "skill_tier": 1,
+    "battle_art_icon": "",
+    "companion_id": 0,
+    "item_id": 0,
+    "init_skills": [],
+    "sub_passives": [],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 91011,
+    "name": {
+      "zh-Hans": "仿山海归心鉴",
+      "zh-Hant": "仿山海歸心鑑",
+      "en-US": "Replica Mountain-Sea Heart Mirror"
+    },
+    "ability_kind": 4,
+    "des": {
+      "zh-Hans": "生命低于30%时，防御提升10%。",
+      "zh-Hant": "生命低於30%時，防禦提升10%。",
+      "en-US": "When Health is below 30%, Defense increases by 10%."
+    },
+    "icon": 1,
+    "element": 0,
+    "show_in_battle": 0,
+    "text_in_battle": {
+      "zh-Hans": "生命低于30%时，防御提升10%。",
+      "zh-Hant": "生命低於30%時，防禦提升10%。",
+      "en-US": "When Health is below 30%, Defense increases by 10%."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_FangShanHaiGuiXinJian",
+    "skill_tier": 1,
+    "battle_art_icon": "",
+    "companion_id": 0,
+    "item_id": 0,
+    "init_skills": [],
+    "sub_passives": [],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 91012,
+    "name": {
+      "zh-Hans": "三清净瓶",
+      "zh-Hant": "三清淨瓶",
+      "en-US": "Sanqing Purifying Vase"
+    },
+    "ability_kind": 4,
+    "des": {
+      "zh-Hans": "每场战斗首次使用丹药时，该次丹药的恢复效果翻倍。每场战斗限一次。",
+      "zh-Hant": "每場戰鬥首次使用丹藥時，該次丹藥的恢復效果翻倍。每場戰鬥限一次。",
+      "en-US": "The first time a pill is used in each battle, that use's healing effect is doubled. Once per battle."
+    },
+    "icon": 1,
+    "element": 0,
+    "show_in_battle": 0,
+    "text_in_battle": {
+      "zh-Hans": "每场战斗首次使用丹药时，该次丹药的恢复效果翻倍。每场战斗限一次。",
+      "zh-Hant": "每場戰鬥首次使用丹藥時，該次丹藥的恢復效果翻倍。每場戰鬥限一次。",
+      "en-US": "The first time a pill is used in each battle, that use's healing effect is doubled. Once per battle."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_SanQingJingPing",
+    "skill_tier": 1,
+    "battle_art_icon": "",
+    "companion_id": 0,
+    "item_id": 0,
+    "init_skills": [],
+    "sub_passives": [],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 91013,
+    "name": {
+      "zh-Hans": "照心印·噬心",
+      "zh-Hant": "照心印·噬心",
+      "en-US": "Heart Mirror Seal · Heart Devour"
+    },
+    "ability_kind": 4,
+    "des": {
+      "zh-Hans": "记录玩家最近使用的技能并施加照心印；使用未被标记的技能可积累五宝共鸣。噬心兽按玩家前10次自然行动推进固定阶段技能。",
+      "zh-Hant": "記錄玩家最近使用的技能並施加照心印；使用未被標記的技能可累積五寶共鳴。噬心獸會依照玩家前10次自然行動推進固定階段技能。",
+      "en-US": "Record the player's most recently used skill and apply a Heart Reflection mark; using unmarked skills builds Five-Treasure Resonance. The Heart-Eater Beast advances through its fixed-phase skills based on the player's first 10 natural actions."
+    },
+    "icon": 1,
+    "element": 4,
+    "show_in_battle": 0,
+    "text_in_battle": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_MonsterShiXinShouHeartMark",
+    "skill_tier": 1,
+    "battle_art_icon": "",
+    "companion_id": 0,
+    "item_id": 0,
+    "init_skills": [],
+    "sub_passives": [],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 91014,
+    "name": {
+      "zh-Hans": "凌云飞梭",
+      "zh-Hant": "凌雲飛梭",
+      "en-US": "Soaring Cloud Flying Shuttle"
+    },
+    "ability_kind": 4,
+    "des": {
+      "zh-Hans": "每次出手后，速度提升2%，最多8层，持续至战斗结束。",
+      "zh-Hant": "每次出手後，速度提升2%，最多8層，持續至戰鬥結束。",
+      "en-US": "After each action, Speed increases by 2%, up to 8 stacks, lasting until the end of combat."
+    },
+    "icon": 91014,
+    "element": 0,
+    "show_in_battle": 0,
+    "text_in_battle": {
+      "zh-Hans": "每次出手后，速度提升2%，最多8层，持续至战斗结束。",
+      "zh-Hant": "每次出手後，速度提升2%，最多8層，持續至戰鬥結束。",
+      "en-US": "After each action, Speed increases by 2%, up to 8 stacks, lasting until the end of combat."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_WeiHaiLiuSuo",
+    "skill_tier": 2,
+    "battle_art_icon": "",
+    "companion_id": 0,
+    "item_id": 0,
+    "init_skills": [],
+    "sub_passives": [],
+    "combat_power": 300,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 91015,
+    "name": {
+      "zh-Hans": "山海照玄镜",
+      "zh-Hant": "山海照玄鏡",
+      "en-US": "Mountain-Sea Mystic Mirror"
+    },
+    "ability_kind": 4,
+    "des": {
+      "zh-Hans": "生命低于30%时，防御提升10%。",
+      "zh-Hant": "生命低於30%時，防禦提升10%。",
+      "en-US": "When Health is below 30%, Defense increases by 10%."
+    },
+    "icon": 91015,
+    "element": 0,
+    "show_in_battle": 0,
+    "text_in_battle": {
+      "zh-Hans": "生命低于30%时，防御提升10%。",
+      "zh-Hant": "生命低於30%時，防禦提升10%。",
+      "en-US": "When Health is below 30%, Defense increases by 10%."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_FangShanHaiGuiXinJian",
+    "skill_tier": 2,
+    "battle_art_icon": "",
+    "companion_id": 0,
+    "item_id": 0,
+    "init_skills": [],
+    "sub_passives": [],
+    "combat_power": 300,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 91016,
+    "name": {
+      "zh-Hans": "九清灵瓶",
+      "zh-Hant": "九清靈瓶",
+      "en-US": "Nine Purities Spirit Bottle"
+    },
+    "ability_kind": 4,
+    "des": {
+      "zh-Hans": "每场战斗首次使用丹药时，该次丹药的恢复效果翻倍。每场战斗限一次。",
+      "zh-Hant": "每場戰鬥首次使用丹藥時，該次丹藥的恢復效果翻倍。每場戰鬥限一次。",
+      "en-US": "The first time a pill is used in each battle, that use's healing effect is doubled. Once per battle."
+    },
+    "icon": 91016,
+    "element": 0,
+    "show_in_battle": 0,
+    "text_in_battle": {
+      "zh-Hans": "每场战斗首次使用丹药时，该次丹药的恢复效果翻倍。每场战斗限一次。",
+      "zh-Hant": "每場戰鬥首次使用丹藥時，該次丹藥的恢復效果翻倍。每場戰鬥限一次。",
+      "en-US": "The first time a pill is used in each battle, that use's healing effect is doubled. Once per battle."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "",
+      "zh-Hant": "",
+      "en-US": ""
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_SanQingJingPing",
+    "skill_tier": 2,
+    "battle_art_icon": "",
+    "companion_id": 0,
+    "item_id": 0,
+    "init_skills": [],
+    "sub_passives": [],
+    "combat_power": 300,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 900114,
+    "name": {
+      "zh-Hans": "焚血破罡",
+      "zh-Hant": "焚血破罡",
+      "en-US": "Blood-Burning Gangbreaker"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "携带该心法时，自身每损失1%生命值，提升<#FF4A4A>1%</color>火系破韧效率；火系技能对已破韧敌人额外造成<#FF4A4A>20%</color>伤害。",
+      "zh-Hant": "攜帶該心法時，自身每損失1%生命值，提升<#FF4A4A>1%</color>火系破韌效率；火系技能對已破韌敵人額外造成<#FF4A4A>20%</color>傷害。",
+      "en-US": "While carrying this Mind Art, each 1% Health you lose increases Fire Break efficiency by <#FF4A4A>1%</color>; Fire skills deal an extra <#FF4A4A>20%</color> Damage to broken enemies."
+    },
+    "icon": 36,
+    "element": 4,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "每损失1%生命，火系破韧效率+<#FF4A4A>1%</color>；对已破韧目标的火系伤害+<#FF4A4A>20%</color>",
+      "zh-Hant": "每損失1%生命，火系破韌效率+<#FF4A4A>1%</color>；對已破韌目標的火系傷害+<#FF4A4A>20%</color>",
+      "en-US": "For each 1% Health lost, Fire Break efficiency +<#FF4A4A>1%</color>; Fire Damage against broken targets +<#FF4A4A>20%</color>"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前火魔：已损生命{0}%",
+      "zh-Hant": "當前火魔：已損失生命{0}%",
+      "en-US": "Current Flamefiend: {0}% HP lost"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          248,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_NewbieFireBreakCore",
+    "skill_tier": 2,
+    "battle_art_icon": "battle08",
+    "companion_id": 0,
+    "item_id": 0,
+    "sect_id": 2,
+    "init_skills": [
+      801,
+      802
+    ],
+    "sub_passives": [],
+    "combat_power": 300,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 30210,
+    "name": {
+      "zh-Hans": "青阳剑法",
+      "zh-Hant": "青陽劍法",
+      "en-US": "Azure Sun Sword Art"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "<color=#65e7be>青阳剑气</color>每层命中+3%，上限10层；部分功法消耗<color=#65e7be>剑气</color>获得强化。",
+      "zh-Hant": "<color=#65e7be>青阳剑气</color>每层命中+3%，上限10层；部分功法消耗<color=#65e7be>剑气</color>获得强化。",
+      "en-US": "<color=#65e7be>青阳剑气</color>每层命中+3%，上限10层；部分功法消耗<color=#65e7be>剑气</color>获得强化。"
+    },
+    "icon": 28,
+    "element": 2,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "每层<color=#65e7be>青阳剑气</color>命中+3%；部分功法消耗<color=#65e7be>剑气</color>获得强化。",
+      "zh-Hant": "每层<color=#65e7be>青阳剑气</color>命中+3%；部分功法消耗<color=#65e7be>剑气</color>获得强化。",
+      "en-US": "每层<color=#65e7be>青阳剑气</color>命中+3%；部分功法消耗<color=#65e7be>剑气</color>获得强化。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前<#65e7be>剑气</color>：{0}/{1}层",
+      "zh-Hant": "當前<#65e7be>劍氣</color>：{0}/{1}層",
+      "en-US": "Current <#65e7be>Sword Qi</color>: {0}/{1} Stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          101,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_QiUpgrade30210",
+    "skill_tier": 2,
+    "battle_art_icon": "battle10",
+    "companion_id": 1,
+    "item_id": 34010,
+    "sect_id": 4,
+    "init_skills": [
+      30211,
+      30216
+    ],
+    "sub_passives": [
+      {
+        "element_id": 2,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 12004
+      },
+      {
+        "element_id": 2,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 12005
+      },
+      {
+        "element_id": 2,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 12006
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 30310,
+    "name": {
+      "zh-Hans": "沧溟真诀",
+      "zh-Hant": "滄溟真訣",
+      "en-US": "Vast Sea True Scripture"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "首次施放或连用不同水系招式得<color=#578fcb>沧流</color>；4层时复演本次水系功法。",
+      "zh-Hant": "首次施放或连用不同水系招式得<color=#578fcb>沧流</color>；4层时复演本次水系功法。",
+      "en-US": "首次施放或连用不同水系招式得<color=#578fcb>沧流</color>；4层时复演本次水系功法。"
+    },
+    "icon": 29,
+    "element": 3,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "连用不同水系招式得<color=#578fcb>沧流</color>；4层时复演本次水系功法。",
+      "zh-Hant": "连用不同水系招式得<color=#578fcb>沧流</color>；4层时复演本次水系功法。",
+      "en-US": "连用不同水系招式得<color=#578fcb>沧流</color>；4层时复演本次水系功法。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前<#578fcb>沧流</color>：{0}/{1}层",
+      "zh-Hant": "當前<#578fcb>滄流</color>：{0}/{1}層",
+      "en-US": "Current <#578fcb>Cangliu</color>: {0}/{1} Stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          102,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_QiUpgrade30310",
+    "skill_tier": 2,
+    "battle_art_icon": "battle01",
+    "companion_id": 1,
+    "item_id": 34020,
+    "sect_id": 1,
+    "init_skills": [
+      30311,
+      30315
+    ],
+    "sub_passives": [
+      {
+        "element_id": 3,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 12007
+      },
+      {
+        "element_id": 3,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 12008
+      },
+      {
+        "element_id": 3,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 12009
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 30410,
+    "name": {
+      "zh-Hans": "烬魂诀",
+      "zh-Hant": "燼魂訣",
+      "en-US": "Cinder Soul Art"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "火伤命中破韧或生命低于30%的目标，增伤30%，每层<color=#f3544c>灼烧</color>再增4.5%。<color=#f3544c>灼烧</color>燃尽留等量<color=#f3544c>灰烬</color>。",
+      "zh-Hant": "火伤命中破韧或生命低于30%的目标，增伤30%，每层<color=#f3544c>灼烧</color>再增4.5%。<color=#f3544c>灼烧</color>燃尽留等量<color=#f3544c>灰烬</color>。",
+      "en-US": "火伤命中破韧或生命低于30%的目标，增伤30%，每层<color=#f3544c>灼烧</color>再增4.5%。<color=#f3544c>灼烧</color>燃尽留等量<color=#f3544c>灰烬</color>。"
+    },
+    "icon": 30,
+    "element": 4,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "火伤命中破韧或生命低于30%的目标，增伤30%，每层<color=#f3544c>灼烧</color>再增4.5%。",
+      "zh-Hant": "火伤命中破韧或生命低于30%的目标，增伤30%，每层<color=#f3544c>灼烧</color>再增4.5%。",
+      "en-US": "火伤命中破韧或生命低于30%的目标，增伤30%，每层<color=#f3544c>灼烧</color>再增4.5%。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "目标<#f3544c>灼烧</color>：{0}/{1}层",
+      "zh-Hant": "目標<#f3544c>灼燒</color>：{0}/{1}層",
+      "en-US": "Target <#f3544c>Burn</color>: {0}/{1} Stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          103,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_QiUpgrade30410",
+    "skill_tier": 2,
+    "battle_art_icon": "battle02",
+    "companion_id": 1,
+    "item_id": 34030,
+    "sect_id": 2,
+    "init_skills": [
+      30411,
+      30413
+    ],
+    "sub_passives": [
+      {
+        "element_id": 4,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 12010
+      },
+      {
+        "element_id": 4,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 12011
+      },
+      {
+        "element_id": 4,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 12012
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 30510,
+    "name": {
+      "zh-Hans": "磐甲生怒诀",
+      "zh-Hant": "磐甲生怒訣",
+      "en-US": "Stone Armor Rage Art"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "土系施法得1回合<color=#d29b5e>岩甲</color>，期间自身回合末得5<color=#d29b5e>岩怒</color>、受击得10（上限120）。每点<color=#d29b5e>岩怒</color>减伤0.4%。",
+      "zh-Hant": "土系施法得1回合<color=#d29b5e>岩甲</color>，期间自身回合末得5<color=#d29b5e>岩怒</color>、受击得10（上限120）。每点<color=#d29b5e>岩怒</color>减伤0.4%。",
+      "en-US": "土系施法得1回合<color=#d29b5e>岩甲</color>，期间自身回合末得5<color=#d29b5e>岩怒</color>、受击得10（上限120）。每点<color=#d29b5e>岩怒</color>减伤0.4%。"
+    },
+    "icon": 31,
+    "element": 5,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "土系施法激活<color=#d29b5e>岩甲</color>，期间回合末、受击得<color=#d29b5e>岩怒</color>；每点减伤0.4%。",
+      "zh-Hant": "土系施法激活<color=#d29b5e>岩甲</color>，期间回合末、受击得<color=#d29b5e>岩怒</color>；每点减伤0.4%。",
+      "en-US": "土系施法激活<color=#d29b5e>岩甲</color>，期间回合末、受击得<color=#d29b5e>岩怒</color>；每点减伤0.4%。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前<#d29b5e>岩怒</color>：{0}/{1}点",
+      "zh-Hant": "當前<#d29b5e>岩怒</color>：{0}/{1}點",
+      "en-US": "Current <#d29b5e>Stone Wrath</color>: {0}/{1} Points"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          104,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_QiUpgrade30510",
+    "skill_tier": 2,
+    "battle_art_icon": "battle03",
+    "companion_id": 1,
+    "item_id": 34040,
+    "sect_id": 3,
+    "init_skills": [
+      30511,
+      30512
+    ],
+    "sub_passives": [
+      {
+        "element_id": 5,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 12013
+      },
+      {
+        "element_id": 5,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 12014
+      },
+      {
+        "element_id": 5,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 12015
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 30110,
+    "name": {
+      "zh-Hans": "金魄显尊诀",
+      "zh-Hant": "金魄顯尊訣",
+      "en-US": "Golden Soul Manifest-Venerable Art"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "金系施法得1<color=#f1ae3c>金魄</color>（上限10），每层金系暴击率+3.4%。暴击清空<color=#f1ae3c>金魄</color>，召唤金尊3回合并使暴击率+1.9%。施法后金尊有46.3%概率追击，玩家暴击必追击，造成60%攻击力金伤。",
+      "zh-Hant": "金系施法得1<color=#f1ae3c>金魄</color>（上限10），每层金系暴击率+3.4%。暴击清空<color=#f1ae3c>金魄</color>，召唤金尊3回合并使暴击率+1.9%。施法后金尊有46.3%概率追击，玩家暴击必追击，造成60%攻击力金伤。",
+      "en-US": "金系施法得1<color=#f1ae3c>金魄</color>（上限10），每层金系暴击率+3.4%。暴击清空<color=#f1ae3c>金魄</color>，召唤金尊3回合并使暴击率+1.9%。施法后金尊有46.3%概率追击，玩家暴击必追击，造成60%攻击力金伤。"
+    },
+    "icon": 32,
+    "element": 1,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "金系施法得1<color=#f1ae3c>金魄</color>，每层暴击率+3.4%；暴击清空<color=#f1ae3c>金魄</color>并召唤金尊，概率追击。",
+      "zh-Hant": "金系施法得1<color=#f1ae3c>金魄</color>，每层暴击率+3.4%；暴击清空<color=#f1ae3c>金魄</color>并召唤金尊，概率追击。",
+      "en-US": "金系施法得1<color=#f1ae3c>金魄</color>，每层暴击率+3.4%；暴击清空<color=#f1ae3c>金魄</color>并召唤金尊，概率追击。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前<#f1ae3c>金魄</color>：{0}/{1}层",
+      "zh-Hant": "當前<#f1ae3c>金魄</color>：{0}/{1}層",
+      "en-US": "Current <#f1ae3c>Golden Soul</color>: {0}/{1} Stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [
+      {
+        "type": 2,
+        "values": [
+          105,
+          1,
+          0
+        ]
+      }
+    ],
+    "xmlLink": "Passives/Passive_QiUpgrade30110",
+    "skill_tier": 2,
+    "battle_art_icon": "battle04",
+    "companion_id": 1,
+    "item_id": 34000,
+    "sect_id": 5,
+    "init_skills": [
+      30111,
+      30114
+    ],
+    "sub_passives": [
+      {
+        "element_id": 1,
+        "element_count": 40,
+        "passive_skill_id": 0,
+        "skill_id": 12001
+      },
+      {
+        "element_id": 1,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 12002
+      },
+      {
+        "element_id": 1,
+        "element_count": 80,
+        "passive_skill_id": 0,
+        "skill_id": 12003
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 0
+  },
+  {
+    "id": 30000,
+    "name": {
+      "zh-Hans": "万法随心",
+      "zh-Hant": "萬法隨心",
+      "en-US": "Myriad Arts Follow the Heart"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "可装配5门各五行已学功法。切换五行获得对应真意，每种最多1道，共5道，每道基础增伤8%；连续同五行施法随机失去2道真意。至少3道时，功法提供的心法资源产出+50%、消耗-50%；满5道时，功法首次有效命中主目标额外削韧，最多300点，随后失去2道真意。每学会一种对应五行功法，真意额外增伤1%，最多额外5%，功法升级不重复计数。仅在选中本心法并施放其装配功法时触发上述效果。切换至其他心法时清除真意与相生效果。",
+      "zh-Hant": "可裝配5門各五行已學功法。切換五行獲得對應真意，每種最多1道，共5道，每道基礎增傷8%；連續施展相同五行的法術會隨機失去2道真意。至少3道時，功法提供的心法資源產出+50%、消耗-50%；滿5道時，功法首次有效命中主要目標會額外削韌，最多300點，隨後失去2道真意。每學會一種對應五行功法，真意額外增傷1%，最多額外5%，功法升級不重複計數。僅在選中本心法並施放其裝配功法時觸發上述效果。切換至其他心法時清除真意與相生效果。",
+      "en-US": "可装配5门各五行已学功法。切换五行获得对应真意，每种最多1道，共5道，每道基础增伤8%；连续同五行施法随机失去2道真意。至少3道时，功法提供的心法资源产出+50%、消耗-50%；满5道时，功法首次有效命中主目标额外削韧，最多300点，随后失去2道真意。每学会一种对应五行功法，真意额外增伤1%，最多额外5%，功法升级不重复计数。仅在选中本心法并施放其装配功法时触发上述效果。切换至其他心法时清除真意与相生效果。"
+    },
+    "icon": 30000,
+    "element": 0,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "切换五行积累真意，每层增伤8%，最多5层；连续同五行施法失去2层。3层起，功法产生的心法资源增加50%、消耗降低50%；满5层，功法命中主目标额外削韧（最多300点），随后失去2层。",
+      "zh-Hant": "切換五行可累積真意，每層增傷8%，最多5層；連續施展相同五行的法術會失去2層。達到3層時，功法產生的心法資源增加50%、消耗降低50%；滿5層時，功法命中主要目標會額外削韌（最多300點），隨後失去2層。",
+      "en-US": "Switching Five Elements grants 1 stack of True Intent, increasing damage dealt by 8% per stack, up to 5 stacks. Casting with the same element consecutively removes 2 stacks. At 3 or more stacks, Arts generate 50% more Mind Art resources and consume 50% less. At 5 stacks, Arts deal additional Toughness damage to the primary target on hit (up to 300), then remove 2 stacks."
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前真意：{0}/{1}层",
+      "zh-Hant": "當前真意：{0}/{1}層",
+      "en-US": "Current True Intent: {0}/{1} stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [],
+    "xmlLink": "Passives/Passive_WanFaSuiXin",
+    "skill_tier": 1,
+    "battle_art_icon": "battle10",
+    "companion_id": 0,
+    "item_id": 0,
+    "init_skills": [],
+    "sub_passives": [
+      {
+        "element_id": 1,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 1001018
+      },
+      {
+        "element_id": 2,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 1001019
+      },
+      {
+        "element_id": 3,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 1001020
+      },
+      {
+        "element_id": 4,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 1001021
+      },
+      {
+        "element_id": 5,
+        "element_count": 20,
+        "passive_skill_id": 0,
+        "skill_id": 1001022
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 5
+  },
+  {
+    "id": 30001,
+    "name": {
+      "zh-Hans": "万法随心",
+      "zh-Hant": "萬法隨心",
+      "en-US": "Myriad Arts Follow the Heart"
+    },
+    "ability_kind": 5,
+    "des": {
+      "zh-Hans": "可装5门已学五行功法，选用本心法时仅装配功法触发：换五行得对应真意，各限1道、共5道；连用同五行随机失去2道。每道基础增伤10%，每学会1门同系功法再增1%（最多+5%，升级不计）。3道起：功法心法资源产出+50%、消耗-50%；5道：首次有效命中主目标额外削韧最多300点，随后失去2道。换心法清除真意与相生效果。",
+      "zh-Hant": "可装5门已学五行功法，选用本心法时仅装配功法触发：换五行得对应真意，各限1道、共5道；连用同五行随机失去2道。每道基础增伤10%，每学会1门同系功法再增1%（最多+5%，升级不计）。3道起：功法心法资源产出+50%、消耗-50%；5道：首次有效命中主目标额外削韧最多300点，随后失去2道。换心法清除真意与相生效果。",
+      "en-US": "可装5门已学五行功法，选用本心法时仅装配功法触发：换五行得对应真意，各限1道、共5道；连用同五行随机失去2道。每道基础增伤10%，每学会1门同系功法再增1%（最多+5%，升级不计）。3道起：功法心法资源产出+50%、消耗-50%；5道：首次有效命中主目标额外削韧最多300点，随后失去2道。换心法清除真意与相生效果。"
+    },
+    "icon": 30000,
+    "element": 0,
+    "show_in_battle": 1,
+    "text_in_battle": {
+      "zh-Hans": "换五行得真意，每道增伤10%（最多5道）；连用同五行失去2道。3道起：功法心法资源产出+50%、消耗-50%；5道：命中主目标额外削韧最多300点，随后失去2道。",
+      "zh-Hant": "换五行得真意，每道增伤10%（最多5道）；连用同五行失去2道。3道起：功法心法资源产出+50%、消耗-50%；5道：命中主目标额外削韧最多300点，随后失去2道。",
+      "en-US": "换五行得真意，每道增伤10%（最多5道）；连用同五行失去2道。3道起：功法心法资源产出+50%、消耗-50%；5道：命中主目标额外削韧最多300点，随后失去2道。"
+    },
+    "text_skillBuff_stack": {
+      "zh-Hans": "当前真意：{0}/{1}层",
+      "zh-Hant": "當前真意：{0}/{1}層",
+      "en-US": "Current True Intent: {0}/{1} stacks"
+    },
+    "script": 0,
+    "script_params": [
+      0
+    ],
+    "trigger": {
+      "type": 0,
+      "value": 0
+    },
+    "trigger_rate": 0,
+    "trigger_limit": {
+      "type": 0,
+      "value": 0
+    },
+    "affect": [],
+    "xmlLink": "Passives/Passive_WanFaSuiXinZhuJi",
+    "skill_tier": 2,
+    "battle_art_icon": "battle10",
+    "companion_id": 0,
+    "item_id": 0,
+    "init_skills": [],
+    "sub_passives": [
+      {
+        "element_id": 1,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 1001018
+      },
+      {
+        "element_id": 2,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 1001019
+      },
+      {
+        "element_id": 3,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 1001020
+      },
+      {
+        "element_id": 4,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 1001021
+      },
+      {
+        "element_id": 5,
+        "element_count": 60,
+        "passive_skill_id": 0,
+        "skill_id": 1001022
+      }
+    ],
+    "combat_power": 150,
+    "skill_slot_count": 5
+  }
+]
