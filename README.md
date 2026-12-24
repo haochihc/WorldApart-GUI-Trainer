@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.3.0-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.5.0-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,31 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.5.0 更新（2026-12-25）
+
+### 新增
+
+- **新增功能页（14 项）**：本命法宝（温养进度 / 祭炼等级 / 获得并装备）、灵宠御兽（指定阶位 / 培养免材料 / 出战气血倍率 / 技能倍率）、天象（主角回合倍率）、飞舟台（立即返程·驻守立即结算 / 物品奖励倍率 / 立即完成驻守 / 一键 +99 张全部派遣券）、共修殿（修为收益倍率 / 不消耗本月次数并显示剩余 99 次）、灵根通玄（免消耗材料）、太虚遗宫（助阵不限次数 / 免破阵匹配）、议事厅与家园营造（立即完成 / 营造材料一键补齐）
+- **新增「小游戏」页**：双修 / 炼丹 / 炼器结算、功法一键领悟、疏经导脉、刮玉、说服、丹方探索、留影三项
+- **双角色合影背景**（夜 / 昼随主题切换）+ 水墨描边风格界面；状态卡连上角色后只显示一行
+- **八音盒提示音**（完成 / 失败），右上角「音 / 静」可开关
+- **意见反馈**：填写后直接发到作者邮箱 `haochihc6@qq.com`（QQ 邮箱 SMTP 直发，带联系方式）
+- 顶部按钮：说明 / 重新连接；新增全功能悬停放大提亮
+
+### 修复
+
+- 战斗「无敌 / 一击必杀」显示生效却不生效：TeamId 偏移修正为 0xa8，并改为按运行时元数据现场解析
+- 飞舟台立即结算 / 倍率导致游戏崩溃：修正 Task 8 字节值类型传参、字典类解析、上下文句柄；兼容 BepInEx 插件占用入口
+- 直接完成当前追踪任务改直连，不再依赖扩展桥；人物属性 / NPC 属性 / 基础功能改直连
+- 共修殿开启后显示「本月剩余 0 次」→ 牌面两处调用点改指向 `mov eax,99; ret`，显示 99 次且可无限共修
+- 弹窗无边框 + 同步主界面同款合影背景（压暗/提亮），修复弹窗右侧黑边、系统白框与首次打开卡顿
+- 人物属性页文字、底部按钮、功能名可读性优化；白天模式输入框统一成宣纸白玻璃，不再出现黑块
+- 打包修复：exe 内置 `PIL.PngImagePlugin`，玻璃底/弹窗背景生成不再回退
+
+### 换新电脑
+
+- 背景图与提示音打包进 exe，首次运行自动释放到 `%LOCALAPPDATA%\BWFMod\ui` 并自动连接游戏（已模拟全新环境验证）
 
 ## 3.3.0 更新（2026-12-13）
 
@@ -99,7 +124,7 @@
 
 GUI trainer for WorldApart. **Free forever**, do not resell. Single exe, no Python / .NET / VC++ runtime needed.
 
-**3.2.0 (2026-12-12):** gathering & EXP multiplier hooks rebuilt against the current game build (and a long-standing EAX overwrite bug fixed), alchemy talent editor, photo-stage picker, bag batch-edit now skips currency / virtual items / quest items / skill books / artifacts, NPC attribute list restricted to the 9 supported stats, Chinese error messages, new default values.
+**3.5.0 (2026-12-25):** full 3.4–3.5 feature release: 14 new-feature tools (artifact / pet / weather / feitai dispatch / joint practice / root / ruin / homestead), minigame tab, photo background with ink-wash UI, music-box SFX, in-app email feedback, borderless dialogs using the main background; fixed one-hit-kill & invincibility hooks, feitai crash, joint-practice count display, instant quest completion, NPC attributes; fresh-PC ready (background & SFX embedded).\n\n**3.2.0 (2026-12-12):** gathering & EXP multiplier hooks rebuilt against the current game build (and a long-standing EAX overwrite bug fixed), alchemy talent editor, photo-stage picker, bag batch-edit now skips currency / virtual items / quest items / skill books / artifacts, NPC attribute list restricted to the 9 supported stats, Chinese error messages, new default values.
 
 Run the game, enter a save, then launch the exe as administrator.
 
