@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.5.0-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.5.6-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,19 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.5.6 更新（2026-12-25）
+
+### 修复
+
+- **任务栏不显示修改器图标**：主窗口改用 `WS_EX_APPWINDOW` 扩展样式（仅弹窗保持无边框覆盖），任务栏恢复按钮，可正常切回/预览
+- **窗口右侧 / 底部多出一大片空白区域**：恢复客户区迭代校准（抵消系统边框），窗口严格 980×864、内容铺满
+- 移除复活 NPC 选择窗的模态 `grab_set`，避免极端情况下关闭弹窗后主界面点不动
+
+### 新增
+
+- **右下角系统托盘**：左键单击 / 双击托盘图标唤出主界面（最小化后点一下即回）；右键菜单「打开主界面 / 显示背景图片（勾选态）/ 退出修改器」；退出时自动移除图标
+- **背景图片开关**：右上角【景 / 隐】按钮（音效旁）一键显示 / 隐藏合影背景，纯水墨底兜底；选择持久化到 `%LOCALAPPDATA%\BWFMod\bg_show.txt`，托盘菜单同步可切
 
 ## 3.5.0 更新（2026-12-25）
 
@@ -123,6 +136,8 @@
 ## English
 
 GUI trainer for WorldApart. **Free forever**, do not resell. Single exe, no Python / .NET / VC++ runtime needed.
+
+**3.5.6 (2026-12-25):** taskbar icon restored (WS_EX_APPWINDOW), system tray icon (left-click show, right-click menu: open / toggle background / quit), background-photo toggle (景/隐, persisted), fixed extra blank area (strict 980×864 client), removed modal grab on NPC revive picker.
 
 **3.5.0 (2026-12-25):** full 3.4–3.5 feature release: 14 new-feature tools (artifact / pet / weather / feitai dispatch / joint practice / root / ruin / homestead), minigame tab, photo background with ink-wash UI, music-box SFX, in-app email feedback, borderless dialogs using the main background; fixed one-hit-kill & invincibility hooks, feitai crash, joint-practice count display, instant quest completion, NPC attributes; fresh-PC ready (background & SFX embedded).\n\n**3.2.0 (2026-12-12):** gathering & EXP multiplier hooks rebuilt against the current game build (and a long-standing EAX overwrite bug fixed), alchemy talent editor, photo-stage picker, bag batch-edit now skips currency / virtual items / quest items / skill books / artifacts, NPC attribute list restricted to the 9 supported stats, Chinese error messages, new default values.
 
