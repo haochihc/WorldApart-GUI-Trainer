@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.5.6-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.5.7-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,12 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.5.7 更新（2026-12-25）
+
+### 修复
+
+- **最小化再点开后窗口无限变大**：Tk 还原窗口时会把系统边框（32px 横向）重新算进尺寸，无边框主窗一轮轮变大（980 → 1012 → …），内容缩在左上角、右侧/底部露出空白。现已彻底修复：还原瞬间（Map / Configure 事件）用客户区迭代校准把窗口锁回 980×864，并给最小化状态加了保护（客户区 0×0 时不参与校准）。实测连续最小化/还原、任务栏点开、托盘唤出、外部拉伸全部稳定 980×864。
 
 ## 3.5.6 更新（2026-12-25）
 
@@ -136,6 +142,8 @@
 ## English
 
 GUI trainer for WorldApart. **Free forever**, do not resell. Single exe, no Python / .NET / VC++ runtime needed.
+
+**3.5.7 (2026-12-25):** fixed window growing endlessly after minimize/restore (Tk re-applies its cached 32px frame on restore); size is now re-fitted on Map/Configure with an iconic-guard, verified stable 980×864 across repeated minimize/restore, tray wake and external resize.
 
 **3.5.6 (2026-12-25):** taskbar icon restored (WS_EX_APPWINDOW), system tray icon (left-click show, right-click menu: open / toggle background / quit), background-photo toggle (景/隐, persisted), fixed extra blank area (strict 980×864 client), removed modal grab on NPC revive picker.
 
