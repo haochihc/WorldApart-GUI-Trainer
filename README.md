@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.5.7-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.6.0-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,17 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.6.0 更新（2026-12-27）
+
+### 新版本适配（游戏 12-27 更新，build 20261227）
+
+- **全部固定地址重新抓取**：战斗无敌 / 一击必杀（AddOutputModifier / TryGetIncomingDebuffImmunity）、送礼好感倍增（AddIntimacy）、NPC 属性表（GetTotalAttr）、共修殿不消耗次数（BuildHint / Of 调用点）、本命法宝温养桩（EffectiveCount）——全部按新版本入口字节与边界重写
+- **修复双修偶发失效**：新版新增双修配置行 1000025（required_resonance=180），旧表没有 → 结算时提示「双修配置不存在」。已补全
+- **功法一键领悟修复**：新版领悟面板类挪到 `Game.UI.UPFLogic.LearnGongfa` 子命名空间、结算入口改为 `CompleteLearning`；领悟上限字段改为自动属性（`<comprehend_value_limit>k__BackingField`），读取已兼容两种命名
+- **祭炼等级提升修复**：新版 `GrantForDebug` 被游戏收紧（永远拒绝）；改直接把祭炼 id 写入组件的已解锁集合（与 Grant 成功后的存档结果一致）再刷新
+- **新增「删除背包物品」**：物品添加页每一行新增【删 除】按钮——数量框填 N 删 N 个、填 0 删全部；优先走游戏原生 Discard（与手动丢弃一致），被游戏拒绝时直接清空格子（重进存档后界面刷新、保存后彻底删除）。装备中 / 任务绑定物品由游戏自动拒绝，已装备格不会误删
+- **旧版本弹窗提醒更新**：打开旧版本修改器联网检测到新版本后，自动弹窗提示（含更新说明），一键直达网盘下载页
 
 ## 3.5.7 更新（2026-12-25）
 
