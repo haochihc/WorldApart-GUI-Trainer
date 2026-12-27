@@ -1,9 +1,9 @@
 {
-  "version": "3.6.1",
+  "version": "3.6.2",
   "date": "2026-12-27",
-  "note": "3.6.1：物品添加页新增「背包物品删除」独立分类（读取背包 → 勾选/多选/反选 → 删除选中/全部删除，去掉每行删除按钮）；新增「飞舟台：去掉驻守境界限制」（清零 TbHomeDispatch 的 needRealm/needStage，面板即时刷新，任何境界可驻守）；修复面板按钮重叠",
+  "note": "3.6.2：修复背包物品删除面板读取后无法勾选、上一页/下一页点击无反应（勾选框改为画布自绘、整行可点；翻页方法不再被页号属性覆盖；勾选状态改在主线程创建，勾选后统计即时刷新、跨页保留与反选正常）",
   "download": "https://pan.quark.cn/s/96b6f8257d73",
   "download_mirror": "https://pan.quark.cn/s/96b6f8257d73",
   "pan": "https://pan.quark.cn/s/96b6f8257d73",
-  "sha256": "67dbb77e918435cd5cfb64aa2a122187f2a5c229e5f00f8c6d6ec06ddab726d5"
+  "sha256": "1c2f18257a2bb9781a8058dcd85e4e89f8aa7b492f14da1992e6503550fb2627"
 }

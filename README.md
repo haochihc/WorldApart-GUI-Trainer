@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.6.1-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.6.2-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,13 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.6.2 更新（2026-12-27）
+
+### 修复
+
+- **背包物品删除面板：读取后无法勾选**：勾选框改为画布自绘（金色对勾），整行任意位置可点切换；勾选状态在主线程创建（后台线程只传数据），勾选/取消/反选后统计「已勾选 N 格」即时刷新，跨页勾选保留
+- **背包物品删除面板：上一页 / 下一页点击无反应**：翻页方法名与页号属性重名（页号把方法覆盖成数字导致调用报错），已拆开为独立页号 + 翻页函数；每页 16 格（8×2），翻页后仍保留已勾选项
 
 ## 3.6.1 更新（2026-12-27）
 
