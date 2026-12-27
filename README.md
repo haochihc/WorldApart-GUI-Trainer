@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.6.2-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.6.3-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,21 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.6.3 更新（2026-12-27）
+
+### 背包物品删除面板升级
+
+- **每个物品单独填删除数量**：勾选后在该行数量框填要删的个数（1 ~ 该格全部数量，超过自动按全部数量）
+- **每行「全删」选项**：勾上 = 该物品整格全部删除（数量框锁定为该格总数），也可随时取消
+- **搜索**：面板顶部新增搜索框（按物品名 / 物品 id 实时过滤），过滤结果可翻页；「清空」一键恢复全部；「反选」只作用于当前过滤结果
+- **界面防遮挡重排**：物品名按像素截断、持有数量右对齐固定列、数量框与「全删」固定列互不重叠；每行加半透明暗条 + 文字加粗描边，夜间/白天都清晰
+- 统计移到翻页行右侧：「筛出 N 格 · 共 N 格 M 件 · 勾选 K 格 · 将删 J 件」实时刷新
+
+### 修复
+
+- **同物品多堆叠按数量删除误扣其它格**：游戏原生 `Discard(itemId, n)` 在背包有多个相同物品堆叠时会每格各扣 n 个；现在仅单堆叠时走原生，多堆叠时只改目标格数量（精确删 N 个、不动其它堆叠）
+- 删除完成提示补充「共删 N 件」
 
 ## 3.6.2 更新（2026-12-27）
 
