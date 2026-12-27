@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.6.4-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.6.5-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,16 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.6.5 更新（2026-12-27）
+
+### 修复：背包物品删除提示成功但游戏里还在
+
+- **根因**：旧版整格删除只把该格 `Count/Uid` 清 0（留空壳对象在 `bag.Items` 里），又不触发背包界面刷新——数据其实改了、行囊界面重开才看得到，用户当场看到「仍然存在」，提示「成功 N 格」形同假成功
+- **整格删除**：改为主线程调用 `List<BagItem>.RemoveAt` 把该格从背包列表**真正移除**（不再留空壳）；只有单堆叠且游戏原生接受时才走原生 `Discard`
+- **按数量删除**：改该格 `Count` 字段（保留格子），验证读回值
+- **刷新提示**：游戏行囊界面是缓存渲染、不自动重绘——删除后若界面仍显示旧内容，**关掉背包再打开**（或点整理）即刷新，保存后彻底删除；提示文案已同步更新
+- 其它保持 3.6.4：每行数量/全删选项、搜索、全选当前页、防遮挡布局
 
 ## 3.6.4 更新（2026-12-27）
 
