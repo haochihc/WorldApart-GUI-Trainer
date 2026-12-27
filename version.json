@@ -1,9 +1,9 @@
 {
-  "version": "3.6.0",
+  "version": "3.6.1",
   "date": "2026-12-27",
-  "note": "3.6.0：适配游戏 12-27 新版本（build 20261227）——重抓全部固定地址（战斗无敌/一击必杀、送礼好感、共修殿次数、温养桩、NPC 属性表）；修复双修偶发失效（新增配置行 1000025）；功法一键领悟改走新版 CompleteLearning；祭炼改写组件解锁集合；新增「删除背包物品」按钮与旧版本弹窗更新提醒",
+  "note": "3.6.1：物品添加页新增「背包物品删除」独立分类（读取背包 → 勾选/多选/反选 → 删除选中/全部删除，去掉每行删除按钮）；新增「飞舟台：去掉驻守境界限制」（清零 TbHomeDispatch 的 needRealm/needStage，面板即时刷新，任何境界可驻守）；修复面板按钮重叠",
   "download": "https://pan.quark.cn/s/96b6f8257d73",
   "download_mirror": "https://pan.quark.cn/s/96b6f8257d73",
   "pan": "https://pan.quark.cn/s/96b6f8257d73",
-  "sha256": "28ffa35881026bfe0b566c04ae470b8ba8ece8c40cc85c4b9795dc2d82592f0b"
+  "sha256": "67dbb77e918435cd5cfb64aa2a122187f2a5c229e5f00f8c6d6ec06ddab726d5"
 }

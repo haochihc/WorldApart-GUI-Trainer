@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.6.0-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.6.1-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,17 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.6.1 更新（2026-12-27）
+
+### 新增
+
+- **背包物品删除（独立面板）**：物品添加页分类条「全部」右侧新增「背包物品删除」——点【读取背包】读当前背包 → 逐行勾选（多选 / 反选）→【删除选中】或【全部删除】；列表只显示名字和数量，已装备的标红且不可勾选
+- **飞舟台：去掉驻守境界限制**（新增功能页，飞舟台后面）：清零 `TbHomeDispatch` 配置行的 `needRealm / needStage`，定人选面板的「境界 元婴及以上」需求行消失、驻守按钮立即可用（面板开着也会自动刷新）；关闭按原值还原
+
+### 修复
+
+- 物品添加页不再每行带「删除」按钮（改为上面的独立面板），面板按钮/统计/翻页不重叠
 
 ## 3.6.0 更新（2026-12-27）
 
