@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.6.3-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.6.4-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,13 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.6.4 更新（2026-12-27）
+
+### 背包物品删除面板
+
+- **「全部删除」按钮改为「全选当前页」**：一键勾选当前页显示的所有物品（含搜索过滤后的当前页，已装备行自动跳过），再点一次则取消当前页勾选；配合每行数量 / 「全删」选项 / 【删除选中】使用
+- 其余保持 3.6.3：每行删除数量、每行「全删」选项、搜索过滤、防遮挡布局、多堆叠防误删
 
 ## 3.6.3 更新（2026-12-27）
 
