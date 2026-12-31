@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.7.2-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.7.3-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,15 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.7.3 更新（2026-12-31）
+
+### 新增：道途天赋：一键点亮全部节点（境界宗门页）
+
+- 一键把道途天赋里已实现的 150 个节点全部点亮（写 `talentPath.LearnedNodeIds` 集合并 NotifyChanged 刷新）
+- 已点亮：提示「已点亮 150/150 个天赋节点（本次新增 N 个）」
+
+> 备注：游戏 12-31 第 14 次更新只做战斗/飞舟台/拍卖行性能优化与世界 Boss 视频黑屏修复，无新玩法需要适配。
 
 ## 3.7.2 更新（2026-12-31）
 

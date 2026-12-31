@@ -1,9 +1,9 @@
 {
-  "version": "3.7.2",
+  "version": "3.7.3",
   "date": "2026-12-31",
-  "note": "3.7.2：新增全界面缩放——标题栏 − 100% ＋ 按钮 / Ctrl+滚轮 / Ctrl+加减号 / Ctrl+0 重置，主界面与全部弹窗的文字、控件、坐标、背景合影一起等比缩放（60%~屏幕上限），缩放偏好自动记住",
+  "note": "3.7.3：根据游戏更新新增「道途天赋：一键点亮全部节点」——境界宗门页填好即把已实现的 150 个道途天赋节点全部点亮（写 LearnedNodeIds 并刷新）；另核对 12-31 游戏更新（第14次更新）只做性能优化与视频黑屏修复，无需其他适配",
   "download": "https://pan.quark.cn/s/96b6f8257d73",
   "download_mirror": "https://pan.quark.cn/s/96b6f8257d73",
   "pan": "https://pan.quark.cn/s/96b6f8257d73",
-  "sha256": "a9359ca8882d9e13419de1a198aeb2bff89d01659c22b1bf212eb849189aa570"
+  "sha256": "b8ee1ff5e6e080e7cefa904cfaa9b85d312822eae32d4e0f29071000a270d67a"
 }
