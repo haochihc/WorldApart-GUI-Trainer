@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.7.4-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.7.5-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,16 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.7.5 更新（2026-12-31）
+
+### 界面调整
+
+- **背包物品删除页 / 人物属性页 适中放大**（比常规功能页小一档）：
+  - 背包删除：物品名 13 号加粗、持有数量 / 删除数量 / 「全删」/ 翻页 / 统计 12 号，按钮 32 高，输入框高 28、宽 60，勾选框 22px
+  - 人物属性：标签 13 号加粗、输入框 12 号（78×28）、按钮 34 高 12 号字
+- **列表每页多两行**：背包删除双栏各 10 行 → **每页 20 格**（原 16 格）；人物属性 **每页 11 行**（原 9 行，一页最多 33 项）
+- 使用说明.txt 精简：只保留今日（2026-12-31）版本更新汇总
 
 ## 3.7.4 更新（2026-12-31）
 
