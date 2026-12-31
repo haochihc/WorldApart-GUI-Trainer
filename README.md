@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.7.0-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.7.1-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,14 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.7.1 更新（2026-12-31）
+
+### 界面修复
+
+- **窗口加高**：主窗口 980x864 → 980x1008，底部按钮栏贴窗口底
+- **修复「法宝与NPC」页读取法宝 / NPC 后下面显示不完整**：NPC 列表 16 项行高收紧到一屏完整显示，不再被窗口底部截断；各分组内容底部 780px 硬截断一并解除
+- 背景合影配套改为 980x1008（白天 / 夜间双主题），弹窗背景缓存按新尺寸重建
 
 ## 3.7.0 更新（2026-12-31）
 
