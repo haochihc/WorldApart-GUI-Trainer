@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.7.3-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.7.4-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,15 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.7.4 更新（2026-12-31）
+
+### 界面放大与统一
+
+- 功能行字号放大（名称 12→14 号加粗），右侧按钮放大到 92×30、12 号字（开关 / 设置 / 配置 / 执行）
+- 行距加宽：功能页行高 39→46（基础功能页 44 行高 + 6 间距）；底栏按钮字号 +1
+- 法宝与NPC 页两列统一：同一行高 / 字号 / 按钮尺寸、同一水平线起排，不再左松右挤
+- 过长标签精简：「丹田灵气（可注入修为）」「飞舟台：立即返程 / 驻守结算」「偷窃：一次拿走全部物品」「天象系统：主角回合倍率」
 
 ## 3.7.3 更新（2026-12-31）
 
