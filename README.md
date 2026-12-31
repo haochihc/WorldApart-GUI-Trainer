@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.7.1-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.7.2-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,14 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.7.2 更新（2026-12-31）
+
+### 新增：全界面缩放
+
+- 标题栏新增「− 100% ＋」缩放按钮：整界面（主界面 + 全部弹窗）的文字、控件、坐标、背景合影一起等比缩放，不是只改窗口大小
+- 范围 60% ~ 当前屏幕可放下的上限；Ctrl + 鼠标滚轮、Ctrl + ＋/－ 也可缩放，Ctrl + 0 重置 100%（点中间百分比按钮同样重置）
+- 缩放偏好自动保存，下次启动保持
 
 ## 3.7.1 更新（2026-12-31）
 
