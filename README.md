@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.6.5-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.7.0-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,24 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.7.0 更新（2026-12-31）
+
+### 游戏 12-31 更新 · 全功能适配
+
+- **指纹与固定地址全部重抓**：build.json / combat_hooks.json / npc_hooks.json 更新到新构建（GameAssembly `d23a05b8…`、metadata `0afd2ed5…`）
+- 战斗无敌 / 一击必杀：AddOutputModifier / TryGetIncomingDebuffImmunity 新 RVA（序言字节一致，实测安装→还原）
+- 送礼满好感：AddIntimacy 新 RVA `0x190d760`（16 字节序言一致）
+- NPC 属性：GetTotalAttr/1 新 RVA `0x1ab1090`
+- 共修殿不消耗次数：get_Receipt 反射定位 + 剩余次数调用点（BuildHint / Of）新地址（实测开→关）
+- 温养 / 祭炼 / 背包 / 小游戏 / 双修配置表（运行时与静态一致）均核验通过
+
+### 新增 / 调整（用户反馈）
+
+- **宗门贡献点**（境界宗门页）：填数值点【设置】即可直接设置宗门贡献
+- **丹田灵气**（原「灵气储备」，状态页）：名称对齐游戏内「丹田灵气」，可注入修为
+- **偷窃不降低道德**（新增功能页）：开启后偷窃成功不再扣善恶值（补丁 `ApplyStealSuccessAlignment`，关闭按原字节还原）
+- **偷窃：一次拿走该 NPC 全部物品**（新增功能页 → 【配置】选 NPC → 【执行】）：调用游戏偷窃清单接口取该 NPC 全部可偷物品，用游戏原生 AddItem 直接入包
 
 ## 3.6.5 更新（2026-12-27）
 
